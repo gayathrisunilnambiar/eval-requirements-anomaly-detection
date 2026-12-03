@@ -1,0 +1,9 @@
+# Separate environment for the metrics that need the TSB-AD reference implementation (VUS-PR, affiliation F1) and PATE.
+# Used by src/analysis/vus_pr.py and src/analysis/telecomts_metrics.py; keep it apart from requirements.txt.
+#   python -m venv vusenv && vusenv/Scripts/python -m pip install -r requirements-vus.txt
+#   vusenv/Scripts/python -m pip install --no-deps TSB-AD==1.5     # its own deps (torch, transformers, ...) are not needed
+numpy==2.4.6
+scikit-learn==1.5.0
+scipy
+pandas
+PATE==0.1.1
