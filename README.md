@@ -112,12 +112,12 @@ processed results the paper quotes are in `results/metrics/*.csv`. Run each comm
 | Per-run metrics | `python -m src.metrics.compute --workers 3` | `metrics.csv`, `metrics_telecomts*.csv` |
 | E1: F1 variants, Kendall tau | `python -m src.analysis.f1_variants`, `python -m src.analysis.bootstrap_tau_sdr` | `f1_variants*.csv`, `bootstrap_tau_sdr.csv` |
 | E1: VUS-PR subset | TSB-AD environment (`requirements-vus.txt`): `<venv>/python -m src.analysis.vus_pr --workers 1 --stride 3` | `vus_pr*.csv` |
-| E2: readings of correct/total, Table II | `python -m src.analysis.standard_accuracy` (also `--seed`, `--q`), `python -m src.analysis.trivial_predictors` | `standard_accuracy*.csv`, `trivial_predictors.csv` |
-| E3: no-learning baseline, Table III | `python -m src.analysis` (bootstrap), `python -m src.analysis.score_similarity` | `table_main_clean.csv`, `bootstrap_differences.csv`, `score_similarity*.csv` |
+| E2: readings of correct/total | `python -m src.analysis.standard_accuracy` (also `--seed`, `--q`), `python -m src.analysis.trivial_predictors` | `standard_accuracy*.csv`, `trivial_predictors.csv` |
+| E3: no-learning baseline | `python -m src.analysis` (bootstrap), `python -m src.analysis.score_similarity` | `table_main_clean.csv`, `bootstrap_differences.csv`, `score_similarity*.csv` |
 | E4: size caps, Fig. 2 | `python -m src.analysis`, `python -m src.profiling.profile --repeats 3` | `rank_by_tier.csv`, `pareto_accuracy_footprint.csv` |
 | E5: drift, Fig. 3 | `python -m src.analysis.bootstrap_drift`, `python -m src.analysis.calibration_indicator`, `python -m src.analysis.ks_drift` | `bootstrap_drift_*.csv`, `calibration_indicator.csv`, `ks_drift.csv` |
 | E6: TelecomTS random/supervised checks | `python -m src.analysis.telecomts_checks` | `telecomts_random_matched.csv`, `telecomts_supervised.csv` |
-| E6: proposed metrics vs random, Table IV | TSB-AD environment: `<venv>/python -m src.analysis.telecomts_metrics` | `telecomts_metrics*.csv` |
+| E6: proposed metrics vs random and trivial predictors, Table II | TSB-AD environment: `<venv>/python -m src.analysis.telecomts_metrics` | `telecomts_metrics*.csv` |
 | Range-F1 parameter sensitivity, best-of-N | `python -m src.analysis.range_f1_sensitivity` | `range_f1_sensitivity*.csv`, `best_of_n_inflation.csv` |
 | Figures | `python paper/sdr/make_figures.py` | `paper/sdr/fig/*.pdf` |
 | PDF | in `paper/sdr/`: `pdflatex main` twice (references are inline) | `paper/sdr/main.pdf` |
@@ -143,5 +143,6 @@ Datasets must be downloaded separately: see [docs/DATASETS.md](docs/DATASETS.md)
 Energy is a proxy only; latencies are for this Python/PyTorch implementation on one laptop CPU (relative comparisons,
 not microcontroller numbers); MSL was not profiled; the drift sweep uses a fixed every-6th-entity subset (27 entities)
 and the `tiny` tier only; dataset licenses are unchecked; the `git_commit` field is not meaningful without a repo.
-#   e v a l - r e q u i r e m e n t s - a n o m a l y - d e t e c t i o n  
+#   e v a l - r e q u i r e m e n t s - a n o m a l y - d e t e c t i o n 
+ 
  
