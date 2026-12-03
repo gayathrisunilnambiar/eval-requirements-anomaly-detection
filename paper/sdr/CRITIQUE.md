@@ -90,7 +90,7 @@ code/results release (no response letter).
 | R2 | Strengthen or narrow O-RAN | **Narrowed** | Title "...in 3GPP AI/ML Frameworks"; abstract, keywords, pdfinfo without O-RAN; intro, route and limitations say O-RAN was not reviewed and give pointers only |
 | R2 | Untraceable "up to 0.66" | **Fixed** | Abstract/E6/conclusion: mean 0.48 (0.33-0.67 per series), from telecomts_metrics_summary.csv. The old "0.35-0.66" range was itself slightly off (min is 0.327) |
 | R2 | Layout defects, dense tables | **Partly** | Merged bibitems split; Tables II/III (old numbering) folded into text; requirements table re-balanced. Table II is dense (resizebox) |
-| R2 | Release scripts and processed results | **Prepared, not published** | README "Reproducing the SDR paper" table, requirements-vus.txt, .gitignore, MIT LICENSE, DATASETS.md sources/licences; paper has `\coderepo` placeholder (red) - **fill in before upload**. Git untouched (author will do it) |
+| R2 | Release scripts and processed results | **Published** | README "Reproducing the SDR paper" table, requirements-vus.txt, .gitignore, MIT LICENSE, DATASETS.md sources/licences; paper links https://github.com/gayathrisunilnambiar/eval-requirements-anomaly-detection in the conclusion (two redundant limitation phrases cut to stay at 6 pages) |
 | R1 | Comparison with AI evaluation frameworks from other domains | **Done** | Related work "Other domains": ISO/IEC TS 4213, model cards, MLPerf Tiny |
 | R1 | Limited novelty / narrow validation | **Acknowledged** | Position-paper framing kept; limitations unchanged in substance |
 | R3 | Intro paragraph for Sec. IV; explicit E1-E6 -> R1-R5 structure; reference Tables I and V | **Done** | Sec. IV opening paragraph; Sec. V opening sentence pointing to the requirements table; Table I referenced in Sec. III, IV and VII; requirements table referenced in Sec. V and VI |
@@ -100,5 +100,4 @@ version details, E1 Spearman values, E3 latency, E5 refit/monitor detail, India 
 bibliography URLs. Final: 6 pages, no overfull boxes.
 
 Remaining risks: the new finding that always-alarm beats every detector on range-F1 for MSL/SMAP/NAB at the fixed
-threshold (E2) is a stronger statement than before - double-check that you are comfortable with it; repo URL
-placeholder; PATE buffers (10 steps) are our choice; SMAP/MSL licence still unconfirmed.
+threshold (E2) is a stronger statement than before - double-check that you are comfortable with it; PATE buffers (10 steps) are our choice; SMAP/MSL licence still unconfirmed.

@@ -8,8 +8,7 @@
 \usepackage{array}
 \def\UrlBreaks{\do\/\do-\do.\do_}
 \graphicspath{{./}}
-% TODO before camera-ready upload: replace with the public repository URL, e.g. \url{https://github.com/<user>/<repo>}
-\newcommand{\coderepo}{\textcolor{red}{[repository URL]}}
+\newcommand{\coderepo}{\url{https://github.com/gayathrisunilnambiar/eval-requirements-anomaly-detection}}
 \pdfinfo{/Title (Evaluate Before You Standardize: Evaluation Requirements for Anomaly Detection in 3GPP AI/ML Frameworks) /Subject (SDR Workshop submission) /Keywords (anomaly detection, 3GPP, NWDAF, evaluation, standardization)}
 
 \begin{document}
@@ -175,7 +174,7 @@ Nothing has been submitted; this is a plan. \textbf{SA2 (TS~23.288):} the draft 
 
 \section{Limitations}
 \label{sec:limits}
-\emph{External:} telecom evidence is one small check (E6: three series from one testbed, one anomaly type, not separable even by a supervised classifier with our features), so it tests the metric, not detection; labelled operator KPI data are scarce; TELCO~\cite{garcia2024} (no download found) and the unlabelled Milan data~\cite{barlacchi2015} are next candidates. \emph{Construct:} E2 shows an ambiguity, not a measured error; the rank statistics use 7 detectors; VUS-PR is on a subset with 100 thresholds (default 250); the half-versus-half monitors are weak. \emph{Internal:} small learned models; benchmark label issues; latency is Python/PyTorch on one laptop; energy not measured; drift is synthetic (27 entities, 16\,KB tier). \emph{Licences:} SMD MIT, NAB MIT-style (Numenta), TelecomTS MIT; no licence file in our SMAP/MSL copy (NASA data, to be confirmed). \emph{Standards:} O-RAN specifications were not reviewed, so no O-RAN claim is made; the testbed description rests on a magazine article; later releases may change the text.
+\emph{External:} telecom evidence is one small check (E6: three series from one testbed, one anomaly type, not separable even by a supervised classifier with our features), so it tests the metric, not detection; labelled operator KPI data are scarce; TELCO~\cite{garcia2024} (no download found) and the unlabelled Milan data~\cite{barlacchi2015} are next candidates. \emph{Construct:} E2 shows an ambiguity, not a measured error; the rank statistics use 7 detectors; VUS-PR is on a subset with 100 thresholds (default 250). \emph{Internal:} small learned models; benchmark label issues; latency is Python/PyTorch on one laptop; energy not measured; drift is synthetic (27 entities, 16\,KB tier). \emph{Licences:} SMD MIT, NAB MIT-style (Numenta), TelecomTS MIT; no licence file in our SMAP/MSL copy (NASA data, to be confirmed). \emph{Standards:} O-RAN specifications were not reviewed, so no O-RAN claim is made; the testbed description rests on a magazine article.
 
 \section{Conclusion}
 Standardized AI/ML frameworks fix where models run and how they report, but leave open what the reported quality measures: a free-text metric name in SA5, a count of ``correct'' predictions in SA2. Defensible readings give inversely related or unrelated rankings, a never-alarming predictor can win, an always-alarming one can win under a naive event reading, on real 5G jamming data detectors indistinguishable from random alarms reach a mean point-adjusted F1 of 0.48, and range-based measures that remove this inflation can still be won by always alarming. We propose a declared evaluation profile reported as a margin over trivial references, five requirements, draft clarifying text and a route to SA2, SA5 and TSDSI, with pointers to O-RAN. The next step is to test them on RAN data. Code and processed results: \coderepo.
