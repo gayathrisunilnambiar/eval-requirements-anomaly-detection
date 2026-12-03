@@ -1,0 +1,6 @@
+metrics: [pa_f1, range_f1, auc_pr]
+thresholds:
+  fixed_rule: {type: train_score_quantile, q: 0.99}  # set before seeing test labels
+  oracle: {type: best_f1, label: oracle}
+aggregation: {over_seeds: mean_std, over_entities: macro_mean_std_per_dataset}
+rank_correlation: kendall_tau

@@ -1,0 +1,9 @@
+# Model-size tiers for learned detectors (int8 weights + fp32 biases, see docs/DECISIONS.md).
+# Each learned detector builds the largest candidate model that fits max_model_kb.
+# Statistical/River detectors get measured footprints but no tiers.
+# The latency cap is NOT enforced at training; it is checked in local profiling.
+tiers:
+  micro: {max_model_kb: 6,   max_latency_us_per_sample: 50}
+  tiny:  {max_model_kb: 16,  max_latency_us_per_sample: 100}
+  large: {max_model_kb: 128, max_latency_us_per_sample: 1000}
+energy_note: "Energy is a proxy only (params, MACs, memory). No real energy numbers."

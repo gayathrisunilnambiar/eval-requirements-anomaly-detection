@@ -1,0 +1,14 @@
+datasets: [smap, msl, smd, nab]   # n_cmapss optional, drop first if time slips
+detectors: [ewma, ewma_slow, static_z, hst, window_iforest, quant_ae, tiny_seq]
+budget_tiers:
+  learned: [micro, tiny, large]
+  other: [none]
+adapt: [none, periodic_refit, adaptive_threshold]
+seeds: [0, 1, 2]
+drift:   # SYNTHETIC drift, magnitudes in units of training std
+  - {name: clean}
+  - {kind: mean,     onset: abrupt,  magnitude: [0.5, 1.0, 2.0], synthetic: true}
+  - {kind: mean,     onset: gradual, magnitude: [0.5, 1.0, 2.0], synthetic: true}
+  - {kind: variance, onset: abrupt,  magnitude: [1.5, 2.0, 3.0], synthetic: true}
+  - {kind: variance, onset: gradual, magnitude: [1.5, 2.0, 3.0], synthetic: true}
+output_dir: results/scores

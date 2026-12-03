@@ -1,0 +1,12 @@
+smd|machine-2-8|tiny_seq|large|2
+smd|machine-3-1|tiny_seq|large|0
+smd|machine-3-10|tiny_seq|large|0
+smd|machine-3-10|tiny_seq|large|1
+smd|machine-3-10|tiny_seq|large|2
+smd|machine-3-11|tiny_seq|large|1
+smd|machine-3-2|tiny_seq|large|1
+smd|machine-3-2|tiny_seq|large|2
+smd|machine-3-3|tiny_seq|large|0
+smd|machine-3-4|tiny_seq|large|2
+smd|machine-3-7|tiny_seq|large|0
+smd|machine-3-9|tiny_seq|large|1
