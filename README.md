@@ -1,148 +1,173 @@
-# Edge anomaly detection study
+# eval-requirements-anomaly-detection
 
-Code, experiment outputs and figures for the workshop paper *"Do Anomaly Detector Rankings Survive the Edge? Accuracy,
-Footprint and Adaptation Under Drift"*. [AGENT_PLAN.md](AGENT_PLAN.md) is the source of truth for scope and rules;
-[docs/DECISIONS.md](docs/DECISIONS.md) records every assumption, deviation and finding (read it before quoting a number).
+Code, processed results and paper sources for two related workshop papers on evaluating streaming anomaly detectors:
 
-Seven streaming detectors are compared on SMAP, MSL, SMD and NAB under size budgets, local latency/memory profiling,
-three adaptation modes and synthetic drift, with three accuracy metrics (PA-F1, range-F1, AUC-PR) at fixed and oracle
-thresholds. Energy is **not** measured (parameters, MACs and bytes are proxies).
+- **SDR workshop paper (camera-ready):** *"Evaluate Before You Standardize: Evaluation Requirements for Anomaly
+  Detection in 3GPP AI/ML Frameworks"* ([paper/sdr/main.pdf](paper/sdr/main.pdf)). It shows that the open metric
+  definitions in 3GPP TS 28.105 and TS 23.288 change which detector looks best. It proposes a declared evaluation
+  profile, reported as a margin over trivial reference predictors, plus draft clarifying text for 3GPP.
+- **Edge study:** *"Do Anomaly Detector Rankings Survive the Edge? Accuracy, Footprint and Adaptation Under Drift"*
+  ([paper/main.tex](paper/main.tex)). It compares seven streaming detectors under size budgets, latency/memory
+  profiling, adaptation modes and synthetic drift.
+
+[docs/DECISIONS.md](docs/DECISIONS.md) records every assumption, deviation and finding: read it before quoting a
+number. [AGENT_PLAN.md](AGENT_PLAN.md) records the original scope and rules of the study. Review rounds for the SDR paper
+and how each point was addressed are in [paper/sdr/CRITIQUE.md](paper/sdr/CRITIQUE.md).
 
 ## Setup
 
-Python 3.11, Windows 11 development machine (CPU only; no GPU is used anywhere).
+Python 3.11; developed on Windows 11, CPU only (no GPU is used anywhere).
 
 ```
 pip install -r requirements.txt
 ```
 
-Library versions used locally are logged in `results/profiling/env.txt`. Two Windows quirks are already handled in the
-code: `torch` is imported before scikit-learn/River (otherwise a DLL error), and the loaders/detectors build windows
-lazily because the dev machine has little free RAM. If you see `MemoryError` or "paging file too small", close other
-programs and use fewer workers/shards.
+A few scripts need the TSB-AD reference implementation (VUS-PR, affiliation F1) and PATE. Install these in a
+**separate** environment, as described in [requirements-vus.txt](requirements-vus.txt).
 
-## Data (not in the repo; place next to `src/`)
+Library versions used locally are logged in `results/profiling/env.txt`. Two Windows quirks are handled in the code:
+`torch` is imported before scikit-learn/River (otherwise a DLL error), and loaders/detectors build windows lazily
+because the development machine had little free RAM. If you see `MemoryError` or "paging file too small", use fewer
+workers or shards.
+
+## Data (not in the repository)
+
+Download each dataset and place it next to `src/`. Sources and licences are in [docs/DATASETS.md](docs/DATASETS.md).
 
 | Dataset | Folder | Source | Notes |
 |---|---|---|---|
-| SMAP + MSL | `SMAP-MSL/` (`labeled_anomalies.csv`, `data/data/{train,test}/*.npy`) | NASA telemetry, Hundman et al. 2018 | per-channel; duplicate `P-2` row kept once |
+| SMAP + MSL | `SMAP-MSL/` (`labeled_anomalies.csv`, `data/data/{train,test}/*.npy`) | NASA telemetry, Hundman et al. 2018 | per channel; duplicate `P-2` row kept once |
 | SMD | `SMD/ServerMachineDataset/{train,test,test_label}` | OmniAnomaly, Su et al. 2019 | 28 machines, 38 features |
-| NAB | `NAB/` (`data/`, `labels/combined_windows.json`) | Numenta Anomaly Benchmark | 46 real-world series with labeled windows |
+| NAB | `NAB/` (`data/`, `labels/combined_windows.json`) | Numenta Anomaly Benchmark | 46 real-world series with labelled windows |
+| TelecomTS | `data/telecomts/` (`raw/metrics.csv` per scenario) | Feng et al., ICML 2026 (Hugging Face) | 5G testbed KPIs with jamming labels; used in the SDR paper |
 
-Licenses/versions are **not yet verified**: see the TODO fields in [docs/DATASETS.md](docs/DATASETS.md). Preprocessing
-(common format, caching to `data/processed/`) happens automatically on first load. Split protocols are in
-`docs/DECISIONS.md` (SMAP/MSL/SMD: the datasets' own train/test; NAB: first 15% of the series up to the first labeled window).
+Preprocessing (common format, caching to `data/processed/`) happens automatically on first load. Split protocols are in
+`docs/DECISIONS.md`: SMAP/MSL/SMD use the datasets' own train/test split; NAB uses the first 15% of each series, up to
+the first labelled window; TelecomTS trains on the jammer-free scenario of the same application.
 
 ## Repository layout
 
 ```
-configs/    budgets.yaml (size tiers), grid.yaml (experiment grid), metrics.yaml (fixed-threshold rule)
-src/data/       loaders + common format + cache        src/adapt/   adaptation modes
-src/detectors/  7 detectors, shared base class         src/drift/   SYNTHETIC drift injection
-src/metrics/    PA-F1, range-F1, AUC-PR, thresholds, compute (scores -> metrics.csv)
-src/runner/     grid runner (checkpointing, sharding)  src/profiling/  local latency/memory profiling
-src/analysis/   tables + figures (+ loss check, profiling report)
-kaggle/         job script, todo list and instructions for the part that ran on Kaggle
-results/        scores/ (one .npz per run), metrics/ (csv tables), profiling/
-figures/  docs/  tests/  logs/  paper/ (main.tex, references.bib, generated figs/ tables/ numbers.tex)
+configs/        budgets.yaml (size tiers), grid.yaml (experiment grid), metrics.yaml (fixed-threshold rule)
+src/data/       loaders, common format, cache           src/adapt/      adaptation modes
+src/detectors/  7 detectors, shared base class          src/drift/      synthetic drift injection
+src/metrics/    PA-F1, range-F1, AUC-PR, thresholds; compute (scores -> metrics.csv)
+src/runner/     grid runner (checkpointing, sharding)   src/profiling/  local latency/memory profiling
+src/analysis/   tables, figures and the checks behind both papers
+kaggle/         job script and instructions for the part that ran on Kaggle
+results/        metrics/ (csv tables), profiling/; score files (*.npz) are not committed
+figures/        edge-study figures
+paper/          edge-study paper (main.tex, references.bib, generated figs/, tables/, numbers.tex)
+paper/sdr/      SDR paper (main.tex, main.pdf, figure script, review log)
+docs/  tests/
 ```
 
-Detectors: `ewma`, `ewma_slow` (alpha 0.001), `static_z` (no-learning fixed-baseline energy score), `hst` (River Half-Space
-Trees), `window_iforest`, and two learned, int8-quantized models with size tiers `micro` (6 KB), `tiny` (16 KB), `large`
-(128 KB): `quant_ae` (autoencoder) and `tiny_seq` (1D-conv forecaster). Adaptation modes: `none`, `periodic_refit`,
-`adaptive_threshold`.
+Detectors: `ewma`, `ewma_slow` (alpha 0.001), `static_z` (no-learning fixed-baseline energy score), `hst` (River
+Half-Space Trees), `window_iforest`, and two learned, int8-quantized models with size tiers `micro` (6 KB), `tiny`
+(16 KB) and `large` (128 KB): `quant_ae` (autoencoder) and `tiny_seq` (1D-conv forecaster). Adaptation modes: `none`,
+`periodic_refit`, `adaptive_threshold`.
 
 ## Running each stage
 
-| Stage | Command | Where it ran | Approx. time |
-|---|---|---|---|
-| Tests | `python -m pytest` | local | 1 min |
-| Score files, clean data (all detectors, all tiers) | `python -m src.runner --config configs/grid.yaml` (prints the plan; add `--yes` to run) | local, except 12 SMD `tiny_seq` large-tier fits that ran on **Kaggle** | hours (see below) |
-| Score files, SYNTHETIC drift | `python -m src.runner --drift synthetic --tiers tiny --entity-stride 6 --yes` | local | about 1.5-3 h, 2 workers |
-| Metrics from saved scores | `python -m src.metrics.compute --workers 3` | local | about 12 min for 35.7k runs |
-| Tables + figures (+ entity-bootstrap confidence intervals) | `python -m src.analysis` | local | 1-2 min |
-| Latency/memory profiling | `python -m src.profiling.profile --repeats 3` | **local only** (never Kaggle) | about 30 min, keep the machine idle |
-| Training-loss sanity check | `python -m src.analysis.loss_check` | local | about 20 min |
-| Paper figures, tables and every number in the text | `python -m src.analysis.paper_assets` (writes `paper/figs`, `paper/tables`, `paper/numbers.tex`) | local | seconds |
-| Compile the paper (IEEE conference class, MiKTeX) | in `paper/`: `pdflatex main`, `bibtex main`, `pdflatex main` twice | local | seconds |
+Run every command from the repository root.
+
+| Stage | Command | Approx. time |
+|---|---|---|
+| Tests | `python -m pytest` | 1-2 min |
+| Score files, clean data (all detectors, all tiers) | `python -m src.runner --config configs/grid.yaml` (prints the plan; add `--yes` to run) | hours |
+| Score files, synthetic drift | `python -m src.runner --drift synthetic --tiers tiny --entity-stride 6 --yes` | 1.5-3 h, 2 workers |
+| Metrics from saved scores | `python -m src.metrics.compute --workers 3` | about 12 min for 35.7k runs |
+| Tables + figures (+ entity-bootstrap confidence intervals) | `python -m src.analysis` | 1-2 min |
+| Latency/memory profiling | `python -m src.profiling.profile --repeats 3` | about 30 min, machine idle |
+| Training-loss sanity check | `python -m src.analysis.loss_check` | about 20 min |
 
 Runner options: `--datasets`, `--detectors`, `--tiers`, `--drift clean|synthetic|all`, `--entity-stride N`,
-`--limit-entities N` (smoke test), `--shard i/n` (run n processes in parallel; with the largest models use at most 2 on a
-16 GB machine), `--exclude dataset:detector:tier`, `--only-file`. It never overwrites finished runs: re-running resumes.
-It prints the planned grid first and only runs with `--yes`.
+`--limit-entities N` (smoke test), `--shard i/n` (run n processes in parallel; with the largest models use at most 2 on
+a 16 GB machine), `--exclude dataset:detector:tier`, `--only-file`. Set `EDGE_AD_OUT_DIR` to write score files to
+another folder. The runner never overwrites finished runs, so re-running resumes. It prints the planned grid first and
+only runs with `--yes`.
 
-One scores file is written per `(dataset, entity, detector, budget_tier, adapt, drift, seed)`; each records the config,
-seed and `git_commit` (`no-git` locally: there is no git repository here; the Kaggle files carry a hash set in that
-environment, which is unverified). Metrics are computed from the saved scores only, so they can be recomputed without
-rerunning a model.
+One score file is written per `(dataset, entity, detector, budget_tier, adapt, drift, seed)`. Each file records the
+config, the seed and a `git_commit` field. That field reads `no-git` for all runs in this study, because the
+experiments ran before the code was under version control. Metrics are computed from the saved scores only, so they can
+be recomputed without rerunning a model.
 
-### What ran on Kaggle
+**Kaggle:** 12 of the roughly 5,700 model fits (SMD × `tiny_seq` × `large`, 36 score files) ran on Kaggle; everything
+else, including all profiling, ran on one local machine. Torch results are not bit-identical across machines.
+Instructions are in [kaggle/README.md](kaggle/README.md).
 
-Only 12 of the roughly 5,700 model fits (5,115 clean + 558 drift): SMD x `tiny_seq` x `large` for machines 2-8, 3-1, 3-2, 3-3, 3-4, 3-7, 3-9, 3-10, 3-11
-(36 score files). Instructions and the verified hand-back are in [kaggle/README.md](kaggle/README.md) and
-`kaggle/returned/`. Everything else, including all profiling, ran on one local machine. Torch results are not
-bit-identical across machines, so state this in the paper. The Kaggle library versions still have to be added to
-`docs/DECISIONS.md`.
+## Reproducing the SDR paper (`paper/sdr/`)
 
-## Outputs
-
-- `results/scores/*.npz`: raw anomaly scores, labels, train-split scores and run metadata. (`results/scores_superseded/`
-  holds runs from a discarded tier definition; they are excluded from all analysis.)
-- `results/metrics/metrics.csv`: per-run AUC-PR, PA-F1 and range-F1 at fixed and oracle thresholds (oracle thresholds use
-  test labels and are always labeled oracle). Derived tables: `table_main_clean.csv`, `rank_correlation_metrics.csv`,
-  `rank_top1_by_metric.csv`, `rank_by_tier.csv`, `adaptation_payoff_clean.csv`, `synthetic_drift_*.csv`,
-  `pareto_accuracy_footprint.csv`, `bootstrap_{differences,tau,top1}.csv` and `bootstrap_drift_{degradation,payoff,rank}.csv` (95% intervals from resampling entities), `loss_check.csv`.
-- `results/profiling/`: `profiling.csv` (every repeat), `profiling_summary.csv`, `env.txt` (CPU, OS, versions, protocol).
-- `figures/`: metric-fragility heatmap, ranking by tier, Pareto (accuracy vs latency and vs bytes), adaptation payoff,
-  SYNTHETIC drift degradation and payoff. All drift tables and figures carry `synthetic` in their names.
-
-Aggregation rule: average over entities within a dataset (macro), then mean +- std over seeds. Deterministic detectors
-(`ewma`, `ewma_slow`, `static_z`) have identical seeds.
-
-## Reproducing the SDR paper (`paper/sdr/main.tex`)
-
-*"Evaluate Before You Standardize: Evaluation Requirements for Anomaly Detection in 3GPP AI/ML Frameworks"* (SDR
-workshop). The score files are not in the repository (they are large); everything below starts from them, and all
-processed results the paper quotes are in `results/metrics/*.csv`. Run each command from the repository root.
+The score files are not in the repository (they are large); every step below except the first two starts from them,
+and all processed results the paper quotes are in `results/metrics/*.csv`.
 
 | Paper item | Script | Output in `results/metrics/` |
 |---|---|---|
 | Score files (main datasets) | `python -m src.runner --config configs/grid.yaml --yes` | `results/scores/*.npz` |
-| Score files (TelecomTS, E6) | `EDGE_AD_OUT_DIR=results/scores_telecomts python -m src.runner --datasets telecomts --drift clean --yes` (protocol in `docs/DECISIONS.md`) | `results/scores_telecomts/*.npz` |
+| Score files (TelecomTS, E6) | `EDGE_AD_OUT_DIR=results/scores_telecomts python -m src.runner --datasets telecomts --drift clean --yes` | `results/scores_telecomts/*.npz` |
 | Per-run metrics | `python -m src.metrics.compute --workers 3` | `metrics.csv`, `metrics_telecomts*.csv` |
-| E1: F1 variants, Kendall tau | `python -m src.analysis.f1_variants`, `python -m src.analysis.bootstrap_tau_sdr` | `f1_variants*.csv`, `bootstrap_tau_sdr.csv` |
-| E1: VUS-PR subset | TSB-AD environment (`requirements-vus.txt`): `<venv>/python -m src.analysis.vus_pr --workers 1 --stride 3` | `vus_pr*.csv` |
+| E1: F1 variants, Kendall tau, Fig. 1 | `python -m src.analysis.f1_variants`, `python -m src.analysis.bootstrap_tau_sdr` | `f1_variants*.csv`, `bootstrap_tau_sdr.csv` |
+| E1: VUS-PR subset | TSB-AD environment: `<venv>/python -m src.analysis.vus_pr --workers 1 --stride 3` | `vus_pr*.csv` |
 | E2: readings of correct/total | `python -m src.analysis.standard_accuracy` (also `--seed`, `--q`), `python -m src.analysis.trivial_predictors` | `standard_accuracy*.csv`, `trivial_predictors.csv` |
-| E3: no-learning baseline | `python -m src.analysis` (bootstrap), `python -m src.analysis.score_similarity` | `table_main_clean.csv`, `bootstrap_differences.csv`, `score_similarity*.csv` |
+| E3: no-learning baseline | `python -m src.analysis`, `python -m src.analysis.score_similarity` | `table_main_clean.csv`, `bootstrap_differences.csv`, `score_similarity*.csv` |
 | E4: size caps, Fig. 2 | `python -m src.analysis`, `python -m src.profiling.profile --repeats 3` | `rank_by_tier.csv`, `pareto_accuracy_footprint.csv` |
 | E5: drift, Fig. 3 | `python -m src.analysis.bootstrap_drift`, `python -m src.analysis.calibration_indicator`, `python -m src.analysis.ks_drift` | `bootstrap_drift_*.csv`, `calibration_indicator.csv`, `ks_drift.csv` |
-| E6: TelecomTS random/supervised checks | `python -m src.analysis.telecomts_checks` | `telecomts_random_matched.csv`, `telecomts_supervised.csv` |
-| E6: proposed metrics vs random and trivial predictors, Table II | TSB-AD environment: `<venv>/python -m src.analysis.telecomts_metrics` | `telecomts_metrics*.csv` |
-| Range-F1 parameter sensitivity, best-of-N | `python -m src.analysis.range_f1_sensitivity` | `range_f1_sensitivity*.csv`, `best_of_n_inflation.csv` |
+| E6: TelecomTS random and supervised checks | `python -m src.analysis.telecomts_checks` | `telecomts_random_matched.csv`, `telecomts_supervised.csv` |
+| E6: metrics vs random and trivial predictors, Table II | TSB-AD environment: `<venv>/python -m src.analysis.telecomts_metrics` | `telecomts_metrics*.csv` |
+| Range-F1 parameter sensitivity, best-of-N (Sec. VI) | `python -m src.analysis.range_f1_sensitivity` | `range_f1_sensitivity*.csv`, `best_of_n_inflation.csv` |
 | Figures | `python paper/sdr/make_figures.py` | `paper/sdr/fig/*.pdf` |
 | PDF | in `paper/sdr/`: `pdflatex main` twice (references are inline) | `paper/sdr/main.pdf` |
 
-Range-F1 (`src/metrics/metrics.py`) follows Tatbul et al. 2018. The paper's default is no existence reward (alpha 0),
-flat positional bias, cardinality factor 1; `range_f1(pred, y, alpha=, bias=, gamma=)` exposes the other settings.
-Datasets must be downloaded separately: see [docs/DATASETS.md](docs/DATASETS.md).
+Range-F1 (`src/metrics/metrics.py`) follows Tatbul et al. 2018. The default, used throughout both papers, has no
+existence reward (alpha 0), flat positional bias and cardinality factor 1. `range_f1(pred, y, alpha=, bias=, gamma=)`
+exposes the other settings.
 
-**Licence:** the code and processed results are MIT-licensed ([LICENSE](LICENSE)); the datasets keep their own licences
-(listed in `docs/DATASETS.md`) and are not redistributed here.
+## Reproducing the edge-study paper (`paper/`)
 
-## Preliminary findings (details and caveats in docs/DECISIONS.md)
+| Step | Command |
+|---|---|
+| Figures, tables and every number in the text | `python -m src.analysis.paper_assets` (writes `paper/figs`, `paper/tables`, `paper/numbers.tex`) |
+| Compile (IEEE conference class, MiKTeX) | in `paper/`: `pdflatex main`, `bibtex main`, `pdflatex main` twice |
 
-- Detector rankings change a lot between metrics (PA-F1 vs AUC-PR/range-F1) but not with the model-size cap or under
-  synthetic drift.
-- A no-learning fixed-baseline score (`static_z`) matches the learned detectors' AUC-PR on all four datasets while being
-  about 9-12x faster per sample and 8x to over 3,000x smaller in bytes (depending on dataset and tier) than the learned models; it is the only Pareto-optimal detector on NAB and SMAP.
+## Outputs
+
+- `results/scores/*.npz` (not committed): raw anomaly scores, labels, train-split scores and run metadata.
+- `results/metrics/metrics.csv`: per-run AUC-PR, PA-F1 and range-F1 at fixed and oracle thresholds. Oracle thresholds
+  use test labels and are always labelled oracle. Derived tables include `table_main_clean.csv`,
+  `rank_correlation_metrics.csv`, `rank_top1_by_metric.csv`, `rank_by_tier.csv`, `adaptation_payoff_clean.csv`,
+  `synthetic_drift_*.csv` and `pareto_accuracy_footprint.csv`. They also include
+  `bootstrap_{differences,tau,top1}.csv` and `bootstrap_drift_{degradation,payoff,rank}.csv`, which give 95% intervals
+  from resampling entities, and `loss_check.csv`.
+- `results/profiling/`: `profiling.csv` (every repeat), `profiling_summary.csv`, `env.txt` (CPU, OS, versions, protocol).
+- `figures/`: metric-fragility heatmap, ranking by tier, Pareto (accuracy vs latency and vs bytes), adaptation payoff,
+  and synthetic drift degradation and payoff. All drift tables and figures carry `synthetic` in their names.
+
+Aggregation rule: average over entities within a dataset (macro), then mean ± std over seeds. Deterministic detectors
+(`ewma`, `ewma_slow`, `static_z`) give identical results across seeds.
+
+## Main findings (details and caveats in docs/DECISIONS.md)
+
+- Detector rankings change a lot between metrics (point-adjusted F1 vs AUC-PR or range-F1), but not with the model-size
+  cap or under synthetic drift.
+- No single binary metric is safe against trivial predictors. PA-F1 is matched by random alarms at the same rate, and
+  range-F1, PATE and affiliation F1 can be won by an always-alarm predictor. Results should therefore be reported as a
+  margin over trivial references (SDR paper, E2 and E6).
+- A no-learning fixed-baseline score (`static_z`) matches the learned detectors' AUC-PR on all four main datasets with
+  far fewer bytes and MACs. It is the only Pareto-optimal detector on NAB and SMAP.
 - Per-sample latency of the learned models is dominated by framework call overhead and barely depends on their size.
-- Synthetic drift mostly breaks fixed-threshold calibration, not the ranking ability; adaptation gives little extra benefit.
+- Synthetic drift mostly breaks fixed-threshold calibration, not ranking ability; adaptation adds little.
 
 ## Known limitations
 
-Energy is a proxy only; latencies are for this Python/PyTorch implementation on one laptop CPU (relative comparisons,
-not microcontroller numbers); MSL was not profiled; the drift sweep uses a fixed every-6th-entity subset (27 entities)
-and the `tiny` tier only; dataset licenses are unchecked; the `git_commit` field is not meaningful without a repo.
-#   e v a l - r e q u i r e m e n t s - a n o m a l y - d e t e c t i o n 
- 
- 
+- Energy is not measured; parameters, MACs and bytes are used as proxies.
+- Latencies are for this Python/PyTorch implementation on one laptop CPU core: use them for relative comparisons, not
+  as microcontroller numbers. MSL was not profiled.
+- The drift sweep uses a fixed every-6th-entity subset (27 entities) and the `tiny` tier only.
+- The telecom evidence is one small TelecomTS check, on which no detector, not even a supervised classifier, beats
+  chance.
+- No licence file was found for SMAP/MSL.
+
+## Licence
+
+The code and processed results are MIT-licensed ([LICENSE](LICENSE)). The datasets keep their own licences (listed in
+[docs/DATASETS.md](docs/DATASETS.md)) and are not redistributed here.
