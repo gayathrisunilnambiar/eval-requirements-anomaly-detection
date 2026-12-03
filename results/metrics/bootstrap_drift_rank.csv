@@ -1,0 +1,7 @@
+kind,metric,tau_clean_vs_drift,ci_lo,ci_hi,top1_clean,top1_drift
+mean,auc_pr,0.9047619047619049,0.7142857142857143,1.0,quant_ae/tiny,quant_ae/tiny
+mean,pa_f1_fixed,0.8095238095238096,0.7142857142857143,1.0,ewma,ewma
+mean,range_f1_fixed,0.8095238095238096,0.6190476190476191,1.0,static_z,static_z
+variance,auc_pr,0.9047619047619049,0.7142857142857143,1.0,quant_ae/tiny,quant_ae/tiny
+variance,pa_f1_fixed,0.9047619047619049,0.7142857142857143,1.0,ewma,ewma
+variance,range_f1_fixed,0.7142857142857143,0.6190476190476191,1.0,static_z,static_z

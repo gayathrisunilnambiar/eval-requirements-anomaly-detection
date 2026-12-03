@@ -1,0 +1,13 @@
+dataset,a,b,tau
+msl,point_f1,pa_f1,-0.81
+msl,point_f1,range_f1,1.0
+msl,pa_f1,range_f1,-0.81
+nab,point_f1,pa_f1,-0.429
+nab,point_f1,range_f1,1.0
+nab,pa_f1,range_f1,-0.429
+smap,point_f1,pa_f1,-0.143
+smap,point_f1,range_f1,1.0
+smap,pa_f1,range_f1,-0.143
+smd,point_f1,pa_f1,-0.524
+smd,point_f1,range_f1,0.524
+smd,pa_f1,range_f1,-0.048

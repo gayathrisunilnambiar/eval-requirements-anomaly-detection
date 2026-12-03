@@ -1,0 +1,13 @@
+dataset,a,b,tau
+msl,point_acc,pa_acc,1.0
+msl,point_acc,event_acc,-0.5238095238095238
+msl,pa_acc,event_acc,-0.5238095238095238
+nab,point_acc,pa_acc,1.0
+nab,point_acc,event_acc,-0.5238095238095238
+nab,pa_acc,event_acc,-0.5238095238095238
+smap,point_acc,pa_acc,0.42857142857142855
+smap,point_acc,event_acc,-0.3333333333333333
+smap,pa_acc,event_acc,-0.5238095238095238
+smd,point_acc,pa_acc,1.0
+smd,point_acc,event_acc,-0.3333333333333333
+smd,pa_acc,event_acc,-0.3333333333333333

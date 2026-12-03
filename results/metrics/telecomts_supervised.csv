@@ -1,0 +1,10 @@
+setting,train,test,prevalence,auc_pr
+time split within scenario,jammer-File,jammer-File,0.2,0.2029171052102493
+time split within scenario,jammer-Twitch,jammer-Twitch,0.18487179487179486,0.18416378217306428
+time split within scenario,jammer-YouTube,jammer-YouTube,0.2,0.21448325062362533
+cross-scenario,jammer-File,jammer-Twitch,0.19011901190119013,0.18612019353333725
+cross-scenario,jammer-File,jammer-YouTube,0.18711871187118712,0.20219704996042584
+cross-scenario,jammer-Twitch,jammer-File,0.18961896189618963,0.18825187121187048
+cross-scenario,jammer-Twitch,jammer-YouTube,0.18711871187118712,0.1846639063128558
+cross-scenario,jammer-YouTube,jammer-File,0.18961896189618963,0.1968199382019737
+cross-scenario,jammer-YouTube,jammer-Twitch,0.19011901190119013,0.18112268090715042

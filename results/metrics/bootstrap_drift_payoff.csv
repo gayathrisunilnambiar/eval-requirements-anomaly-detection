@@ -1,0 +1,1261 @@
+adapt,config,kind,metric,quantity,dataset,estimate,ci_lo,ci_hi,ci_excludes_0
+periodic_refit,ewma,mean,auc_pr,payoff_on_clean,msl,0.002935759565013288,0.0008580629604274081,0.006154707264608835,True
+periodic_refit,ewma,mean,auc_pr,payoff_on_clean,nab,0.0039905435221069315,0.000976232183526566,0.00863779066110433,True
+periodic_refit,ewma,mean,auc_pr,payoff_on_clean,smap,-0.009763972832727947,-0.029796983693485997,0.0009686489139615534,False
+periodic_refit,ewma,mean,auc_pr,payoff_on_clean,smd,0.0016472098626508253,0.00016271122937940307,0.003404629905281076,True
+periodic_refit,ewma,mean,auc_pr,payoff_on_clean,POOLED(mean over datasets),-0.0002976149707392256,-0.005383825964718981,0.003219980109317973,False
+periodic_refit,ewma,mean,auc_pr,payoff_under_drift,msl,0.0036848123584298405,0.0010603932813138225,0.008055951673691369,True
+periodic_refit,ewma,mean,auc_pr,payoff_under_drift,nab,0.0036576901089484227,0.0009784617181274064,0.006951950278460114,True
+periodic_refit,ewma,mean,auc_pr,payoff_under_drift,smap,-0.0047720989648161365,-0.012008319995680831,-0.0001332410127708169,True
+periodic_refit,ewma,mean,auc_pr,payoff_under_drift,smd,0.001636809765009717,5.144294253937212e-05,0.0034510525916165748,True
+periodic_refit,ewma,mean,auc_pr,payoff_under_drift,POOLED(mean over datasets),0.0010518033168929611,-0.0010065985471767469,0.003019589253943725,False
+periodic_refit,ewma,mean,auc_pr,payoff_extra_due_to_drift,msl,0.0007490527934165519,-4.23412660700622e-05,0.0019422589268485771,False
+periodic_refit,ewma,mean,auc_pr,payoff_extra_due_to_drift,nab,-0.000332853413158509,-0.0023690154272315305,0.0017541885236943425,False
+periodic_refit,ewma,mean,auc_pr,payoff_extra_due_to_drift,smap,0.00499187386791181,-0.002160249823901922,0.01805080781923052,False
+periodic_refit,ewma,mean,auc_pr,payoff_extra_due_to_drift,smd,-1.0400097641108396e-05,-0.0002867949851958282,0.0001738717424067208,False
+periodic_refit,ewma,mean,auc_pr,payoff_extra_due_to_drift,POOLED(mean over datasets),0.001349418287632186,-0.000726275574873828,0.004744801124651052,False
+periodic_refit,ewma,mean,pa_f1_fixed,payoff_on_clean,msl,-0.0006874990861097441,-0.0029004860851449487,0.0008379888268157165,False
+periodic_refit,ewma,mean,pa_f1_fixed,payoff_on_clean,nab,-0.0025025022773381353,-0.010450967824629594,0.002121183477602709,False
+periodic_refit,ewma,mean,pa_f1_fixed,payoff_on_clean,smap,-0.008793756088846904,-0.031235652596984447,0.004097725208762504,False
+periodic_refit,ewma,mean,pa_f1_fixed,payoff_on_clean,smd,0.00408425978948439,0.0017110566223646373,0.006404985949964126,True
+periodic_refit,ewma,mean,pa_f1_fixed,payoff_on_clean,POOLED(mean over datasets),-0.001974874415702598,-0.008080641961959125,0.0021293939538553613,False
+periodic_refit,ewma,mean,pa_f1_fixed,payoff_under_drift,msl,-0.0005531049669006748,-0.002465898860602922,0.0005925647956734671,False
+periodic_refit,ewma,mean,pa_f1_fixed,payoff_under_drift,nab,-0.0021028266980627906,-0.00981296775406529,0.002311580525864401,False
+periodic_refit,ewma,mean,pa_f1_fixed,payoff_under_drift,smap,-0.022717279635480557,-0.056153560067032475,0.0005623052019883104,False
+periodic_refit,ewma,mean,pa_f1_fixed,payoff_under_drift,smd,0.004026842344428601,0.0015672211468836389,0.006363542060318495,True
+periodic_refit,ewma,mean,pa_f1_fixed,payoff_under_drift,POOLED(mean over datasets),-0.005336592239003856,-0.013226592471253136,0.001087835679878551,False
+periodic_refit,ewma,mean,pa_f1_fixed,payoff_extra_due_to_drift,msl,0.0001343941192090692,-0.0003000939627185939,0.00046741860407606043,False
+periodic_refit,ewma,mean,pa_f1_fixed,payoff_extra_due_to_drift,nab,0.0003996755792753451,-0.00016030531815132654,0.001034543325784795,False
+periodic_refit,ewma,mean,pa_f1_fixed,payoff_extra_due_to_drift,smap,-0.013923523546633657,-0.04172985168509921,9.390273204879979e-05,False
+periodic_refit,ewma,mean,pa_f1_fixed,payoff_extra_due_to_drift,smd,-5.7417445055788876e-05,-0.0002462294249271135,0.00012610801375926295,False
+periodic_refit,ewma,mean,pa_f1_fixed,payoff_extra_due_to_drift,POOLED(mean over datasets),-0.003361717823301258,-0.01037614870687769,0.00024691501604752947,False
+periodic_refit,ewma,mean,range_f1_fixed,payoff_on_clean,msl,0.0005743944952617,-0.0049505539644457,0.00580446680665094,False
+periodic_refit,ewma,mean,range_f1_fixed,payoff_on_clean,nab,-0.001201245610101472,-0.00447856852651168,0.00130379210285148,False
+periodic_refit,ewma,mean,range_f1_fixed,payoff_on_clean,smap,0.00036273082530131065,-0.004301443098814622,0.004949521179404806,False
+periodic_refit,ewma,mean,range_f1_fixed,payoff_on_clean,smd,0.005067911276286086,0.0027593721763745473,0.008526954914161744,True
+periodic_refit,ewma,mean,range_f1_fixed,payoff_on_clean,POOLED(mean over datasets),0.001200947746686906,-0.000855213386032746,0.0031522975857442214,False
+periodic_refit,ewma,mean,range_f1_fixed,payoff_under_drift,msl,0.0006054453392063782,-0.004915533280539364,0.00583390749654576,False
+periodic_refit,ewma,mean,range_f1_fixed,payoff_under_drift,nab,0.00011494197931642297,-0.0011133607265040467,0.0018091126421224742,False
+periodic_refit,ewma,mean,range_f1_fixed,payoff_under_drift,smap,7.608067130095875e-05,-0.004486550008159548,0.00465062730095534,False
+periodic_refit,ewma,mean,range_f1_fixed,payoff_under_drift,smd,0.004909429935843192,0.0030166902276744178,0.007786023651484583,True
+periodic_refit,ewma,mean,range_f1_fixed,payoff_under_drift,POOLED(mean over datasets),0.001426474481416738,-0.0004155838569528111,0.003249129185020676,False
+periodic_refit,ewma,mean,range_f1_fixed,payoff_extra_due_to_drift,msl,3.105084394467763e-05,1.038383867090857e-06,6.057503484550355e-05,True
+periodic_refit,ewma,mean,range_f1_fixed,payoff_extra_due_to_drift,nab,0.001316187589417895,-0.00011666711939542402,0.0038314449495514915,False
+periodic_refit,ewma,mean,range_f1_fixed,payoff_extra_due_to_drift,smap,-0.00028665015400035197,-0.0007079355475984334,3.798769001707518e-06,False
+periodic_refit,ewma,mean,range_f1_fixed,payoff_extra_due_to_drift,smd,-0.00015848134044289442,-0.0007346679254064154,0.0003260048104475924,False
+periodic_refit,ewma,mean,range_f1_fixed,payoff_extra_due_to_drift,POOLED(mean over datasets),0.0002255267347298316,-0.00021709471817861454,0.0008740120864502945,False
+periodic_refit,ewma,variance,auc_pr,payoff_on_clean,msl,0.002935759565013288,0.0008580629604274081,0.006154707264608835,True
+periodic_refit,ewma,variance,auc_pr,payoff_on_clean,nab,0.0039905435221069315,0.000976232183526566,0.00863779066110433,True
+periodic_refit,ewma,variance,auc_pr,payoff_on_clean,smap,-0.009763972832727947,-0.029796983693485997,0.0009686489139615534,False
+periodic_refit,ewma,variance,auc_pr,payoff_on_clean,smd,0.0016472098626508253,0.00016271122937940307,0.003404629905281076,True
+periodic_refit,ewma,variance,auc_pr,payoff_on_clean,POOLED(mean over datasets),-0.0002976149707392256,-0.005383825964718981,0.003219980109317973,False
+periodic_refit,ewma,variance,auc_pr,payoff_under_drift,msl,0.0016504338500613533,-0.0008470949892747832,0.0045403617278512685,False
+periodic_refit,ewma,variance,auc_pr,payoff_under_drift,nab,0.003214979590474809,0.00043245473799934884,0.007783651136700383,True
+periodic_refit,ewma,variance,auc_pr,payoff_under_drift,smap,-0.004192789196717118,-0.011693191693527286,0.0009539815656168692,False
+periodic_refit,ewma,variance,auc_pr,payoff_under_drift,smd,0.0014644358466591742,-0.0004278265761128816,0.0035356977346516437,False
+periodic_refit,ewma,variance,auc_pr,payoff_under_drift,POOLED(mean over datasets),0.0005342650226195546,-0.0016300762603930045,0.002553778751048568,False
+periodic_refit,ewma,variance,auc_pr,payoff_extra_due_to_drift,msl,-0.0012853257149519344,-0.002520884646031257,-0.0002797740950027471,True
+periodic_refit,ewma,variance,auc_pr,payoff_extra_due_to_drift,nab,-0.000775563931632123,-0.001514360249749778,-0.00019251422591665495,True
+periodic_refit,ewma,variance,auc_pr,payoff_extra_due_to_drift,smap,0.0055711836360108295,-0.001777637769574868,0.018474555690799425,False
+periodic_refit,ewma,variance,auc_pr,payoff_extra_due_to_drift,smd,-0.00018277401599165098,-0.0006754909072214973,0.00019972947476921645,False
+periodic_refit,ewma,variance,auc_pr,payoff_extra_due_to_drift,POOLED(mean over datasets),0.0008318799933587803,-0.0010892544359388532,0.004075326879991173,False
+periodic_refit,ewma,variance,pa_f1_fixed,payoff_on_clean,msl,-0.0006874990861097441,-0.0029004860851449487,0.0008379888268157165,False
+periodic_refit,ewma,variance,pa_f1_fixed,payoff_on_clean,nab,-0.0025025022773381353,-0.010450967824629594,0.002121183477602709,False
+periodic_refit,ewma,variance,pa_f1_fixed,payoff_on_clean,smap,-0.008793756088846904,-0.031235652596984447,0.004097725208762504,False
+periodic_refit,ewma,variance,pa_f1_fixed,payoff_on_clean,smd,0.00408425978948439,0.0017110566223646373,0.006404985949964126,True
+periodic_refit,ewma,variance,pa_f1_fixed,payoff_on_clean,POOLED(mean over datasets),-0.001974874415702598,-0.008080641961959125,0.0021293939538553613,False
+periodic_refit,ewma,variance,pa_f1_fixed,payoff_under_drift,msl,-0.00024483076301603883,-0.0005238606467616837,6.544801027986713e-05,False
+periodic_refit,ewma,variance,pa_f1_fixed,payoff_under_drift,nab,-0.0029466097480531942,-0.010634774712461886,0.0016791489210471486,False
+periodic_refit,ewma,variance,pa_f1_fixed,payoff_under_drift,smap,-0.009549647352172359,-0.031681456111445606,0.0026521389686903077,False
+periodic_refit,ewma,variance,pa_f1_fixed,payoff_under_drift,smd,0.0040476342387455715,0.002091535585889692,0.006003732891601451,True
+periodic_refit,ewma,variance,pa_f1_fixed,payoff_under_drift,POOLED(mean over datasets),-0.002173363406124005,-0.00808423932552789,0.0016993262555556562,False
+periodic_refit,ewma,variance,pa_f1_fixed,payoff_extra_due_to_drift,msl,0.00044266832309370534,-0.0007725408165358494,0.0022770851373926982,False
+periodic_refit,ewma,variance,pa_f1_fixed,payoff_extra_due_to_drift,nab,-0.00044410747071505863,-0.0014690119060358942,0.0004464173979271171,False
+periodic_refit,ewma,variance,pa_f1_fixed,payoff_extra_due_to_drift,smap,-0.0007558912633254544,-0.0017022616299612696,-0.00011145790099934509,True
+periodic_refit,ewma,variance,pa_f1_fixed,payoff_extra_due_to_drift,smd,-3.662555073881875e-05,-0.00048610421296534366,0.00041285311148770625,False
+periodic_refit,ewma,variance,pa_f1_fixed,payoff_extra_due_to_drift,POOLED(mean over datasets),-0.00019848899042140662,-0.0006848967547964379,0.0003196425964583206,False
+periodic_refit,ewma,variance,range_f1_fixed,payoff_on_clean,msl,0.0005743944952617,-0.0049505539644457,0.00580446680665094,False
+periodic_refit,ewma,variance,range_f1_fixed,payoff_on_clean,nab,-0.001201245610101472,-0.00447856852651168,0.00130379210285148,False
+periodic_refit,ewma,variance,range_f1_fixed,payoff_on_clean,smap,0.00036273082530131065,-0.004301443098814622,0.004949521179404806,False
+periodic_refit,ewma,variance,range_f1_fixed,payoff_on_clean,smd,0.005067911276286086,0.0027593721763745473,0.008526954914161744,True
+periodic_refit,ewma,variance,range_f1_fixed,payoff_on_clean,POOLED(mean over datasets),0.001200947746686906,-0.000855213386032746,0.0031522975857442214,False
+periodic_refit,ewma,variance,range_f1_fixed,payoff_under_drift,msl,0.0014032412897896896,-0.003961913190196428,0.006016053138657362,False
+periodic_refit,ewma,variance,range_f1_fixed,payoff_under_drift,nab,-0.0007711981640572363,-0.002939235682469815,0.0012684364962558506,False
+periodic_refit,ewma,variance,range_f1_fixed,payoff_under_drift,smap,0.0003717969038700811,-0.004260588881131753,0.004910382989718854,False
+periodic_refit,ewma,variance,range_f1_fixed,payoff_under_drift,smd,0.005420150940158179,0.0036078543352458755,0.007830860505842559,True
+periodic_refit,ewma,variance,range_f1_fixed,payoff_under_drift,POOLED(mean over datasets),0.0016059977424401784,-0.00033349856447578523,0.003400926657899995,False
+periodic_refit,ewma,variance,range_f1_fixed,payoff_extra_due_to_drift,msl,0.00082884679452799,3.8302837155365605e-05,0.002057331172424283,True
+periodic_refit,ewma,variance,range_f1_fixed,payoff_extra_due_to_drift,nab,0.00043004744604423597,-0.00033242444628134234,0.0015396870373217185,False
+periodic_refit,ewma,variance,range_f1_fixed,payoff_extra_due_to_drift,smap,9.066078568770438e-06,-0.0005510682423990587,0.0005764440801060141,False
+periodic_refit,ewma,variance,range_f1_fixed,payoff_extra_due_to_drift,smd,0.00035223966387209295,-0.0011651645019327517,0.0024313877537319884,False
+periodic_refit,ewma,variance,range_f1_fixed,payoff_extra_due_to_drift,POOLED(mean over datasets),0.00040504999575327236,-0.00012625806640564297,0.0010141191632245651,False
+periodic_refit,ewma_slow,mean,auc_pr,payoff_on_clean,msl,0.02330164276262133,-0.0036907509926417,0.07370137473106171,False
+periodic_refit,ewma_slow,mean,auc_pr,payoff_on_clean,nab,-0.026667476868930028,-0.06649493258115759,0.003974285299585263,False
+periodic_refit,ewma_slow,mean,auc_pr,payoff_on_clean,smap,0.005854209158399398,-0.0770949777959103,0.1024123521923415,False
+periodic_refit,ewma_slow,mean,auc_pr,payoff_on_clean,smd,-0.06581401645807032,-0.12975675697791994,-0.00113984492734307,True
+periodic_refit,ewma_slow,mean,auc_pr,payoff_on_clean,POOLED(mean over datasets),-0.015831410351494903,-0.04432328460191175,0.014904534731206736,False
+periodic_refit,ewma_slow,mean,auc_pr,payoff_under_drift,msl,0.028627859166731568,-0.014304543618507368,0.10362127182349176,False
+periodic_refit,ewma_slow,mean,auc_pr,payoff_under_drift,nab,-0.02588861760515121,-0.06501235603159995,0.002233618712622056,False
+periodic_refit,ewma_slow,mean,auc_pr,payoff_under_drift,smap,-0.021118989700822946,-0.06434673466186544,0.021136434578138515,False
+periodic_refit,ewma_slow,mean,auc_pr,payoff_under_drift,smd,-0.054786645718485995,-0.10741728633923187,0.004907344337699568,False
+periodic_refit,ewma_slow,mean,auc_pr,payoff_under_drift,POOLED(mean over datasets),-0.018291598464432145,-0.042294023053635145,0.008758714676131003,False
+periodic_refit,ewma_slow,mean,auc_pr,payoff_extra_due_to_drift,msl,0.005326216404110238,-0.013426079072775949,0.03171811230856855,False
+periodic_refit,ewma_slow,mean,auc_pr,payoff_extra_due_to_drift,nab,0.0007788592637788191,-0.013335026137933616,0.013691094857229408,False
+periodic_refit,ewma_slow,mean,auc_pr,payoff_extra_due_to_drift,smap,-0.026973198859222343,-0.08008212403474245,0.011825123241203309,False
+periodic_refit,ewma_slow,mean,auc_pr,payoff_extra_due_to_drift,smd,0.011027370739584338,-0.00025285312607726905,0.028260121775511765,False
+periodic_refit,ewma_slow,mean,auc_pr,payoff_extra_due_to_drift,POOLED(mean over datasets),-0.0024601881129372367,-0.017264294493370202,0.01017562030804482,False
+periodic_refit,ewma_slow,mean,pa_f1_fixed,payoff_on_clean,msl,-0.0002261523198751725,-0.007088756929193862,0.006923040955512794,False
+periodic_refit,ewma_slow,mean,pa_f1_fixed,payoff_on_clean,nab,-0.004475680853618144,-0.013819490516038284,0.0024279897071599003,False
+periodic_refit,ewma_slow,mean,pa_f1_fixed,payoff_on_clean,smap,0.10788313488156702,-0.00968392868863229,0.3333333333333333,False
+periodic_refit,ewma_slow,mean,pa_f1_fixed,payoff_on_clean,smd,-0.07599549794533678,-0.1255377682069711,-0.04175653898007552,True
+periodic_refit,ewma_slow,mean,pa_f1_fixed,payoff_on_clean,POOLED(mean over datasets),0.006796450940684231,-0.029743539165186204,0.06802779521328312,False
+periodic_refit,ewma_slow,mean,pa_f1_fixed,payoff_under_drift,msl,-0.006013591857593396,-0.017459445262938772,0.004085395010069811,False
+periodic_refit,ewma_slow,mean,pa_f1_fixed,payoff_under_drift,nab,0.0026057589113291377,-0.01137860329718179,0.01805786034029998,False
+periodic_refit,ewma_slow,mean,pa_f1_fixed,payoff_under_drift,smap,0.08059494126982877,-0.05049471342346524,0.3050924374031718,False
+periodic_refit,ewma_slow,mean,pa_f1_fixed,payoff_under_drift,smd,-0.07681166576940032,-0.1252724546759519,-0.04261809314275826,True
+periodic_refit,ewma_slow,mean,pa_f1_fixed,payoff_under_drift,POOLED(mean over datasets),9.386063854104759e-05,-0.036385377954507025,0.058949906830408245,False
+periodic_refit,ewma_slow,mean,pa_f1_fixed,payoff_extra_due_to_drift,msl,-0.005787439537718224,-0.01653513096200863,0.001770549219270819,False
+periodic_refit,ewma_slow,mean,pa_f1_fixed,payoff_extra_due_to_drift,nab,0.007081439764947282,-0.00018067075951457134,0.019139003906781745,False
+periodic_refit,ewma_slow,mean,pa_f1_fixed,payoff_extra_due_to_drift,smap,-0.027288193611738242,-0.0580065572238113,-0.0032457659164545185,True
+periodic_refit,ewma_slow,mean,pa_f1_fixed,payoff_extra_due_to_drift,smd,-0.0008161678240635442,-0.0018701855467123808,0.00021850234867575312,False
+periodic_refit,ewma_slow,mean,pa_f1_fixed,payoff_extra_due_to_drift,POOLED(mean over datasets),-0.006702590302143182,-0.015323355220621218,0.00024918854665054104,False
+periodic_refit,ewma_slow,mean,range_f1_fixed,payoff_on_clean,msl,0.01962205284063076,-0.006395561623442461,0.059676439237968434,False
+periodic_refit,ewma_slow,mean,range_f1_fixed,payoff_on_clean,nab,0.0031370799185590492,-0.0008577021507233432,0.00914641986615981,False
+periodic_refit,ewma_slow,mean,range_f1_fixed,payoff_on_clean,smap,0.058781384616293945,-0.0016576030054519528,0.17839201955248132,False
+periodic_refit,ewma_slow,mean,range_f1_fixed,payoff_on_clean,smd,-0.034678426944106035,-0.06731933411198161,0.00045983019532723057,False
+periodic_refit,ewma_slow,mean,range_f1_fixed,payoff_on_clean,POOLED(mean over datasets),0.011715522607844432,-0.011972695437080122,0.04572397358551341,False
+periodic_refit,ewma_slow,mean,range_f1_fixed,payoff_under_drift,msl,0.022504368901119308,-0.007089544881025306,0.06797359773953368,False
+periodic_refit,ewma_slow,mean,range_f1_fixed,payoff_under_drift,nab,0.0017913749526359815,-0.004125962455555907,0.008999603554175227,False
+periodic_refit,ewma_slow,mean,range_f1_fixed,payoff_under_drift,smap,0.056636684819001665,-0.0015780437119822747,0.17152006526909475,False
+periodic_refit,ewma_slow,mean,range_f1_fixed,payoff_under_drift,smd,-0.030678773800297064,-0.06624554094918901,0.0019472022236499138,False
+periodic_refit,ewma_slow,mean,range_f1_fixed,payoff_under_drift,POOLED(mean over datasets),0.012563413718114974,-0.011032293274974302,0.04646970111261128,False
+periodic_refit,ewma_slow,mean,range_f1_fixed,payoff_extra_due_to_drift,msl,0.0028823160604885467,-0.0009109736021839208,0.00851414884616633,False
+periodic_refit,ewma_slow,mean,range_f1_fixed,payoff_extra_due_to_drift,nab,-0.0013457049659230675,-0.004804706628781105,0.0010040287436915262,False
+periodic_refit,ewma_slow,mean,range_f1_fixed,payoff_extra_due_to_drift,smap,-0.0021446997972922707,-0.007429590278157719,0.001112183423149742,False
+periodic_refit,ewma_slow,mean,range_f1_fixed,payoff_extra_due_to_drift,smd,0.00399965314380897,0.00017975632332588217,0.010218542853393667,True
+periodic_refit,ewma_slow,mean,range_f1_fixed,payoff_extra_due_to_drift,POOLED(mean over datasets),0.0008478911102705446,-0.001347054511668618,0.0033526607580672235,False
+periodic_refit,ewma_slow,variance,auc_pr,payoff_on_clean,msl,0.02330164276262133,-0.0036907509926417,0.07370137473106171,False
+periodic_refit,ewma_slow,variance,auc_pr,payoff_on_clean,nab,-0.026667476868930028,-0.06649493258115759,0.003974285299585263,False
+periodic_refit,ewma_slow,variance,auc_pr,payoff_on_clean,smap,0.005854209158399398,-0.0770949777959103,0.1024123521923415,False
+periodic_refit,ewma_slow,variance,auc_pr,payoff_on_clean,smd,-0.06581401645807032,-0.12975675697791994,-0.00113984492734307,True
+periodic_refit,ewma_slow,variance,auc_pr,payoff_on_clean,POOLED(mean over datasets),-0.015831410351494903,-0.04432328460191175,0.014904534731206736,False
+periodic_refit,ewma_slow,variance,auc_pr,payoff_under_drift,msl,0.025424936031773804,-0.0026035903007945644,0.0780764815767549,False
+periodic_refit,ewma_slow,variance,auc_pr,payoff_under_drift,nab,-0.01606481159286114,-0.050892435422470815,0.008088075251887856,False
+periodic_refit,ewma_slow,variance,auc_pr,payoff_under_drift,smap,-0.046210256498779675,-0.1431353995371841,0.02244893775724698,False
+periodic_refit,ewma_slow,variance,auc_pr,payoff_under_drift,smd,-0.056942100795730186,-0.10883747673061525,-0.002965383239650306,True
+periodic_refit,ewma_slow,variance,auc_pr,payoff_under_drift,POOLED(mean over datasets),-0.0234480582138993,-0.05221637589142037,0.004328191684231675,False
+periodic_refit,ewma_slow,variance,auc_pr,payoff_extra_due_to_drift,msl,0.002123293269152474,-0.0008153310618234025,0.005263428159164604,False
+periodic_refit,ewma_slow,variance,auc_pr,payoff_extra_due_to_drift,nab,0.010602665276068885,0.0007356987641162824,0.02501058320275295,True
+periodic_refit,ewma_slow,variance,auc_pr,payoff_extra_due_to_drift,smap,-0.05206446565717907,-0.10276072726739507,-0.009740223040387836,True
+periodic_refit,ewma_slow,variance,auc_pr,payoff_extra_due_to_drift,smd,0.008871915662340144,-0.0016317807411979786,0.02098784774365387,False
+periodic_refit,ewma_slow,variance,auc_pr,payoff_extra_due_to_drift,POOLED(mean over datasets),-0.007616647862404393,-0.020889615504063905,0.004158757336377675,False
+periodic_refit,ewma_slow,variance,pa_f1_fixed,payoff_on_clean,msl,-0.0002261523198751725,-0.007088756929193862,0.006923040955512794,False
+periodic_refit,ewma_slow,variance,pa_f1_fixed,payoff_on_clean,nab,-0.004475680853618144,-0.013819490516038284,0.0024279897071599003,False
+periodic_refit,ewma_slow,variance,pa_f1_fixed,payoff_on_clean,smap,0.10788313488156702,-0.00968392868863229,0.3333333333333333,False
+periodic_refit,ewma_slow,variance,pa_f1_fixed,payoff_on_clean,smd,-0.07599549794533678,-0.1255377682069711,-0.04175653898007552,True
+periodic_refit,ewma_slow,variance,pa_f1_fixed,payoff_on_clean,POOLED(mean over datasets),0.006796450940684231,-0.029743539165186204,0.06802779521328312,False
+periodic_refit,ewma_slow,variance,pa_f1_fixed,payoff_under_drift,msl,0.008592561640172627,0.0014837559447256324,0.016615428483221714,True
+periodic_refit,ewma_slow,variance,pa_f1_fixed,payoff_under_drift,nab,0.006817560450552654,-0.007772321248052118,0.022390254884286063,False
+periodic_refit,ewma_slow,variance,pa_f1_fixed,payoff_under_drift,smap,0.06409894066315747,-0.08360745496283833,0.3032909595258188,False
+periodic_refit,ewma_slow,variance,pa_f1_fixed,payoff_under_drift,smd,-0.0786249458024989,-0.13158190148049725,-0.042733052156661594,True
+periodic_refit,ewma_slow,variance,pa_f1_fixed,payoff_under_drift,POOLED(mean over datasets),0.00022102923784596273,-0.03902156744519555,0.06267290896002277,False
+periodic_refit,ewma_slow,variance,pa_f1_fixed,payoff_extra_due_to_drift,msl,0.0088187139600478,0.003449030476112802,0.015974469706905463,True
+periodic_refit,ewma_slow,variance,pa_f1_fixed,payoff_extra_due_to_drift,nab,0.011293241304170799,0.0023924079773461364,0.023015419562085165,True
+periodic_refit,ewma_slow,variance,pa_f1_fixed,payoff_extra_due_to_drift,smap,-0.043784194218409546,-0.09672209589358699,-0.0053394251372052455,True
+periodic_refit,ewma_slow,variance,pa_f1_fixed,payoff_extra_due_to_drift,smd,-0.0026294478571621226,-0.006268755843103879,-0.0006180073307584891,True
+periodic_refit,ewma_slow,variance,pa_f1_fixed,payoff_extra_due_to_drift,POOLED(mean over datasets),-0.006575421702838267,-0.019672710088816214,0.003713245195259507,False
+periodic_refit,ewma_slow,variance,range_f1_fixed,payoff_on_clean,msl,0.01962205284063076,-0.006395561623442461,0.059676439237968434,False
+periodic_refit,ewma_slow,variance,range_f1_fixed,payoff_on_clean,nab,0.0031370799185590492,-0.0008577021507233432,0.00914641986615981,False
+periodic_refit,ewma_slow,variance,range_f1_fixed,payoff_on_clean,smap,0.058781384616293945,-0.0016576030054519528,0.17839201955248132,False
+periodic_refit,ewma_slow,variance,range_f1_fixed,payoff_on_clean,smd,-0.034678426944106035,-0.06731933411198161,0.00045983019532723057,False
+periodic_refit,ewma_slow,variance,range_f1_fixed,payoff_on_clean,POOLED(mean over datasets),0.011715522607844432,-0.011972695437080122,0.04572397358551341,False
+periodic_refit,ewma_slow,variance,range_f1_fixed,payoff_under_drift,msl,0.012192873640575084,-0.01114124677501223,0.050893120621243695,False
+periodic_refit,ewma_slow,variance,range_f1_fixed,payoff_under_drift,nab,0.00039042470453830996,-0.007156096019448636,0.008534612961684637,False
+periodic_refit,ewma_slow,variance,range_f1_fixed,payoff_under_drift,smap,0.054375140560846004,-0.004294966571679824,0.16992304484393841,False
+periodic_refit,ewma_slow,variance,range_f1_fixed,payoff_under_drift,smd,-0.03288046575798008,-0.06864249696054069,0.00024172250010751802,False
+periodic_refit,ewma_slow,variance,range_f1_fixed,payoff_under_drift,POOLED(mean over datasets),0.00851949328699483,-0.01482144685260645,0.041577296296723194,False
+periodic_refit,ewma_slow,variance,range_f1_fixed,payoff_extra_due_to_drift,msl,-0.007429179200055676,-0.018094669385645742,-0.0005880647878385695,True
+periodic_refit,ewma_slow,variance,range_f1_fixed,payoff_extra_due_to_drift,nab,-0.0027466552140207393,-0.009130580856537066,0.0024822967563444278,False
+periodic_refit,ewma_slow,variance,range_f1_fixed,payoff_extra_due_to_drift,smap,-0.004406244055447924,-0.009337423904417205,-0.0011121097450894936,True
+periodic_refit,ewma_slow,variance,range_f1_fixed,payoff_extra_due_to_drift,smd,0.0017979611861259515,-0.003046778199110169,0.00714207575546792,False
+periodic_refit,ewma_slow,variance,range_f1_fixed,payoff_extra_due_to_drift,POOLED(mean over datasets),-0.003196029320849597,-0.006440064444252785,-0.00013154864309822083,True
+periodic_refit,hst,mean,auc_pr,payoff_on_clean,msl,0.0013286624117766134,-0.007415892539048989,0.012535941951516177,False
+periodic_refit,hst,mean,auc_pr,payoff_on_clean,nab,0.00334022932099613,-0.0023688090868499707,0.011344659091215327,False
+periodic_refit,hst,mean,auc_pr,payoff_on_clean,smap,-0.008996382280970409,-0.02968802183896193,0.00939581279986605,False
+periodic_refit,hst,mean,auc_pr,payoff_on_clean,smd,-0.0013757191319440551,-0.02561112720797302,0.01794616407319886,False
+periodic_refit,hst,mean,auc_pr,payoff_on_clean,POOLED(mean over datasets),-0.0014258024200354304,-0.00963965593910281,0.00605945269269105,False
+periodic_refit,hst,mean,auc_pr,payoff_under_drift,msl,0.023772405883791804,-0.008395991183589215,0.07249581391278355,False
+periodic_refit,hst,mean,auc_pr,payoff_under_drift,nab,0.003018439618881542,-0.005790395277074283,0.010964430030743866,False
+periodic_refit,hst,mean,auc_pr,payoff_under_drift,smap,0.0013128098823009964,-0.011021968394362307,0.013801533580384856,False
+periodic_refit,hst,mean,auc_pr,payoff_under_drift,smd,-0.004900752034542567,-0.028072971938472385,0.009398895762692976,False
+periodic_refit,hst,mean,auc_pr,payoff_under_drift,POOLED(mean over datasets),0.005800725837607944,-0.005719498098214578,0.01864073332325358,False
+periodic_refit,hst,mean,auc_pr,payoff_extra_due_to_drift,msl,0.022443743472015186,-0.005125781438085586,0.0588447476080945,False
+periodic_refit,hst,mean,auc_pr,payoff_extra_due_to_drift,nab,-0.00032178970211458875,-0.006748497448086317,0.00493935528164533,False
+periodic_refit,hst,mean,auc_pr,payoff_extra_due_to_drift,smap,0.010309192163271407,-0.0035086016752764533,0.023216146857702326,False
+periodic_refit,hst,mean,auc_pr,payoff_extra_due_to_drift,smd,-0.00352503290259851,-0.010305474606489269,0.0032554088012922483,False
+periodic_refit,hst,mean,auc_pr,payoff_extra_due_to_drift,POOLED(mean over datasets),0.007226528257643374,-0.0011153799064423863,0.017019175358617564,False
+periodic_refit,hst,mean,pa_f1_fixed,payoff_on_clean,msl,0.008907170644861158,-0.0020873433958869354,0.02868348483073228,False
+periodic_refit,hst,mean,pa_f1_fixed,payoff_on_clean,nab,0.004797774168993944,-0.02525724475919558,0.03865728042216408,False
+periodic_refit,hst,mean,pa_f1_fixed,payoff_on_clean,smap,0.01042968412589836,-0.005116963516946088,0.029287834729991604,False
+periodic_refit,hst,mean,pa_f1_fixed,payoff_on_clean,smd,0.03853777512657552,-0.04509726165084741,0.10506061740548249,False
+periodic_refit,hst,mean,pa_f1_fixed,payoff_on_clean,POOLED(mean over datasets),0.015668101016582246,-0.005921276759395273,0.03597095995079347,False
+periodic_refit,hst,mean,pa_f1_fixed,payoff_under_drift,msl,-0.023498028113298233,-0.03402563046876197,-0.010041562313825478,True
+periodic_refit,hst,mean,pa_f1_fixed,payoff_under_drift,nab,0.03581194949132293,0.006984304269339327,0.06799840532010377,True
+periodic_refit,hst,mean,pa_f1_fixed,payoff_under_drift,smap,-0.006728935286731896,-0.03153970798780482,0.014959182325588237,False
+periodic_refit,hst,mean,pa_f1_fixed,payoff_under_drift,smd,0.008288602194024518,-0.06136133623421299,0.07752670872812624,False
+periodic_refit,hst,mean,pa_f1_fixed,payoff_under_drift,POOLED(mean over datasets),0.0034683970713293294,-0.017241132223949768,0.021926020412393395,False
+periodic_refit,hst,mean,pa_f1_fixed,payoff_extra_due_to_drift,msl,-0.03240519875815939,-0.04235288096057312,-0.022866704998170412,True
+periodic_refit,hst,mean,pa_f1_fixed,payoff_extra_due_to_drift,nab,0.03101417532232899,-0.00010493447303605857,0.06932527347885868,False
+periodic_refit,hst,mean,pa_f1_fixed,payoff_extra_due_to_drift,smap,-0.017158619412630256,-0.0456452124026402,0.008385874212437451,False
+periodic_refit,hst,mean,pa_f1_fixed,payoff_extra_due_to_drift,smd,-0.030249172932551006,-0.0651249893562253,0.0024612042593890973,False
+periodic_refit,hst,mean,pa_f1_fixed,payoff_extra_due_to_drift,POOLED(mean over datasets),-0.012199703945252917,-0.02666542060690599,0.0016727746932108053,False
+periodic_refit,hst,mean,range_f1_fixed,payoff_on_clean,msl,-0.002087245537712798,-0.010216159939056082,0.0036764380268244955,False
+periodic_refit,hst,mean,range_f1_fixed,payoff_on_clean,nab,-0.0002579672255123906,-0.0038333181745984733,0.0020437036952271094,False
+periodic_refit,hst,mean,range_f1_fixed,payoff_on_clean,smap,0.0021061611387280152,-0.0031307684541495,0.007794537617064707,False
+periodic_refit,hst,mean,range_f1_fixed,payoff_on_clean,smd,0.010889515917112558,-0.00894820779970868,0.029616887255409213,False
+periodic_refit,hst,mean,range_f1_fixed,payoff_on_clean,POOLED(mean over datasets),0.0026626160731538463,-0.003081193680312488,0.007966886612847744,False
+periodic_refit,hst,mean,range_f1_fixed,payoff_under_drift,msl,-0.0023758442362928982,-0.011932253077073206,0.008657821746076119,False
+periodic_refit,hst,mean,range_f1_fixed,payoff_under_drift,nab,0.00010592328562857245,-0.003489643773783417,0.002997925527664985,False
+periodic_refit,hst,mean,range_f1_fixed,payoff_under_drift,smap,-0.0015674718670742789,-0.0032217298846689653,-5.5846849783464605e-05,True
+periodic_refit,hst,mean,range_f1_fixed,payoff_under_drift,smd,0.0023386812067667183,-0.01438099221174775,0.016497547281500446,False
+periodic_refit,hst,mean,range_f1_fixed,payoff_under_drift,POOLED(mean over datasets),-0.00037467790274297154,-0.00514558244424791,0.00433069825790253,False
+periodic_refit,hst,mean,range_f1_fixed,payoff_extra_due_to_drift,msl,-0.0002885986985801007,-0.013803277536804848,0.018086996988253456,False
+periodic_refit,hst,mean,range_f1_fixed,payoff_extra_due_to_drift,nab,0.00036389051114096296,-0.0036418691157483955,0.003488247429167192,False
+periodic_refit,hst,mean,range_f1_fixed,payoff_extra_due_to_drift,smap,-0.0036736330058022935,-0.010518981292424717,0.00223970016563815,False
+periodic_refit,hst,mean,range_f1_fixed,payoff_extra_due_to_drift,smd,-0.008550834710345834,-0.019039675893219962,-0.0015586049600172093,True
+periodic_refit,hst,mean,range_f1_fixed,payoff_extra_due_to_drift,POOLED(mean over datasets),-0.0030372939758968164,-0.007837423462823422,0.0024392334891179183,False
+periodic_refit,hst,variance,auc_pr,payoff_on_clean,msl,0.0013286624117766134,-0.007415892539048989,0.012535941951516177,False
+periodic_refit,hst,variance,auc_pr,payoff_on_clean,nab,0.00334022932099613,-0.0023688090868499707,0.011344659091215327,False
+periodic_refit,hst,variance,auc_pr,payoff_on_clean,smap,-0.008996382280970409,-0.02968802183896193,0.00939581279986605,False
+periodic_refit,hst,variance,auc_pr,payoff_on_clean,smd,-0.0013757191319440551,-0.02561112720797302,0.01794616407319886,False
+periodic_refit,hst,variance,auc_pr,payoff_on_clean,POOLED(mean over datasets),-0.0014258024200354304,-0.00963965593910281,0.00605945269269105,False
+periodic_refit,hst,variance,auc_pr,payoff_under_drift,msl,-0.0011895527069988032,-0.01146034763344333,0.011543966808359684,False
+periodic_refit,hst,variance,auc_pr,payoff_under_drift,nab,0.0030612286857805435,-0.0026061952141517627,0.01008285765574482,False
+periodic_refit,hst,variance,auc_pr,payoff_under_drift,smap,-0.008383904284386484,-0.02824916439978555,0.008600836346989927,False
+periodic_refit,hst,variance,auc_pr,payoff_under_drift,smd,-0.012287992756912385,-0.0503916843578152,0.009269211446302762,False
+periodic_refit,hst,variance,auc_pr,payoff_under_drift,POOLED(mean over datasets),-0.004700055265629282,-0.015703185525505616,0.0038323820490053324,False
+periodic_refit,hst,variance,auc_pr,payoff_extra_due_to_drift,msl,-0.0025182151187754164,-0.00666804436570693,0.0,False
+periodic_refit,hst,variance,auc_pr,payoff_extra_due_to_drift,nab,-0.00027900063521558614,-0.002214803667902327,0.0016809344084954079,False
+periodic_refit,hst,variance,auc_pr,payoff_extra_due_to_drift,smap,0.0006124779965839258,-0.0018813627619199162,0.003958657258369548,False
+periodic_refit,hst,variance,auc_pr,payoff_extra_due_to_drift,smd,-0.010912273624968325,-0.02885980174457494,0.005989130807958647,False
+periodic_refit,hst,variance,auc_pr,payoff_extra_due_to_drift,POOLED(mean over datasets),-0.0032742528455938506,-0.007958394261434281,0.0012089577557665833,False
+periodic_refit,hst,variance,pa_f1_fixed,payoff_on_clean,msl,0.008907170644861158,-0.0020873433958869354,0.02868348483073228,False
+periodic_refit,hst,variance,pa_f1_fixed,payoff_on_clean,nab,0.004797774168993944,-0.02525724475919558,0.03865728042216408,False
+periodic_refit,hst,variance,pa_f1_fixed,payoff_on_clean,smap,0.01042968412589836,-0.005116963516946088,0.029287834729991604,False
+periodic_refit,hst,variance,pa_f1_fixed,payoff_on_clean,smd,0.03853777512657552,-0.04509726165084741,0.10506061740548249,False
+periodic_refit,hst,variance,pa_f1_fixed,payoff_on_clean,POOLED(mean over datasets),0.015668101016582246,-0.005921276759395273,0.03597095995079347,False
+periodic_refit,hst,variance,pa_f1_fixed,payoff_under_drift,msl,0.00804635920895811,-0.0033752357999393525,0.028040869837160642,False
+periodic_refit,hst,variance,pa_f1_fixed,payoff_under_drift,nab,0.018194841284076165,0.0011152075898363588,0.04496063325002946,True
+periodic_refit,hst,variance,pa_f1_fixed,payoff_under_drift,smap,-0.017537684754257696,-0.07822982512297079,0.024768490814225688,False
+periodic_refit,hst,variance,pa_f1_fixed,payoff_under_drift,smd,0.02585186875899803,-0.05794248545760813,0.09611224785662667,False
+periodic_refit,hst,variance,pa_f1_fixed,payoff_under_drift,POOLED(mean over datasets),0.008638846124443652,-0.018425633618899935,0.03201025068803753,False
+periodic_refit,hst,variance,pa_f1_fixed,payoff_extra_due_to_drift,msl,-0.0008608114359030479,-0.0021789960381011038,0.0,False
+periodic_refit,hst,variance,pa_f1_fixed,payoff_extra_due_to_drift,nab,0.01339706711508222,0.00039937767026911774,0.03755495062438488,True
+periodic_refit,hst,variance,pa_f1_fixed,payoff_extra_due_to_drift,smap,-0.02796736888015605,-0.08133746462420063,5.339717666328305e-05,False
+periodic_refit,hst,variance,pa_f1_fixed,payoff_extra_due_to_drift,smd,-0.01268590636757749,-0.03405331240676282,0.004937775071658058,False
+periodic_refit,hst,variance,pa_f1_fixed,payoff_extra_due_to_drift,POOLED(mean over datasets),-0.007029254892138593,-0.022854256666757736,0.005269675702964218,False
+periodic_refit,hst,variance,range_f1_fixed,payoff_on_clean,msl,-0.002087245537712798,-0.010216159939056082,0.0036764380268244955,False
+periodic_refit,hst,variance,range_f1_fixed,payoff_on_clean,nab,-0.0002579672255123906,-0.0038333181745984733,0.0020437036952271094,False
+periodic_refit,hst,variance,range_f1_fixed,payoff_on_clean,smap,0.0021061611387280152,-0.0031307684541495,0.007794537617064707,False
+periodic_refit,hst,variance,range_f1_fixed,payoff_on_clean,smd,0.010889515917112558,-0.00894820779970868,0.029616887255409213,False
+periodic_refit,hst,variance,range_f1_fixed,payoff_on_clean,POOLED(mean over datasets),0.0026626160731538463,-0.003081193680312488,0.007966886612847744,False
+periodic_refit,hst,variance,range_f1_fixed,payoff_under_drift,msl,-0.0026739353055082343,-0.011294454703558433,0.0033355507573825166,False
+periodic_refit,hst,variance,range_f1_fixed,payoff_under_drift,nab,-0.0001633037067359387,-0.005030656601285379,0.003381201477037925,False
+periodic_refit,hst,variance,range_f1_fixed,payoff_under_drift,smap,0.0012425873140844493,-0.004103242620111502,0.007364322023464691,False
+periodic_refit,hst,variance,range_f1_fixed,payoff_under_drift,smd,0.000827154790446432,-0.023828755767162514,0.020961309676254536,False
+periodic_refit,hst,variance,range_f1_fixed,payoff_under_drift,POOLED(mean over datasets),-0.00019187422692832287,-0.006958484106095517,0.005420929917246236,False
+periodic_refit,hst,variance,range_f1_fixed,payoff_extra_due_to_drift,msl,-0.0005866897677954356,-0.0012684643066793928,0.0,False
+periodic_refit,hst,variance,range_f1_fixed,payoff_extra_due_to_drift,nab,9.466351877645177e-05,-0.0013668421399453611,0.0016715884920381848,False
+periodic_refit,hst,variance,range_f1_fixed,payoff_extra_due_to_drift,smap,-0.0008635738246435659,-0.002023750872370217,4.999664359134698e-05,False
+periodic_refit,hst,variance,range_f1_fixed,payoff_extra_due_to_drift,smd,-0.010062361126666123,-0.018429596453537804,0.00023465884387795303,False
+periodic_refit,hst,variance,range_f1_fixed,payoff_extra_due_to_drift,POOLED(mean over datasets),-0.002854490300082168,-0.004972889702897806,-0.0003038789876967032,True
+periodic_refit,quant_ae/tiny,mean,auc_pr,payoff_on_clean,msl,0.004317470828039844,-0.0017909350895374896,0.013773290691074597,False
+periodic_refit,quant_ae/tiny,mean,auc_pr,payoff_on_clean,nab,0.006989996682463972,-0.014853656364616134,0.026303074079374916,False
+periodic_refit,quant_ae/tiny,mean,auc_pr,payoff_on_clean,smap,0.0038346941991891518,-0.0048355638188833676,0.015721298385727167,False
+periodic_refit,quant_ae/tiny,mean,auc_pr,payoff_on_clean,smd,0.0074809573137023366,0.0020798652841744684,0.012882049343230206,True
+periodic_refit,quant_ae/tiny,mean,auc_pr,payoff_on_clean,POOLED(mean over datasets),0.005655779755848826,-0.0006344158153093363,0.01171717163029635,False
+periodic_refit,quant_ae/tiny,mean,auc_pr,payoff_under_drift,msl,0.00949686246776119,0.0004043017339534642,0.027441939534906083,True
+periodic_refit,quant_ae/tiny,mean,auc_pr,payoff_under_drift,nab,-0.009549612162475971,-0.05662535332028989,0.02356003468635148,False
+periodic_refit,quant_ae/tiny,mean,auc_pr,payoff_under_drift,smap,0.008564897806030801,-0.00014202561537825519,0.019870630030322797,False
+periodic_refit,quant_ae/tiny,mean,auc_pr,payoff_under_drift,smd,0.02239110636206874,0.010445995983896122,0.03627060254170115,True
+periodic_refit,quant_ae/tiny,mean,auc_pr,payoff_under_drift,POOLED(mean over datasets),0.00772581361834619,-0.005008992849916579,0.018302049208363473,False
+periodic_refit,quant_ae/tiny,mean,auc_pr,payoff_extra_due_to_drift,msl,0.005179391639721346,-0.0006140571675939423,0.013870522303957808,False
+periodic_refit,quant_ae/tiny,mean,auc_pr,payoff_extra_due_to_drift,nab,-0.016539608844939938,-0.04288212033615032,-0.00039866981923440345,True
+periodic_refit,quant_ae/tiny,mean,auc_pr,payoff_extra_due_to_drift,smap,0.004730203606841651,-0.0007707808032558662,0.00981276408913231,False
+periodic_refit,quant_ae/tiny,mean,auc_pr,payoff_extra_due_to_drift,smd,0.014910149048366402,0.005787100129866314,0.02375502621860183,True
+periodic_refit,quant_ae/tiny,mean,auc_pr,payoff_extra_due_to_drift,POOLED(mean over datasets),0.002070033862497366,-0.005712645399853658,0.008206623178735486,False
+periodic_refit,quant_ae/tiny,mean,pa_f1_fixed,payoff_on_clean,msl,0.00029425106159806827,-0.0002040490993145072,0.0010868022841087122,False
+periodic_refit,quant_ae/tiny,mean,pa_f1_fixed,payoff_on_clean,nab,0.041260301804524,0.008370534705949806,0.08350694017422482,True
+periodic_refit,quant_ae/tiny,mean,pa_f1_fixed,payoff_on_clean,smap,-0.0003028626169268064,-0.0007193797837972178,0.0,False
+periodic_refit,quant_ae/tiny,mean,pa_f1_fixed,payoff_on_clean,smd,0.0046435183507379995,-0.00011219011520193036,0.011969984840074435,False
+periodic_refit,quant_ae/tiny,mean,pa_f1_fixed,payoff_on_clean,POOLED(mean over datasets),0.011473802149983316,0.0031333961220535744,0.022357061091634132,True
+periodic_refit,quant_ae/tiny,mean,pa_f1_fixed,payoff_under_drift,msl,0.0005460410528778474,-1.7274785816003466e-05,0.0016553979444495458,False
+periodic_refit,quant_ae/tiny,mean,pa_f1_fixed,payoff_under_drift,nab,0.07561534393309671,0.021312816069213838,0.15682590976485783,True
+periodic_refit,quant_ae/tiny,mean,pa_f1_fixed,payoff_under_drift,smap,6.464212498325646e-05,-0.00022470132394995259,0.0004851087482407145,False
+periodic_refit,quant_ae/tiny,mean,pa_f1_fixed,payoff_under_drift,smd,0.07366324616815141,0.028206775472811953,0.12074504749604051,True
+periodic_refit,quant_ae/tiny,mean,pa_f1_fixed,payoff_under_drift,POOLED(mean over datasets),0.037472318319777306,0.018601558709543126,0.06175547529235675,True
+periodic_refit,quant_ae/tiny,mean,pa_f1_fixed,payoff_extra_due_to_drift,msl,0.00025178999127977917,-0.0010245441796092108,0.001717656048949047,False
+periodic_refit,quant_ae/tiny,mean,pa_f1_fixed,payoff_extra_due_to_drift,nab,0.03435504212857272,0.006896155968975401,0.0756109593960019,True
+periodic_refit,quant_ae/tiny,mean,pa_f1_fixed,payoff_extra_due_to_drift,smap,0.0003675047419100629,0.0,0.0007720831295316785,False
+periodic_refit,quant_ae/tiny,mean,pa_f1_fixed,payoff_extra_due_to_drift,smd,0.0690197278174134,0.027211389134304365,0.11082806650052243,True
+periodic_refit,quant_ae/tiny,mean,pa_f1_fixed,payoff_extra_due_to_drift,POOLED(mean over datasets),0.02599851616979399,0.012060251908099385,0.04090076554626619,True
+periodic_refit,quant_ae/tiny,mean,range_f1_fixed,payoff_on_clean,msl,0.0005200200078582498,-0.0012965965312015325,0.002856656554776282,False
+periodic_refit,quant_ae/tiny,mean,range_f1_fixed,payoff_on_clean,nab,-6.820020011640574e-05,-0.012734045852437238,0.010809449047527283,False
+periodic_refit,quant_ae/tiny,mean,range_f1_fixed,payoff_on_clean,smap,-0.0002857858032013928,-0.0008077363775778522,0.0,False
+periodic_refit,quant_ae/tiny,mean,range_f1_fixed,payoff_on_clean,smd,-0.00026163702648805025,-0.012382469772513347,0.010150670317516822,False
+periodic_refit,quant_ae/tiny,mean,range_f1_fixed,payoff_on_clean,POOLED(mean over datasets),-2.390075548689975e-05,-0.004155932500814348,0.0038957922984763694,False
+periodic_refit,quant_ae/tiny,mean,range_f1_fixed,payoff_under_drift,msl,-0.0031477659759056474,-0.00854374046695425,0.00014820269715507434,False
+periodic_refit,quant_ae/tiny,mean,range_f1_fixed,payoff_under_drift,nab,-0.001230698378862085,-0.01905495407698359,0.019178749588861975,False
+periodic_refit,quant_ae/tiny,mean,range_f1_fixed,payoff_under_drift,smap,3.597641878293068e-05,-0.00011732758073160442,0.00018176095588235818,False
+periodic_refit,quant_ae/tiny,mean,range_f1_fixed,payoff_under_drift,smd,0.031203082059923237,0.014188146684453989,0.04728271577946222,True
+periodic_refit,quant_ae/tiny,mean,range_f1_fixed,payoff_under_drift,POOLED(mean over datasets),0.0067151485309846085,0.0002813258585177798,0.01343119593848876,True
+periodic_refit,quant_ae/tiny,mean,range_f1_fixed,payoff_extra_due_to_drift,msl,-0.003667785983763898,-0.010968198177996689,0.0001487789359809977,False
+periodic_refit,quant_ae/tiny,mean,range_f1_fixed,payoff_extra_due_to_drift,nab,-0.0011624981787456796,-0.0195328642053885,0.017561554809909685,False
+periodic_refit,quant_ae/tiny,mean,range_f1_fixed,payoff_extra_due_to_drift,smap,0.00032176222198432346,-0.00010721564128642846,0.0009843123794000736,False
+periodic_refit,quant_ae/tiny,mean,range_f1_fixed,payoff_extra_due_to_drift,smd,0.0314647190864113,0.009187188728828146,0.05788317288335474,True
+periodic_refit,quant_ae/tiny,mean,range_f1_fixed,payoff_extra_due_to_drift,POOLED(mean over datasets),0.00673904928647151,-0.0009917969769242191,0.015179120444693134,False
+periodic_refit,quant_ae/tiny,variance,auc_pr,payoff_on_clean,msl,0.004317470828039844,-0.0017909350895374896,0.013773290691074597,False
+periodic_refit,quant_ae/tiny,variance,auc_pr,payoff_on_clean,nab,0.006989996682463972,-0.014853656364616134,0.026303074079374916,False
+periodic_refit,quant_ae/tiny,variance,auc_pr,payoff_on_clean,smap,0.0038346941991891518,-0.0048355638188833676,0.015721298385727167,False
+periodic_refit,quant_ae/tiny,variance,auc_pr,payoff_on_clean,smd,0.0074809573137023366,0.0020798652841744684,0.012882049343230206,True
+periodic_refit,quant_ae/tiny,variance,auc_pr,payoff_on_clean,POOLED(mean over datasets),0.005655779755848826,-0.0006344158153093363,0.01171717163029635,False
+periodic_refit,quant_ae/tiny,variance,auc_pr,payoff_under_drift,msl,0.008712011971852215,-0.000608282325116239,0.026865336259195894,False
+periodic_refit,quant_ae/tiny,variance,auc_pr,payoff_under_drift,nab,0.0071489314438053205,-0.007486009477024808,0.02001052371218392,False
+periodic_refit,quant_ae/tiny,variance,auc_pr,payoff_under_drift,smap,0.0024127161639744097,-0.0038690062141472337,0.008951176574514679,False
+periodic_refit,quant_ae/tiny,variance,auc_pr,payoff_under_drift,smd,0.01860586133647725,0.00282918440199668,0.03545724567194586,True
+periodic_refit,quant_ae/tiny,variance,auc_pr,payoff_under_drift,POOLED(mean over datasets),0.009219880229027299,0.0026268758162759764,0.01642432092284268,True
+periodic_refit,quant_ae/tiny,variance,auc_pr,payoff_extra_due_to_drift,msl,0.004394541143812372,-0.0013885878260303185,0.013546986265911562,False
+periodic_refit,quant_ae/tiny,variance,auc_pr,payoff_extra_due_to_drift,nab,0.00015893476134134842,-0.006550136168081111,0.008058287414194423,False
+periodic_refit,quant_ae/tiny,variance,auc_pr,payoff_extra_due_to_drift,smap,-0.0014219780352147423,-0.008790266845716084,0.005725304817826482,False
+periodic_refit,quant_ae/tiny,variance,auc_pr,payoff_extra_due_to_drift,smd,0.011124904022774912,-0.0018665292136156642,0.024295192004443238,False
+periodic_refit,quant_ae/tiny,variance,auc_pr,payoff_extra_due_to_drift,POOLED(mean over datasets),0.0035641004731784727,-0.0008621420749550411,0.008284113261348331,False
+periodic_refit,quant_ae/tiny,variance,pa_f1_fixed,payoff_on_clean,msl,0.00029425106159806827,-0.0002040490993145072,0.0010868022841087122,False
+periodic_refit,quant_ae/tiny,variance,pa_f1_fixed,payoff_on_clean,nab,0.041260301804524,0.008370534705949806,0.08350694017422482,True
+periodic_refit,quant_ae/tiny,variance,pa_f1_fixed,payoff_on_clean,smap,-0.0003028626169268064,-0.0007193797837972178,0.0,False
+periodic_refit,quant_ae/tiny,variance,pa_f1_fixed,payoff_on_clean,smd,0.0046435183507379995,-0.00011219011520193036,0.011969984840074435,False
+periodic_refit,quant_ae/tiny,variance,pa_f1_fixed,payoff_on_clean,POOLED(mean over datasets),0.011473802149983316,0.0031333961220535744,0.022357061091634132,True
+periodic_refit,quant_ae/tiny,variance,pa_f1_fixed,payoff_under_drift,msl,0.00011868341447771834,-1.1103939816645456e-05,0.00028848724945559456,False
+periodic_refit,quant_ae/tiny,variance,pa_f1_fixed,payoff_under_drift,nab,0.04407561614813984,0.019753863378318456,0.07102465340876062,True
+periodic_refit,quant_ae/tiny,variance,pa_f1_fixed,payoff_under_drift,smap,0.0005193568148621571,7.380299991834843e-05,0.001057373270006581,True
+periodic_refit,quant_ae/tiny,variance,pa_f1_fixed,payoff_under_drift,smd,0.019875324072126777,0.006834557520542639,0.03291609062371091,True
+periodic_refit,quant_ae/tiny,variance,pa_f1_fixed,payoff_under_drift,POOLED(mean over datasets),0.01614724511240162,0.009040408847315634,0.023729047064303784,True
+periodic_refit,quant_ae/tiny,variance,pa_f1_fixed,payoff_extra_due_to_drift,msl,-0.00017556764712035002,-0.000792763064744795,0.0002035957268538986,False
+periodic_refit,quant_ae/tiny,variance,pa_f1_fixed,payoff_extra_due_to_drift,nab,0.002815314343615845,-0.026441263290214186,0.026583532685370385,False
+periodic_refit,quant_ae/tiny,variance,pa_f1_fixed,payoff_extra_due_to_drift,smap,0.0008222194317889635,0.00011070449987752265,0.0015500338557438414,True
+periodic_refit,quant_ae/tiny,variance,pa_f1_fixed,payoff_extra_due_to_drift,smd,0.015231805721388774,0.005839171182035053,0.025018972885878996,True
+periodic_refit,quant_ae/tiny,variance,pa_f1_fixed,payoff_extra_due_to_drift,POOLED(mean over datasets),0.004673442962418308,-0.0028733962753953513,0.011184347123352058,False
+periodic_refit,quant_ae/tiny,variance,range_f1_fixed,payoff_on_clean,msl,0.0005200200078582498,-0.0012965965312015325,0.002856656554776282,False
+periodic_refit,quant_ae/tiny,variance,range_f1_fixed,payoff_on_clean,nab,-6.820020011640574e-05,-0.012734045852437238,0.010809449047527283,False
+periodic_refit,quant_ae/tiny,variance,range_f1_fixed,payoff_on_clean,smap,-0.0002857858032013928,-0.0008077363775778522,0.0,False
+periodic_refit,quant_ae/tiny,variance,range_f1_fixed,payoff_on_clean,smd,-0.00026163702648805025,-0.012382469772513347,0.010150670317516822,False
+periodic_refit,quant_ae/tiny,variance,range_f1_fixed,payoff_on_clean,POOLED(mean over datasets),-2.390075548689975e-05,-0.004155932500814348,0.0038957922984763694,False
+periodic_refit,quant_ae/tiny,variance,range_f1_fixed,payoff_under_drift,msl,-0.0019305366375660465,-0.005273440861390213,0.00035385603830693797,False
+periodic_refit,quant_ae/tiny,variance,range_f1_fixed,payoff_under_drift,nab,0.00029008022328673964,-0.008777629769819717,0.009788690203521234,False
+periodic_refit,quant_ae/tiny,variance,range_f1_fixed,payoff_under_drift,smap,0.000237061063839442,0.0,0.0005672049436584361,False
+periodic_refit,quant_ae/tiny,variance,range_f1_fixed,payoff_under_drift,smd,-0.0104404471317974,-0.026596790373380842,0.003474271390368782,False
+periodic_refit,quant_ae/tiny,variance,range_f1_fixed,payoff_under_drift,POOLED(mean over datasets),-0.002960960620559316,-0.007462644356810438,0.001231695189072452,False
+periodic_refit,quant_ae/tiny,variance,range_f1_fixed,payoff_extra_due_to_drift,msl,-0.0024505566454242965,-0.0076978985724326515,0.0004385063468100851,False
+periodic_refit,quant_ae/tiny,variance,range_f1_fixed,payoff_extra_due_to_drift,nab,0.0003582804234031449,-0.015326046804217843,0.015207090865549291,False
+periodic_refit,quant_ae/tiny,variance,range_f1_fixed,payoff_extra_due_to_drift,smap,0.000522846867040835,8.610345859921996e-05,0.0010059614483368673,True
+periodic_refit,quant_ae/tiny,variance,range_f1_fixed,payoff_extra_due_to_drift,smd,-0.010178810105309348,-0.02710950824679769,0.003508372724034106,False
+periodic_refit,quant_ae/tiny,variance,range_f1_fixed,payoff_extra_due_to_drift,POOLED(mean over datasets),-0.002937059865072416,-0.008465053470769035,0.002127603941361585,False
+periodic_refit,static_z,mean,auc_pr,payoff_on_clean,msl,-0.07363831971524469,-0.45742910930968617,0.24855572271411042,False
+periodic_refit,static_z,mean,auc_pr,payoff_on_clean,nab,-0.03864488189566521,-0.10772542199916305,0.022289355762745364,False
+periodic_refit,static_z,mean,auc_pr,payoff_on_clean,smap,-0.041595231162113354,-0.1378714883251164,0.020595598654715743,False
+periodic_refit,static_z,mean,auc_pr,payoff_on_clean,smd,-0.36953987139850236,-0.48591696523069644,-0.24987756445780657,True
+periodic_refit,static_z,mean,auc_pr,payoff_on_clean,POOLED(mean over datasets),-0.13085457604288142,-0.22483499150102187,-0.04329156462479567,True
+periodic_refit,static_z,mean,auc_pr,payoff_under_drift,msl,-0.056034898990842776,-0.45988010735947576,0.33178181071487306,False
+periodic_refit,static_z,mean,auc_pr,payoff_under_drift,nab,-0.04130110127736289,-0.09911151497658074,0.01608824585188667,False
+periodic_refit,static_z,mean,auc_pr,payoff_under_drift,smap,-0.04319197114960187,-0.20143238910727077,0.07247622063900112,False
+periodic_refit,static_z,mean,auc_pr,payoff_under_drift,smd,-0.33328473871185754,-0.46449598048200613,-0.22284393774301187,True
+periodic_refit,static_z,mean,auc_pr,payoff_under_drift,POOLED(mean over datasets),-0.11845317753241627,-0.21955141077460938,-0.014580080907059681,True
+periodic_refit,static_z,mean,auc_pr,payoff_extra_due_to_drift,msl,0.017603420724401905,-0.03617693193001498,0.09339358867881783,False
+periodic_refit,static_z,mean,auc_pr,payoff_extra_due_to_drift,nab,-0.0026562193816976757,-0.04740885976857085,0.040599006769947564,False
+periodic_refit,static_z,mean,auc_pr,payoff_extra_due_to_drift,smap,-0.0015967399874885215,-0.06385924094488553,0.05829501515124396,False
+periodic_refit,static_z,mean,auc_pr,payoff_extra_due_to_drift,smd,0.03625513268664481,-0.008598361646012341,0.09463063095975575,False
+periodic_refit,static_z,mean,auc_pr,payoff_extra_due_to_drift,POOLED(mean over datasets),0.01240139851046513,-0.014083540074500186,0.04158354248164568,False
+periodic_refit,static_z,mean,pa_f1_fixed,payoff_on_clean,msl,0.06869720704644514,0.03970706091645344,0.09432310933443072,True
+periodic_refit,static_z,mean,pa_f1_fixed,payoff_on_clean,nab,0.019663093453198516,-0.07872747133995336,0.11221422011823763,False
+periodic_refit,static_z,mean,pa_f1_fixed,payoff_on_clean,smap,0.027562729607768795,-0.07499256071966542,0.17185453459440517,False
+periodic_refit,static_z,mean,pa_f1_fixed,payoff_on_clean,smd,-0.3413134403551422,-0.5270630999965837,-0.16374256453028005,True
+periodic_refit,static_z,mean,pa_f1_fixed,payoff_on_clean,POOLED(mean over datasets),-0.05634760256193244,-0.11634483406650922,0.005306547222115259,False
+periodic_refit,static_z,mean,pa_f1_fixed,payoff_under_drift,msl,-0.014294595676971073,-0.09450777062512257,0.0463954028136951,False
+periodic_refit,static_z,mean,pa_f1_fixed,payoff_under_drift,nab,0.059568705860001576,-0.03145318127361569,0.1533468193878766,False
+periodic_refit,static_z,mean,pa_f1_fixed,payoff_under_drift,smap,-0.10277509631705062,-0.207147658604318,0.0034391323413472644,False
+periodic_refit,static_z,mean,pa_f1_fixed,payoff_under_drift,smd,-0.25851576795404524,-0.4778020351448588,-0.05694157953483757,True
+periodic_refit,static_z,mean,pa_f1_fixed,payoff_under_drift,POOLED(mean over datasets),-0.07900418852201634,-0.1489845611026849,-0.012451893641233162,True
+periodic_refit,static_z,mean,pa_f1_fixed,payoff_extra_due_to_drift,msl,-0.0829918027234162,-0.16552447821007849,-0.021289595252809452,True
+periodic_refit,static_z,mean,pa_f1_fixed,payoff_extra_due_to_drift,nab,0.039905612406803063,0.015085591898098083,0.0670003402775338,True
+periodic_refit,static_z,mean,pa_f1_fixed,payoff_extra_due_to_drift,smap,-0.1303378259248194,-0.21296808763853345,-0.04826104343170376,True
+periodic_refit,static_z,mean,pa_f1_fixed,payoff_extra_due_to_drift,smd,0.08279767240109694,0.015962953187482812,0.14963239161471106,True
+periodic_refit,static_z,mean,pa_f1_fixed,payoff_extra_due_to_drift,POOLED(mean over datasets),-0.022656585960083905,-0.057541136246148886,0.010183698436623758,False
+periodic_refit,static_z,mean,range_f1_fixed,payoff_on_clean,msl,0.05812969972582512,-0.04948588870219581,0.16892178251923068,False
+periodic_refit,static_z,mean,range_f1_fixed,payoff_on_clean,nab,-0.006598761473612333,-0.03598689237638048,0.022343496434034476,False
+periodic_refit,static_z,mean,range_f1_fixed,payoff_on_clean,smap,0.03160808700075121,-0.041747753639284964,0.14313575226875402,False
+periodic_refit,static_z,mean,range_f1_fixed,payoff_on_clean,smd,-0.18679121722864106,-0.24046207258435143,-0.13319698037824823,True
+periodic_refit,static_z,mean,range_f1_fixed,payoff_on_clean,POOLED(mean over datasets),-0.025913047993919264,-0.0649369430166355,0.014441902932337257,False
+periodic_refit,static_z,mean,range_f1_fixed,payoff_under_drift,msl,0.019793651483786645,-0.09160185230677305,0.13118915527434633,False
+periodic_refit,static_z,mean,range_f1_fixed,payoff_under_drift,nab,0.002510945904444892,-0.025649412183148746,0.029420724521740826,False
+periodic_refit,static_z,mean,range_f1_fixed,payoff_under_drift,smap,0.01810836679427335,-0.03120521975491227,0.07155609155172887,False
+periodic_refit,static_z,mean,range_f1_fixed,payoff_under_drift,smd,-0.15365338856833183,-0.23488349144358528,-0.07634436221972422,True
+periodic_refit,static_z,mean,range_f1_fixed,payoff_under_drift,POOLED(mean over datasets),-0.028310106096456737,-0.06612611416674126,0.007968877247029688,False
+periodic_refit,static_z,mean,range_f1_fixed,payoff_extra_due_to_drift,msl,-0.03833604824203849,-0.07779610105211818,-0.011421897497036829,True
+periodic_refit,static_z,mean,range_f1_fixed,payoff_extra_due_to_drift,nab,0.009109707378057226,-0.014672116680024506,0.032302834660544615,False
+periodic_refit,static_z,mean,range_f1_fixed,payoff_extra_due_to_drift,smap,-0.013499720206477859,-0.07760429742476195,0.028754547637181667,False
+periodic_refit,static_z,mean,range_f1_fixed,payoff_extra_due_to_drift,smd,0.03313782866030927,-0.030007759114815652,0.09093994163803047,False
+periodic_refit,static_z,mean,range_f1_fixed,payoff_extra_due_to_drift,POOLED(mean over datasets),-0.0023970581025374634,-0.02624932565467962,0.019152936595438624,False
+periodic_refit,static_z,variance,auc_pr,payoff_on_clean,msl,-0.07363831971524469,-0.45742910930968617,0.24855572271411042,False
+periodic_refit,static_z,variance,auc_pr,payoff_on_clean,nab,-0.03864488189566521,-0.10772542199916305,0.022289355762745364,False
+periodic_refit,static_z,variance,auc_pr,payoff_on_clean,smap,-0.041595231162113354,-0.1378714883251164,0.020595598654715743,False
+periodic_refit,static_z,variance,auc_pr,payoff_on_clean,smd,-0.36953987139850236,-0.48591696523069644,-0.24987756445780657,True
+periodic_refit,static_z,variance,auc_pr,payoff_on_clean,POOLED(mean over datasets),-0.13085457604288142,-0.22483499150102187,-0.04329156462479567,True
+periodic_refit,static_z,variance,auc_pr,payoff_under_drift,msl,-0.049652256099424155,-0.45101809690257966,0.3196209472512559,False
+periodic_refit,static_z,variance,auc_pr,payoff_under_drift,nab,-0.024428435132849646,-0.08207109864783915,0.025400189927913035,False
+periodic_refit,static_z,variance,auc_pr,payoff_under_drift,smap,-0.03598355076273704,-0.19214955343961668,0.0727029308327056,False
+periodic_refit,static_z,variance,auc_pr,payoff_under_drift,smd,-0.33270659984823825,-0.4592821394981822,-0.22954640255390119,True
+periodic_refit,static_z,variance,auc_pr,payoff_under_drift,POOLED(mean over datasets),-0.11069271046081228,-0.21333057551173906,-0.011946758950974275,True
+periodic_refit,static_z,variance,auc_pr,payoff_extra_due_to_drift,msl,0.023986063615820515,-0.01739310632248466,0.07899993078034251,False
+periodic_refit,static_z,variance,auc_pr,payoff_extra_due_to_drift,nab,0.01421644676281556,-0.043953583601973795,0.07612993378654807,False
+periodic_refit,static_z,variance,auc_pr,payoff_extra_due_to_drift,smap,0.00561168039937631,-0.05500803388343118,0.05758618566704497,False
+periodic_refit,static_z,variance,auc_pr,payoff_extra_due_to_drift,smd,0.03683327155026411,-0.017955018404134663,0.12194345480021465,False
+periodic_refit,static_z,variance,auc_pr,payoff_extra_due_to_drift,POOLED(mean over datasets),0.020161865582069123,-0.008744218302535243,0.05149589968673744,False
+periodic_refit,static_z,variance,pa_f1_fixed,payoff_on_clean,msl,0.06869720704644514,0.03970706091645344,0.09432310933443072,True
+periodic_refit,static_z,variance,pa_f1_fixed,payoff_on_clean,nab,0.019663093453198516,-0.07872747133995336,0.11221422011823763,False
+periodic_refit,static_z,variance,pa_f1_fixed,payoff_on_clean,smap,0.027562729607768795,-0.07499256071966542,0.17185453459440517,False
+periodic_refit,static_z,variance,pa_f1_fixed,payoff_on_clean,smd,-0.3413134403551422,-0.5270630999965837,-0.16374256453028005,True
+periodic_refit,static_z,variance,pa_f1_fixed,payoff_on_clean,POOLED(mean over datasets),-0.05634760256193244,-0.11634483406650922,0.005306547222115259,False
+periodic_refit,static_z,variance,pa_f1_fixed,payoff_under_drift,msl,-0.02657314720773259,-0.12064412352361639,0.05166359706341128,False
+periodic_refit,static_z,variance,pa_f1_fixed,payoff_under_drift,nab,0.07984236010593472,-0.0002784822686541325,0.15451872216003992,False
+periodic_refit,static_z,variance,pa_f1_fixed,payoff_under_drift,smap,-0.08071295848848835,-0.17668362461807868,0.013647448613203878,False
+periodic_refit,static_z,variance,pa_f1_fixed,payoff_under_drift,smd,-0.10024973340156444,-0.2648314918804916,0.03793566274177414,False
+periodic_refit,static_z,variance,pa_f1_fixed,payoff_under_drift,POOLED(mean over datasets),-0.031923369747962664,-0.0854902566193019,0.020880583170897814,False
+periodic_refit,static_z,variance,pa_f1_fixed,payoff_extra_due_to_drift,msl,-0.09527035425417774,-0.1937192854315794,-0.02772829950218971,True
+periodic_refit,static_z,variance,pa_f1_fixed,payoff_extra_due_to_drift,nab,0.06017926665273621,-0.006622356642879408,0.1258751939817128,False
+periodic_refit,static_z,variance,pa_f1_fixed,payoff_extra_due_to_drift,smap,-0.10827568809625715,-0.19569561322620704,-0.026696470525476936,True
+periodic_refit,static_z,variance,pa_f1_fixed,payoff_extra_due_to_drift,smd,0.2410637069535777,0.1110442214394117,0.38642059494480907,True
+periodic_refit,static_z,variance,pa_f1_fixed,payoff_extra_due_to_drift,POOLED(mean over datasets),0.024424232813969757,-0.025195014905786454,0.0737450014038656,False
+periodic_refit,static_z,variance,range_f1_fixed,payoff_on_clean,msl,0.05812969972582512,-0.04948588870219581,0.16892178251923068,False
+periodic_refit,static_z,variance,range_f1_fixed,payoff_on_clean,nab,-0.006598761473612333,-0.03598689237638048,0.022343496434034476,False
+periodic_refit,static_z,variance,range_f1_fixed,payoff_on_clean,smap,0.03160808700075121,-0.041747753639284964,0.14313575226875402,False
+periodic_refit,static_z,variance,range_f1_fixed,payoff_on_clean,smd,-0.18679121722864106,-0.24046207258435143,-0.13319698037824823,True
+periodic_refit,static_z,variance,range_f1_fixed,payoff_on_clean,POOLED(mean over datasets),-0.025913047993919264,-0.0649369430166355,0.014441902932337257,False
+periodic_refit,static_z,variance,range_f1_fixed,payoff_under_drift,msl,0.01360771871914675,-0.08965517706286141,0.1168706145011549,False
+periodic_refit,static_z,variance,range_f1_fixed,payoff_under_drift,nab,0.01167531669785122,-0.021204483690518645,0.046381772483972926,False
+periodic_refit,static_z,variance,range_f1_fixed,payoff_under_drift,smap,0.012686080084563713,-0.04407509239302503,0.07002038039120179,False
+periodic_refit,static_z,variance,range_f1_fixed,payoff_under_drift,smd,-0.06797436109017485,-0.15677591153530995,0.03829788906323662,False
+periodic_refit,static_z,variance,range_f1_fixed,payoff_under_drift,POOLED(mean over datasets),-0.007501311397153293,-0.0475110516109916,0.03230031684747377,False
+periodic_refit,static_z,variance,range_f1_fixed,payoff_extra_due_to_drift,msl,-0.04452198100667838,-0.06956733472007627,-0.022953493514329938,True
+periodic_refit,static_z,variance,range_f1_fixed,payoff_extra_due_to_drift,nab,0.01827407817146355,-0.01493894722022811,0.049426243549294153,False
+periodic_refit,static_z,variance,range_f1_fixed,payoff_extra_due_to_drift,smap,-0.018922006916187506,-0.08186849677261043,0.025113373200351712,False
+periodic_refit,static_z,variance,range_f1_fixed,payoff_extra_due_to_drift,smd,0.11881685613846622,0.01200997276823082,0.21924480126395118,True
+periodic_refit,static_z,variance,range_f1_fixed,payoff_extra_due_to_drift,POOLED(mean over datasets),0.01841173659676597,-0.014076610432703711,0.047760642693529774,False
+periodic_refit,tiny_seq/tiny,mean,auc_pr,payoff_on_clean,msl,0.016488692012261046,0.0004989354588887461,0.04487039046133747,True
+periodic_refit,tiny_seq/tiny,mean,auc_pr,payoff_on_clean,nab,0.011221525244548222,-0.0009248932215366318,0.025065254944530612,False
+periodic_refit,tiny_seq/tiny,mean,auc_pr,payoff_on_clean,smap,0.011447630204182178,0.0018912818105868846,0.026132845390623282,True
+periodic_refit,tiny_seq/tiny,mean,auc_pr,payoff_on_clean,smd,0.033428603299202934,-0.009125399609472465,0.10247512066939767,False
+periodic_refit,tiny_seq/tiny,mean,auc_pr,payoff_on_clean,POOLED(mean over datasets),0.018146612690048594,0.0042854874111108695,0.0372124443470803,True
+periodic_refit,tiny_seq/tiny,mean,auc_pr,payoff_under_drift,msl,0.01965878894109128,6.223793371027044e-05,0.045033978016956126,True
+periodic_refit,tiny_seq/tiny,mean,auc_pr,payoff_under_drift,nab,-0.004405939323700578,-0.04749010218604562,0.02560946883717519,False
+periodic_refit,tiny_seq/tiny,mean,auc_pr,payoff_under_drift,smap,0.018954611401393984,-0.004453741805201343,0.04899662121104231,False
+periodic_refit,tiny_seq/tiny,mean,auc_pr,payoff_under_drift,smd,0.06214710419337649,0.009112887415278449,0.14853591758768706,True
+periodic_refit,tiny_seq/tiny,mean,auc_pr,payoff_under_drift,POOLED(mean over datasets),0.024088641303040295,0.0030256791589577266,0.04986610504162339,True
+periodic_refit,tiny_seq/tiny,mean,auc_pr,payoff_extra_due_to_drift,msl,0.00317009692883024,-0.0008346503224565831,0.010662790693322228,False
+periodic_refit,tiny_seq/tiny,mean,auc_pr,payoff_extra_due_to_drift,nab,-0.015627464568248803,-0.05232536447302943,0.009893683839793345,False
+periodic_refit,tiny_seq/tiny,mean,auc_pr,payoff_extra_due_to_drift,smap,0.007506981197211806,-0.01571555133268572,0.039842194166830935,False
+periodic_refit,tiny_seq/tiny,mean,auc_pr,payoff_extra_due_to_drift,smd,0.02871850089417356,0.0016608860752467297,0.05458620296184145,True
+periodic_refit,tiny_seq/tiny,mean,auc_pr,payoff_extra_due_to_drift,POOLED(mean over datasets),0.0059420286129917,-0.007012611472029085,0.019037990392661124,False
+periodic_refit,tiny_seq/tiny,mean,pa_f1_fixed,payoff_on_clean,msl,0.00030105150456120053,-0.0005252525252525175,0.0014284070389361191,False
+periodic_refit,tiny_seq/tiny,mean,pa_f1_fixed,payoff_on_clean,nab,0.012067335206290466,0.0043313181348841,0.020082453303416566,True
+periodic_refit,tiny_seq/tiny,mean,pa_f1_fixed,payoff_on_clean,smap,-0.0038452309053741258,-0.020455005765605022,0.009526796327812276,False
+periodic_refit,tiny_seq/tiny,mean,pa_f1_fixed,payoff_on_clean,smd,0.045401369171826605,-0.0034796025400614917,0.13570625976913192,False
+periodic_refit,tiny_seq/tiny,mean,pa_f1_fixed,payoff_on_clean,POOLED(mean over datasets),0.013481131244326035,-0.0007288418371736738,0.03710994510127423,False
+periodic_refit,tiny_seq/tiny,mean,pa_f1_fixed,payoff_under_drift,msl,0.00745248751628749,-0.0001672098756834797,0.022336509706237833,False
+periodic_refit,tiny_seq/tiny,mean,pa_f1_fixed,payoff_under_drift,nab,0.04187672815065125,0.011362871004296626,0.08123745907056402,True
+periodic_refit,tiny_seq/tiny,mean,pa_f1_fixed,payoff_under_drift,smap,0.013854129968853487,-0.0075711960811748495,0.04362499455756046,False
+periodic_refit,tiny_seq/tiny,mean,pa_f1_fixed,payoff_under_drift,smd,0.17848484269206064,0.08069676104085033,0.2642873198747918,True
+periodic_refit,tiny_seq/tiny,mean,pa_f1_fixed,payoff_under_drift,POOLED(mean over datasets),0.060417047081963215,0.03449761253597965,0.08428412456701986,True
+periodic_refit,tiny_seq/tiny,mean,pa_f1_fixed,payoff_extra_due_to_drift,msl,0.007151436011726289,9.147923724243266e-05,0.020908102667301715,True
+periodic_refit,tiny_seq/tiny,mean,pa_f1_fixed,payoff_extra_due_to_drift,nab,0.029809392944360774,0.0052838102255100385,0.0622999468735431,True
+periodic_refit,tiny_seq/tiny,mean,pa_f1_fixed,payoff_extra_due_to_drift,smap,0.017699360874227615,-0.008996575551731351,0.049137281231944024,False
+periodic_refit,tiny_seq/tiny,mean,pa_f1_fixed,payoff_extra_due_to_drift,smd,0.13308347352023406,0.024946053871279253,0.2425883854109155,True
+periodic_refit,tiny_seq/tiny,mean,pa_f1_fixed,payoff_extra_due_to_drift,POOLED(mean over datasets),0.046935915837637184,0.019345152060979722,0.07557517203395685,True
+periodic_refit,tiny_seq/tiny,mean,range_f1_fixed,payoff_on_clean,msl,-0.0004733936451363866,-0.0010832040393876,0.0,False
+periodic_refit,tiny_seq/tiny,mean,range_f1_fixed,payoff_on_clean,nab,1.632495980762017e-05,-0.008455134866803148,0.008742479526609634,False
+periodic_refit,tiny_seq/tiny,mean,range_f1_fixed,payoff_on_clean,smap,-0.0029925480441799555,-0.009014366526746911,0.00028478175032550107,False
+periodic_refit,tiny_seq/tiny,mean,range_f1_fixed,payoff_on_clean,smd,0.04653722402053149,-0.004810380255339709,0.09788482829640269,False
+periodic_refit,tiny_seq/tiny,mean,range_f1_fixed,payoff_on_clean,POOLED(mean over datasets),0.010771901822755692,-0.0019909660757901643,0.023892118686706355,False
+periodic_refit,tiny_seq/tiny,mean,range_f1_fixed,payoff_under_drift,msl,-0.005102486702437436,-0.012458950517867102,-0.00016000689850097786,True
+periodic_refit,tiny_seq/tiny,mean,range_f1_fixed,payoff_under_drift,nab,-0.011531227221247789,-0.03224143104088646,0.004629942200380604,False
+periodic_refit,tiny_seq/tiny,mean,range_f1_fixed,payoff_under_drift,smap,-0.003988440090153284,-0.009015682763216808,5.2283567106833696e-05,False
+periodic_refit,tiny_seq/tiny,mean,range_f1_fixed,payoff_under_drift,smd,0.08848814985538463,0.044902692895836975,0.11962949949899519,True
+periodic_refit,tiny_seq/tiny,mean,range_f1_fixed,payoff_under_drift,POOLED(mean over datasets),0.01696649896038653,0.004805613343284923,0.026527979368880152,True
+periodic_refit,tiny_seq/tiny,mean,range_f1_fixed,payoff_extra_due_to_drift,msl,-0.00462909305730105,-0.01154423492649028,1.6963099019603986e-05,False
+periodic_refit,tiny_seq/tiny,mean,range_f1_fixed,payoff_extra_due_to_drift,nab,-0.01154755218105541,-0.02763199066051062,0.0015506511927875337,False
+periodic_refit,tiny_seq/tiny,mean,range_f1_fixed,payoff_extra_due_to_drift,smap,-0.000995892045973329,-0.0070221166917356385,0.004894303703951872,False
+periodic_refit,tiny_seq/tiny,mean,range_f1_fixed,payoff_extra_due_to_drift,smd,0.041950925834853145,-0.0013552363268861522,0.09640032652257544,False
+periodic_refit,tiny_seq/tiny,mean,range_f1_fixed,payoff_extra_due_to_drift,POOLED(mean over datasets),0.0061945971376308395,-0.0057289708576767455,0.020137585576985067,False
+periodic_refit,tiny_seq/tiny,variance,auc_pr,payoff_on_clean,msl,0.016488692012261046,0.0004989354588887461,0.04487039046133747,True
+periodic_refit,tiny_seq/tiny,variance,auc_pr,payoff_on_clean,nab,0.011221525244548222,-0.0009248932215366318,0.025065254944530612,False
+periodic_refit,tiny_seq/tiny,variance,auc_pr,payoff_on_clean,smap,0.011447630204182178,0.0018912818105868846,0.026132845390623282,True
+periodic_refit,tiny_seq/tiny,variance,auc_pr,payoff_on_clean,smd,0.033428603299202934,-0.009125399609472465,0.10247512066939767,False
+periodic_refit,tiny_seq/tiny,variance,auc_pr,payoff_on_clean,POOLED(mean over datasets),0.018146612690048594,0.0042854874111108695,0.0372124443470803,True
+periodic_refit,tiny_seq/tiny,variance,auc_pr,payoff_under_drift,msl,0.014888857107026435,-0.0011662212859624578,0.042443941373123906,False
+periodic_refit,tiny_seq/tiny,variance,auc_pr,payoff_under_drift,nab,0.0077557974405966955,-0.0018643094749930102,0.018794716083458424,False
+periodic_refit,tiny_seq/tiny,variance,auc_pr,payoff_under_drift,smap,0.018485629047995833,-0.0023955791234957806,0.044754813429685944,False
+periodic_refit,tiny_seq/tiny,variance,auc_pr,payoff_under_drift,smd,0.04846855080843721,-0.0019811866196923693,0.11995543709703728,False
+periodic_refit,tiny_seq/tiny,variance,auc_pr,payoff_under_drift,POOLED(mean over datasets),0.02239970860101404,0.006555785270065989,0.041875314671378366,True
+periodic_refit,tiny_seq/tiny,variance,auc_pr,payoff_extra_due_to_drift,msl,-0.0015998349052346067,-0.003171021363779394,-6.558233719362655e-05,True
+periodic_refit,tiny_seq/tiny,variance,auc_pr,payoff_extra_due_to_drift,nab,-0.003465727803951527,-0.00689475529715534,-0.0005345597406582162,True
+periodic_refit,tiny_seq/tiny,variance,auc_pr,payoff_extra_due_to_drift,smap,0.007037998843813651,-0.014875138574914628,0.03622493274549505,False
+periodic_refit,tiny_seq/tiny,variance,auc_pr,payoff_extra_due_to_drift,smd,0.015039947509234274,0.006947049076873717,0.02858719844541696,True
+periodic_refit,tiny_seq/tiny,variance,auc_pr,payoff_extra_due_to_drift,POOLED(mean over datasets),0.004253095910965448,-0.0019632700389189735,0.011822913656682404,False
+periodic_refit,tiny_seq/tiny,variance,pa_f1_fixed,payoff_on_clean,msl,0.00030105150456120053,-0.0005252525252525175,0.0014284070389361191,False
+periodic_refit,tiny_seq/tiny,variance,pa_f1_fixed,payoff_on_clean,nab,0.012067335206290466,0.0043313181348841,0.020082453303416566,True
+periodic_refit,tiny_seq/tiny,variance,pa_f1_fixed,payoff_on_clean,smap,-0.0038452309053741258,-0.020455005765605022,0.009526796327812276,False
+periodic_refit,tiny_seq/tiny,variance,pa_f1_fixed,payoff_on_clean,smd,0.045401369171826605,-0.0034796025400614917,0.13570625976913192,False
+periodic_refit,tiny_seq/tiny,variance,pa_f1_fixed,payoff_on_clean,POOLED(mean over datasets),0.013481131244326035,-0.0007288418371736738,0.03710994510127423,False
+periodic_refit,tiny_seq/tiny,variance,pa_f1_fixed,payoff_under_drift,msl,4.730199701013146e-05,-1.6342898914602063e-05,0.00010931000965521934,False
+periodic_refit,tiny_seq/tiny,variance,pa_f1_fixed,payoff_under_drift,nab,0.01102455515584974,0.004708812871993438,0.01699059339327093,True
+periodic_refit,tiny_seq/tiny,variance,pa_f1_fixed,payoff_under_drift,smap,-0.003869388945941032,-0.013989620921837208,0.005292788687583435,False
+periodic_refit,tiny_seq/tiny,variance,pa_f1_fixed,payoff_under_drift,smd,0.08492893665338268,0.0031795737512464424,0.21276865524137176,True
+periodic_refit,tiny_seq/tiny,variance,pa_f1_fixed,payoff_under_drift,POOLED(mean over datasets),0.02303285121507538,0.002290689280128438,0.05490268930425313,True
+periodic_refit,tiny_seq/tiny,variance,pa_f1_fixed,payoff_extra_due_to_drift,msl,-0.00025374950755106904,-0.0013231456672689631,0.0005188150671730014,False
+periodic_refit,tiny_seq/tiny,variance,pa_f1_fixed,payoff_extra_due_to_drift,nab,-0.0010427800504407253,-0.007671482519162263,0.00505992306853891,False
+periodic_refit,tiny_seq/tiny,variance,pa_f1_fixed,payoff_extra_due_to_drift,smap,-2.4158040566907917e-05,-0.01828176090510707,0.013208442470524589,False
+periodic_refit,tiny_seq/tiny,variance,pa_f1_fixed,payoff_extra_due_to_drift,smd,0.039527567481556086,-0.08375439146578337,0.1952089718262824,False
+periodic_refit,tiny_seq/tiny,variance,pa_f1_fixed,payoff_extra_due_to_drift,POOLED(mean over datasets),0.009551719970749346,-0.021012809223021664,0.04842469766521375,False
+periodic_refit,tiny_seq/tiny,variance,range_f1_fixed,payoff_on_clean,msl,-0.0004733936451363866,-0.0010832040393876,0.0,False
+periodic_refit,tiny_seq/tiny,variance,range_f1_fixed,payoff_on_clean,nab,1.632495980762017e-05,-0.008455134866803148,0.008742479526609634,False
+periodic_refit,tiny_seq/tiny,variance,range_f1_fixed,payoff_on_clean,smap,-0.0029925480441799555,-0.009014366526746911,0.00028478175032550107,False
+periodic_refit,tiny_seq/tiny,variance,range_f1_fixed,payoff_on_clean,smd,0.04653722402053149,-0.004810380255339709,0.09788482829640269,False
+periodic_refit,tiny_seq/tiny,variance,range_f1_fixed,payoff_on_clean,POOLED(mean over datasets),0.010771901822755692,-0.0019909660757901643,0.023892118686706355,False
+periodic_refit,tiny_seq/tiny,variance,range_f1_fixed,payoff_under_drift,msl,-0.00024183660960408303,-0.0004998519195798197,-2.781936313240111e-05,True
+periodic_refit,tiny_seq/tiny,variance,range_f1_fixed,payoff_under_drift,nab,0.004928812597962237,-0.0020276405541454034,0.012585934904165734,False
+periodic_refit,tiny_seq/tiny,variance,range_f1_fixed,payoff_under_drift,smap,-0.0029761275030378274,-0.006217211606479021,-0.00020047954997021422,True
+periodic_refit,tiny_seq/tiny,variance,range_f1_fixed,payoff_under_drift,smd,0.010884013463868464,-0.026190486306925533,0.04998566399184612,False
+periodic_refit,tiny_seq/tiny,variance,range_f1_fixed,payoff_under_drift,POOLED(mean over datasets),0.0031487154872971977,-0.006684652857261164,0.013072626096228076,False
+periodic_refit,tiny_seq/tiny,variance,range_f1_fixed,payoff_extra_due_to_drift,msl,0.0002315570355323036,-0.0002780068380533267,0.000741120909117934,False
+periodic_refit,tiny_seq/tiny,variance,range_f1_fixed,payoff_extra_due_to_drift,nab,0.004912487638154616,-0.003135126108407961,0.016557461309635382,False
+periodic_refit,tiny_seq/tiny,variance,range_f1_fixed,payoff_extra_due_to_drift,smap,1.642054114212847e-05,-0.004086126992839298,0.004915453030003444,False
+periodic_refit,tiny_seq/tiny,variance,range_f1_fixed,payoff_extra_due_to_drift,smd,-0.035653210556663026,-0.11034746299398435,0.02870962776442564,False
+periodic_refit,tiny_seq/tiny,variance,range_f1_fixed,payoff_extra_due_to_drift,POOLED(mean over datasets),-0.007623186335458495,-0.026238973410899678,0.00861222983941392,False
+periodic_refit,window_iforest,mean,auc_pr,payoff_on_clean,msl,-0.004876807705306111,-0.02327309046970607,0.0083184063058304,False
+periodic_refit,window_iforest,mean,auc_pr,payoff_on_clean,nab,-0.026474055830947828,-0.08098017926581579,0.015448398968069455,False
+periodic_refit,window_iforest,mean,auc_pr,payoff_on_clean,smap,-0.02827366130685082,-0.1884038009543319,0.10857283665993459,False
+periodic_refit,window_iforest,mean,auc_pr,payoff_on_clean,smd,-0.22388536811983303,-0.3169621387802329,-0.1302795932519701,True
+periodic_refit,window_iforest,mean,auc_pr,payoff_on_clean,POOLED(mean over datasets),-0.07087747324073444,-0.11791490062956266,-0.028697386277778018,True
+periodic_refit,window_iforest,mean,auc_pr,payoff_under_drift,msl,0.042657895696638234,-0.020479949342730785,0.11344648787657934,False
+periodic_refit,window_iforest,mean,auc_pr,payoff_under_drift,nab,-0.03471696040231456,-0.11182808127195668,0.01938543755083894,False
+periodic_refit,window_iforest,mean,auc_pr,payoff_under_drift,smap,0.01351662499301008,-0.02045680997033546,0.05003721635090927,False
+periodic_refit,window_iforest,mean,auc_pr,payoff_under_drift,smd,-0.1190415759473246,-0.2761063193600917,0.02896409667646719,False
+periodic_refit,window_iforest,mean,auc_pr,payoff_under_drift,POOLED(mean over datasets),-0.024396003914997712,-0.07408581015024499,0.01984695668238035,False
+periodic_refit,window_iforest,mean,auc_pr,payoff_extra_due_to_drift,msl,0.04753470340194434,-0.02248942605263428,0.1208636613368643,False
+periodic_refit,window_iforest,mean,auc_pr,payoff_extra_due_to_drift,nab,-0.00824290457136673,-0.07937471842589137,0.05478839670222972,False
+periodic_refit,window_iforest,mean,auc_pr,payoff_extra_due_to_drift,smap,0.04179028629986092,-0.07629845666960522,0.19158335589477443,False
+periodic_refit,window_iforest,mean,auc_pr,payoff_extra_due_to_drift,smd,0.10484379217250842,-0.0394454878345996,0.2924872115880506,False
+periodic_refit,window_iforest,mean,auc_pr,payoff_extra_due_to_drift,POOLED(mean over datasets),0.046481469325736734,-0.006137360078216357,0.10678785055329167,False
+periodic_refit,window_iforest,mean,pa_f1_fixed,payoff_on_clean,msl,0.07695620353398946,-0.00010217101638976267,0.19792529292413147,False
+periodic_refit,window_iforest,mean,pa_f1_fixed,payoff_on_clean,nab,0.026007002534022793,-0.08312082926182904,0.13515672212891228,False
+periodic_refit,window_iforest,mean,pa_f1_fixed,payoff_on_clean,smap,0.06752437795469549,-0.14044409231049063,0.31098202146960935,False
+periodic_refit,window_iforest,mean,pa_f1_fixed,payoff_on_clean,smd,-0.21935896516294848,-0.45790913060478394,-0.014096346699409535,True
+periodic_refit,window_iforest,mean,pa_f1_fixed,payoff_on_clean,POOLED(mean over datasets),-0.012217845285060182,-0.1015321114188448,0.07671164917438021,False
+periodic_refit,window_iforest,mean,pa_f1_fixed,payoff_under_drift,msl,0.019236433227031675,-0.026882165458825786,0.0497850146267732,False
+periodic_refit,window_iforest,mean,pa_f1_fixed,payoff_under_drift,nab,0.12159873902052326,0.021075331525797974,0.2292389515263583,True
+periodic_refit,window_iforest,mean,pa_f1_fixed,payoff_under_drift,smap,0.04010697451854911,-0.12202887740468728,0.24447220252675905,False
+periodic_refit,window_iforest,mean,pa_f1_fixed,payoff_under_drift,smd,-0.012553680690842114,-0.06806347389356357,0.07890833128885195,False
+periodic_refit,window_iforest,mean,pa_f1_fixed,payoff_under_drift,POOLED(mean over datasets),0.04209711651881548,-0.011544802579881467,0.10202887954308526,False
+periodic_refit,window_iforest,mean,pa_f1_fixed,payoff_extra_due_to_drift,msl,-0.057719770306957796,-0.22485854389115217,0.04988718564316297,False
+periodic_refit,window_iforest,mean,pa_f1_fixed,payoff_extra_due_to_drift,nab,0.09559173648650049,0.053749128219603676,0.14021720894103165,True
+periodic_refit,window_iforest,mean,pa_f1_fixed,payoff_extra_due_to_drift,smap,-0.027417403436146362,-0.14594437201668933,0.08323182083462853,False
+periodic_refit,window_iforest,mean,pa_f1_fixed,payoff_extra_due_to_drift,smd,0.20680528447210636,0.02383028241216843,0.4045555729640983,True
+periodic_refit,window_iforest,mean,pa_f1_fixed,payoff_extra_due_to_drift,POOLED(mean over datasets),0.05431496180387567,-0.010807384103594468,0.11728141816143332,False
+periodic_refit,window_iforest,mean,range_f1_fixed,payoff_on_clean,msl,0.00270991837494142,-0.00040712468193384004,0.006525218864892527,False
+periodic_refit,window_iforest,mean,range_f1_fixed,payoff_on_clean,nab,0.0013908019159579125,-0.02589807930813605,0.029049912942018426,False
+periodic_refit,window_iforest,mean,range_f1_fixed,payoff_on_clean,smap,0.013882843398750809,-0.00462879853613894,0.0412307142648609,False
+periodic_refit,window_iforest,mean,range_f1_fixed,payoff_on_clean,smd,-0.07733281494452805,-0.16215017874433896,0.005660434552248764,False
+periodic_refit,window_iforest,mean,range_f1_fixed,payoff_on_clean,POOLED(mean over datasets),-0.014837312813719477,-0.03856041641870498,0.006392025719324716,False
+periodic_refit,window_iforest,mean,range_f1_fixed,payoff_under_drift,msl,-0.015608248395742302,-0.11881525416650122,0.09352116430711659,False
+periodic_refit,window_iforest,mean,range_f1_fixed,payoff_under_drift,nab,0.017144118322801254,-0.0051805611371487335,0.038996527294649516,False
+periodic_refit,window_iforest,mean,range_f1_fixed,payoff_under_drift,smap,0.009949480223586526,-0.01993757274823374,0.04072271359216236,False
+periodic_refit,window_iforest,mean,range_f1_fixed,payoff_under_drift,smd,-0.030796870960149537,-0.09393388322660783,0.014722331730359786,False
+periodic_refit,window_iforest,mean,range_f1_fixed,payoff_under_drift,POOLED(mean over datasets),-0.004827880202376015,-0.0361890573188888,0.025608594848555637,False
+periodic_refit,window_iforest,mean,range_f1_fixed,payoff_extra_due_to_drift,msl,-0.018318166770683722,-0.12178628925272675,0.09171529523262449,False
+periodic_refit,window_iforest,mean,range_f1_fixed,payoff_extra_due_to_drift,nab,0.015753316406843337,-0.004663617818083315,0.03653950551048505,False
+periodic_refit,window_iforest,mean,range_f1_fixed,payoff_extra_due_to_drift,smap,-0.00393336317516428,-0.021518736363689304,0.015376451677600964,False
+periodic_refit,window_iforest,mean,range_f1_fixed,payoff_extra_due_to_drift,smd,0.04653594398437852,0.0026210088945297083,0.09181091206495981,True
+periodic_refit,window_iforest,mean,range_f1_fixed,payoff_extra_due_to_drift,POOLED(mean over datasets),0.010009432611343464,-0.018947710392235074,0.03866943011986564,False
+periodic_refit,window_iforest,variance,auc_pr,payoff_on_clean,msl,-0.004876807705306111,-0.02327309046970607,0.0083184063058304,False
+periodic_refit,window_iforest,variance,auc_pr,payoff_on_clean,nab,-0.026474055830947828,-0.08098017926581579,0.015448398968069455,False
+periodic_refit,window_iforest,variance,auc_pr,payoff_on_clean,smap,-0.02827366130685082,-0.1884038009543319,0.10857283665993459,False
+periodic_refit,window_iforest,variance,auc_pr,payoff_on_clean,smd,-0.22388536811983303,-0.3169621387802329,-0.1302795932519701,True
+periodic_refit,window_iforest,variance,auc_pr,payoff_on_clean,POOLED(mean over datasets),-0.07087747324073444,-0.11791490062956266,-0.028697386277778018,True
+periodic_refit,window_iforest,variance,auc_pr,payoff_under_drift,msl,0.04523242225820402,-0.013402351810950685,0.11546869486539502,False
+periodic_refit,window_iforest,variance,auc_pr,payoff_under_drift,nab,-0.019118463512939665,-0.08958713828945994,0.04688790684777369,False
+periodic_refit,window_iforest,variance,auc_pr,payoff_under_drift,smap,0.016678581500394245,-0.0961758672283887,0.12129859070331309,False
+periodic_refit,window_iforest,variance,auc_pr,payoff_under_drift,smd,-0.13375936577830871,-0.25719225753359853,-0.018304328066825797,True
+periodic_refit,window_iforest,variance,auc_pr,payoff_under_drift,POOLED(mean over datasets),-0.02274170638316253,-0.07155271801008582,0.020510157793190608,False
+periodic_refit,window_iforest,variance,auc_pr,payoff_extra_due_to_drift,msl,0.05010922996351014,1.0236076871751764e-05,0.11058012272502846,True
+periodic_refit,window_iforest,variance,auc_pr,payoff_extra_due_to_drift,nab,0.007355592318008167,-0.04986686893089597,0.06243320397923104,False
+periodic_refit,window_iforest,variance,auc_pr,payoff_extra_due_to_drift,smap,0.04495224280724509,0.002793584958789667,0.09812973747046344,True
+periodic_refit,window_iforest,variance,auc_pr,payoff_extra_due_to_drift,smd,0.09012600234152432,-0.0032264652006408255,0.22546602244322028,False
+periodic_refit,window_iforest,variance,auc_pr,payoff_extra_due_to_drift,POOLED(mean over datasets),0.04813576685757193,0.013487882325943418,0.08714584048021802,True
+periodic_refit,window_iforest,variance,pa_f1_fixed,payoff_on_clean,msl,0.07695620353398946,-0.00010217101638976267,0.19792529292413147,False
+periodic_refit,window_iforest,variance,pa_f1_fixed,payoff_on_clean,nab,0.026007002534022793,-0.08312082926182904,0.13515672212891228,False
+periodic_refit,window_iforest,variance,pa_f1_fixed,payoff_on_clean,smap,0.06752437795469549,-0.14044409231049063,0.31098202146960935,False
+periodic_refit,window_iforest,variance,pa_f1_fixed,payoff_on_clean,smd,-0.21935896516294848,-0.45790913060478394,-0.014096346699409535,True
+periodic_refit,window_iforest,variance,pa_f1_fixed,payoff_on_clean,POOLED(mean over datasets),-0.012217845285060182,-0.1015321114188448,0.07671164917438021,False
+periodic_refit,window_iforest,variance,pa_f1_fixed,payoff_under_drift,msl,0.11227985315123568,-0.05679909250255227,0.2813587988050236,False
+periodic_refit,window_iforest,variance,pa_f1_fixed,payoff_under_drift,nab,0.10468669001876912,-0.014092855394702137,0.2192631298541942,False
+periodic_refit,window_iforest,variance,pa_f1_fixed,payoff_under_drift,smap,0.048050162837773996,-0.14521901594470044,0.25865306788431774,False
+periodic_refit,window_iforest,variance,pa_f1_fixed,payoff_under_drift,smd,-0.058309006185969715,-0.19530506016349308,0.07803893886360472,False
+periodic_refit,window_iforest,variance,pa_f1_fixed,payoff_under_drift,POOLED(mean over datasets),0.05167692495545228,-0.030768481067934714,0.13105218371450642,False
+periodic_refit,window_iforest,variance,pa_f1_fixed,payoff_extra_due_to_drift,msl,0.0353236496172462,-0.09776525562381967,0.1748487373240854,False
+periodic_refit,window_iforest,variance,pa_f1_fixed,payoff_extra_due_to_drift,nab,0.07867968748474634,0.04003461233847531,0.11692091947221371,True
+periodic_refit,window_iforest,variance,pa_f1_fixed,payoff_extra_due_to_drift,smap,-0.019474215116921503,-0.0749607411894789,0.03158581229286848,False
+periodic_refit,window_iforest,variance,pa_f1_fixed,payoff_extra_due_to_drift,smd,0.16104995897697877,0.003855945341791363,0.3182439726121661,True
+periodic_refit,window_iforest,variance,pa_f1_fixed,payoff_extra_due_to_drift,POOLED(mean over datasets),0.06389477024051245,0.009349965094477252,0.11738078171654744,True
+periodic_refit,window_iforest,variance,range_f1_fixed,payoff_on_clean,msl,0.00270991837494142,-0.00040712468193384004,0.006525218864892527,False
+periodic_refit,window_iforest,variance,range_f1_fixed,payoff_on_clean,nab,0.0013908019159579125,-0.02589807930813605,0.029049912942018426,False
+periodic_refit,window_iforest,variance,range_f1_fixed,payoff_on_clean,smap,0.013882843398750809,-0.00462879853613894,0.0412307142648609,False
+periodic_refit,window_iforest,variance,range_f1_fixed,payoff_on_clean,smd,-0.07733281494452805,-0.16215017874433896,0.005660434552248764,False
+periodic_refit,window_iforest,variance,range_f1_fixed,payoff_on_clean,POOLED(mean over datasets),-0.014837312813719477,-0.03856041641870498,0.006392025719324716,False
+periodic_refit,window_iforest,variance,range_f1_fixed,payoff_under_drift,msl,0.05203505396544148,-0.0037639837195547177,0.13623394064882716,False
+periodic_refit,window_iforest,variance,range_f1_fixed,payoff_under_drift,nab,-0.015700101547032302,-0.08006381900054148,0.03418830627107023,False
+periodic_refit,window_iforest,variance,range_f1_fixed,payoff_under_drift,smap,0.027797804770799614,0.006083723954091279,0.05486815151470304,True
+periodic_refit,window_iforest,variance,range_f1_fixed,payoff_under_drift,smd,-0.0019867748177567405,-0.03960659543896001,0.04476047816615429,False
+periodic_refit,window_iforest,variance,range_f1_fixed,payoff_under_drift,POOLED(mean over datasets),0.015536495592863015,-0.010534072429151253,0.042085014991112224,False
+periodic_refit,window_iforest,variance,range_f1_fixed,payoff_extra_due_to_drift,msl,0.04932513559050006,-0.005576234960342521,0.13624224592860543,False
+periodic_refit,window_iforest,variance,range_f1_fixed,payoff_extra_due_to_drift,nab,-0.01709090346299022,-0.06101349081820851,0.014393645754982226,False
+periodic_refit,window_iforest,variance,range_f1_fixed,payoff_extra_due_to_drift,smap,0.013914961372048808,-7.00300024424506e-05,0.0332620709465847,False
+periodic_refit,window_iforest,variance,range_f1_fixed,payoff_extra_due_to_drift,smd,0.0753460401267713,-0.035803829461060824,0.18996238827842538,False
+periodic_refit,window_iforest,variance,range_f1_fixed,payoff_extra_due_to_drift,POOLED(mean over datasets),0.03037380840658249,-0.003677488597756802,0.06518160563520127,False
+adaptive_threshold,ewma,mean,auc_pr,payoff_on_clean,msl,-0.00403476165176726,-0.01801677615336894,0.010848792519752182,False
+adaptive_threshold,ewma,mean,auc_pr,payoff_on_clean,nab,0.01114719345312879,-0.0012821655547368715,0.028945451198787858,False
+adaptive_threshold,ewma,mean,auc_pr,payoff_on_clean,smap,0.10997883055325146,0.017809760946969188,0.24557390359321157,True
+adaptive_threshold,ewma,mean,auc_pr,payoff_on_clean,smd,-0.010791427732764657,-0.014469334873110733,-0.007126688027675299,True
+adaptive_threshold,ewma,mean,auc_pr,payoff_on_clean,POOLED(mean over datasets),0.026574958655462083,0.0005217012100988583,0.061821862431054475,True
+adaptive_threshold,ewma,mean,auc_pr,payoff_under_drift,msl,-0.004483802088524281,-0.019629824678985584,0.010848027018619422,False
+adaptive_threshold,ewma,mean,auc_pr,payoff_under_drift,nab,0.014347170999743624,-0.00014476240851355926,0.03378058753927499,False
+adaptive_threshold,ewma,mean,auc_pr,payoff_under_drift,smap,0.04619341314983707,-0.008575606002259432,0.1445289514154552,False
+adaptive_threshold,ewma,mean,auc_pr,payoff_under_drift,smd,-0.010715443973638897,-0.014270847895449575,-0.00716004005182822,True
+adaptive_threshold,ewma,mean,auc_pr,payoff_under_drift,POOLED(mean over datasets),0.011335334521854378,-0.00469313410305325,0.038069429598956844,False
+adaptive_threshold,ewma,mean,auc_pr,payoff_extra_due_to_drift,msl,-0.0004490404367570214,-0.001640120513049906,0.0006883133908106168,False
+adaptive_threshold,ewma,mean,auc_pr,payoff_extra_due_to_drift,nab,0.003199977546614836,0.000425240116228801,0.007193301087230525,True
+adaptive_threshold,ewma,mean,auc_pr,payoff_extra_due_to_drift,smap,-0.06378541740341441,-0.22548394328573118,0.05657819324715186,False
+adaptive_threshold,ewma,mean,auc_pr,payoff_extra_due_to_drift,smd,7.598375912575769e-05,-8.6946580525601e-05,0.0002896080899351787,False
+adaptive_threshold,ewma,mean,auc_pr,payoff_extra_due_to_drift,POOLED(mean over datasets),-0.01523962413360771,-0.05523556663635648,0.0150294167793073,False
+adaptive_threshold,ewma,mean,pa_f1_fixed,payoff_on_clean,msl,0.007663764330416334,-0.011095305832147951,0.035750161827742065,False
+adaptive_threshold,ewma,mean,pa_f1_fixed,payoff_on_clean,nab,-0.044988028158856795,-0.18503139159842907,0.05748420704039199,False
+adaptive_threshold,ewma,mean,pa_f1_fixed,payoff_on_clean,smap,-0.12695654313965798,-0.31019813636990007,0.006840777589158777,False
+adaptive_threshold,ewma,mean,pa_f1_fixed,payoff_on_clean,smd,-0.00035026877294948023,-0.007918076861747636,0.007707246965123327,False
+adaptive_threshold,ewma,mean,pa_f1_fixed,payoff_on_clean,POOLED(mean over datasets),-0.041157768935261976,-0.09402670193379749,0.006634479513321464,False
+adaptive_threshold,ewma,mean,pa_f1_fixed,payoff_under_drift,msl,0.009422279585718448,-0.010119073893643925,0.040287897369073705,False
+adaptive_threshold,ewma,mean,pa_f1_fixed,payoff_under_drift,nab,-0.04317961096179188,-0.18521978626351615,0.06197354326908328,False
+adaptive_threshold,ewma,mean,pa_f1_fixed,payoff_under_drift,smap,-0.1822056579542596,-0.3549958021684098,-0.030684648543664168,True
+adaptive_threshold,ewma,mean,pa_f1_fixed,payoff_under_drift,smd,-0.00015473326345267387,-0.007494954136551808,0.007938843623716541,False
+adaptive_threshold,ewma,mean,pa_f1_fixed,payoff_under_drift,POOLED(mean over datasets),-0.054029430648446425,-0.10642607196458835,-0.004746141042863833,True
+adaptive_threshold,ewma,mean,pa_f1_fixed,payoff_extra_due_to_drift,msl,0.0017585152553021178,-0.00020587406452720063,0.004857654973395069,False
+adaptive_threshold,ewma,mean,pa_f1_fixed,payoff_extra_due_to_drift,nab,0.0018084171970649174,-0.000593211427889495,0.005555053302476722,False
+adaptive_threshold,ewma,mean,pa_f1_fixed,payoff_extra_due_to_drift,smap,-0.05524911481460161,-0.11629292166130828,-0.009623040513218705,True
+adaptive_threshold,ewma,mean,pa_f1_fixed,payoff_extra_due_to_drift,smd,0.00019553550949680623,-0.00010793032511347,0.0005182715379215294,False
+adaptive_threshold,ewma,mean,pa_f1_fixed,payoff_extra_due_to_drift,POOLED(mean over datasets),-0.012871661713184442,-0.028231985553864254,-0.001140020135433407,True
+adaptive_threshold,ewma,mean,range_f1_fixed,payoff_on_clean,msl,-0.004993283879053561,-0.016445245852403024,0.0018131394876229807,False
+adaptive_threshold,ewma,mean,range_f1_fixed,payoff_on_clean,nab,0.018040298831967137,-0.010606247842014787,0.050047444985227216,False
+adaptive_threshold,ewma,mean,range_f1_fixed,payoff_on_clean,smap,0.0434901026126419,-0.0063130049272642165,0.13383354236952769,False
+adaptive_threshold,ewma,mean,range_f1_fixed,payoff_on_clean,smd,-0.007874510935640127,-0.01678288809474267,5.911557088674746e-05,False
+adaptive_threshold,ewma,mean,range_f1_fixed,payoff_on_clean,POOLED(mean over datasets),0.012165651657478837,-0.004459236992895823,0.03776007655067082,False
+adaptive_threshold,ewma,mean,range_f1_fixed,payoff_under_drift,msl,-0.00561660183451436,-0.016612639913593512,0.0001483028194999879,False
+adaptive_threshold,ewma,mean,range_f1_fixed,payoff_under_drift,nab,0.019999835668548963,-0.009807834395689346,0.05224014219582226,False
+adaptive_threshold,ewma,mean,range_f1_fixed,payoff_under_drift,smap,0.020996594202353266,-0.004687749102278911,0.06537540776872583,False
+adaptive_threshold,ewma,mean,range_f1_fixed,payoff_under_drift,smd,-0.007307076896878771,-0.014768144134721842,-0.000255956426799984,True
+adaptive_threshold,ewma,mean,range_f1_fixed,payoff_under_drift,POOLED(mean over datasets),0.007018187784877274,-0.004033623097658253,0.020550199948980056,False
+adaptive_threshold,ewma,mean,range_f1_fixed,payoff_extra_due_to_drift,msl,-0.0006233179554607987,-0.0017063263925216024,4.4347496055711225e-05,False
+adaptive_threshold,ewma,mean,range_f1_fixed,payoff_extra_due_to_drift,nab,0.0019595368365818247,-0.004162579385917344,0.008928987506792887,False
+adaptive_threshold,ewma,mean,range_f1_fixed,payoff_extra_due_to_drift,smap,-0.02249350841028864,-0.07015396581575889,0.0030830272117644995,False
+adaptive_threshold,ewma,mean,range_f1_fixed,payoff_extra_due_to_drift,smd,0.0005674340387613571,-0.0005656167426059502,0.0021035027658826656,False
+adaptive_threshold,ewma,mean,range_f1_fixed,payoff_extra_due_to_drift,POOLED(mean over datasets),-0.005147463872601564,-0.01759576109317016,0.002101495309551891,False
+adaptive_threshold,ewma,variance,auc_pr,payoff_on_clean,msl,-0.00403476165176726,-0.01801677615336894,0.010848792519752182,False
+adaptive_threshold,ewma,variance,auc_pr,payoff_on_clean,nab,0.01114719345312879,-0.0012821655547368715,0.028945451198787858,False
+adaptive_threshold,ewma,variance,auc_pr,payoff_on_clean,smap,0.10997883055325146,0.017809760946969188,0.24557390359321157,True
+adaptive_threshold,ewma,variance,auc_pr,payoff_on_clean,smd,-0.010791427732764657,-0.014469334873110733,-0.007126688027675299,True
+adaptive_threshold,ewma,variance,auc_pr,payoff_on_clean,POOLED(mean over datasets),0.026574958655462083,0.0005217012100988583,0.061821862431054475,True
+adaptive_threshold,ewma,variance,auc_pr,payoff_under_drift,msl,-0.0047345078675749604,-0.021564434808169507,0.014120386887586647,False
+adaptive_threshold,ewma,variance,auc_pr,payoff_under_drift,nab,0.014405740593886612,-0.0004799136622967979,0.034681894440257245,False
+adaptive_threshold,ewma,variance,auc_pr,payoff_under_drift,smap,0.03890854214472098,-0.011827739758151684,0.12725003563948184,False
+adaptive_threshold,ewma,variance,auc_pr,payoff_under_drift,smd,-0.011162337618253929,-0.016304331602738455,-0.006252915887255144,True
+adaptive_threshold,ewma,variance,auc_pr,payoff_under_drift,POOLED(mean over datasets),0.009354359313194676,-0.006130923148873847,0.033809003820668905,False
+adaptive_threshold,ewma,variance,auc_pr,payoff_extra_due_to_drift,msl,-0.0006997462158077019,-0.004202296636529182,0.0030772719295262614,False
+adaptive_threshold,ewma,variance,auc_pr,payoff_extra_due_to_drift,nab,0.0032585471407578217,0.0001251561802864253,0.007518008387698109,True
+adaptive_threshold,ewma,variance,auc_pr,payoff_extra_due_to_drift,smap,-0.07107028840853048,-0.23216854364470996,0.04073120941747684,False
+adaptive_threshold,ewma,variance,auc_pr,payoff_extra_due_to_drift,smd,-0.0003709098854892727,-0.0017895094574925034,0.0012827665247590156,False
+adaptive_threshold,ewma,variance,auc_pr,payoff_extra_due_to_drift,POOLED(mean over datasets),-0.01722059934226741,-0.056747228473750196,0.01157711941814026,False
+adaptive_threshold,ewma,variance,pa_f1_fixed,payoff_on_clean,msl,0.007663764330416334,-0.011095305832147951,0.035750161827742065,False
+adaptive_threshold,ewma,variance,pa_f1_fixed,payoff_on_clean,nab,-0.044988028158856795,-0.18503139159842907,0.05748420704039199,False
+adaptive_threshold,ewma,variance,pa_f1_fixed,payoff_on_clean,smap,-0.12695654313965798,-0.31019813636990007,0.006840777589158777,False
+adaptive_threshold,ewma,variance,pa_f1_fixed,payoff_on_clean,smd,-0.00035026877294948023,-0.007918076861747636,0.007707246965123327,False
+adaptive_threshold,ewma,variance,pa_f1_fixed,payoff_on_clean,POOLED(mean over datasets),-0.041157768935261976,-0.09402670193379749,0.006634479513321464,False
+adaptive_threshold,ewma,variance,pa_f1_fixed,payoff_under_drift,msl,0.011404110773139017,-0.00372895470145362,0.037517856091434786,False
+adaptive_threshold,ewma,variance,pa_f1_fixed,payoff_under_drift,nab,-0.03817447383130903,-0.17966149882787588,0.0667477755011549,False
+adaptive_threshold,ewma,variance,pa_f1_fixed,payoff_under_drift,smap,-0.1659560065862072,-0.30765161572745325,-0.03895082291695615,True
+adaptive_threshold,ewma,variance,pa_f1_fixed,payoff_under_drift,smd,0.001909591556592486,-0.0028247691238743487,0.008099696491173107,False
+adaptive_threshold,ewma,variance,pa_f1_fixed,payoff_under_drift,POOLED(mean over datasets),-0.047704194521946186,-0.09506783715639844,-0.004252648408383477,True
+adaptive_threshold,ewma,variance,pa_f1_fixed,payoff_extra_due_to_drift,msl,0.003740346442722682,0.000627636430110686,0.008204284038801935,True
+adaptive_threshold,ewma,variance,pa_f1_fixed,payoff_extra_due_to_drift,nab,0.006813554327547766,0.002357077222400715,0.011850505571472762,True
+adaptive_threshold,ewma,variance,pa_f1_fixed,payoff_extra_due_to_drift,smap,-0.03899946344654915,-0.1307841462638221,0.05825640143168788,False
+adaptive_threshold,ewma,variance,pa_f1_fixed,payoff_extra_due_to_drift,smd,0.0022598603295419665,0.00044292490696195007,0.005042832356961117,True
+adaptive_threshold,ewma,variance,pa_f1_fixed,payoff_extra_due_to_drift,POOLED(mean over datasets),-0.006546425586684184,-0.029905816761654942,0.017966791883107645,False
+adaptive_threshold,ewma,variance,range_f1_fixed,payoff_on_clean,msl,-0.004993283879053561,-0.016445245852403024,0.0018131394876229807,False
+adaptive_threshold,ewma,variance,range_f1_fixed,payoff_on_clean,nab,0.018040298831967137,-0.010606247842014787,0.050047444985227216,False
+adaptive_threshold,ewma,variance,range_f1_fixed,payoff_on_clean,smap,0.0434901026126419,-0.0063130049272642165,0.13383354236952769,False
+adaptive_threshold,ewma,variance,range_f1_fixed,payoff_on_clean,smd,-0.007874510935640127,-0.01678288809474267,5.911557088674746e-05,False
+adaptive_threshold,ewma,variance,range_f1_fixed,payoff_on_clean,POOLED(mean over datasets),0.012165651657478837,-0.004459236992895823,0.03776007655067082,False
+adaptive_threshold,ewma,variance,range_f1_fixed,payoff_under_drift,msl,-0.005307203056959081,-0.016122715403221036,0.0004084774511269957,False
+adaptive_threshold,ewma,variance,range_f1_fixed,payoff_under_drift,nab,0.015390240760571708,-0.013123328799025096,0.048697242994334956,False
+adaptive_threshold,ewma,variance,range_f1_fixed,payoff_under_drift,smap,0.018337138228165892,-0.006518941518882854,0.059871008716294805,False
+adaptive_threshold,ewma,variance,range_f1_fixed,payoff_under_drift,smd,-0.006990273224283333,-0.016873251950281824,0.000923594264471439,False
+adaptive_threshold,ewma,variance,range_f1_fixed,payoff_under_drift,POOLED(mean over datasets),0.005357475676873796,-0.005320613920514216,0.01855834504723293,False
+adaptive_threshold,ewma,variance,range_f1_fixed,payoff_extra_due_to_drift,msl,-0.00031391917790551943,-0.0014864879856244684,0.0007123747244586728,False
+adaptive_threshold,ewma,variance,range_f1_fixed,payoff_extra_due_to_drift,nab,-0.002650058071395435,-0.010077728523324862,0.0017318245517409818,False
+adaptive_threshold,ewma,variance,range_f1_fixed,payoff_extra_due_to_drift,smap,-0.025152964384476017,-0.07499184367458188,0.0006456336560352988,False
+adaptive_threshold,ewma,variance,range_f1_fixed,payoff_extra_due_to_drift,smd,0.0008842377113567947,-0.00017436580446111665,0.0022482692742635257,False
+adaptive_threshold,ewma,variance,range_f1_fixed,payoff_extra_due_to_drift,POOLED(mean over datasets),-0.006808175980605044,-0.01977121339204352,0.00048193966041137204,False
+adaptive_threshold,ewma_slow,mean,auc_pr,payoff_on_clean,msl,-0.026599266261457633,-0.07737671611951945,0.01482887406492166,False
+adaptive_threshold,ewma_slow,mean,auc_pr,payoff_on_clean,nab,-0.01760156128445728,-0.05446934575907551,0.007396688522195141,False
+adaptive_threshold,ewma_slow,mean,auc_pr,payoff_on_clean,smap,0.03965630161839669,-0.08037799725596066,0.1753915059903342,False
+adaptive_threshold,ewma_slow,mean,auc_pr,payoff_on_clean,smd,-0.09360299599222181,-0.176322366825833,-0.03192212228782998,True
+adaptive_threshold,ewma_slow,mean,auc_pr,payoff_on_clean,POOLED(mean over datasets),-0.024536880479935005,-0.062474924978339334,0.016654120331750472,False
+adaptive_threshold,ewma_slow,mean,auc_pr,payoff_under_drift,msl,-0.026513334291132284,-0.07918986087163925,0.016138376860498425,False
+adaptive_threshold,ewma_slow,mean,auc_pr,payoff_under_drift,nab,-0.0064948803048746956,-0.051361947073952106,0.02472700280293341,False
+adaptive_threshold,ewma_slow,mean,auc_pr,payoff_under_drift,smap,-0.02271544048824304,-0.09114542014558345,0.052419617207438624,False
+adaptive_threshold,ewma_slow,mean,auc_pr,payoff_under_drift,smd,-0.085741370286441,-0.15205802945111305,-0.033071038231231725,True
+adaptive_threshold,ewma_slow,mean,auc_pr,payoff_under_drift,POOLED(mean over datasets),-0.03536625634267275,-0.06272200325471886,-0.006638255949987131,True
+adaptive_threshold,ewma_slow,mean,auc_pr,payoff_extra_due_to_drift,msl,8.593197032534433e-05,-0.0017093614457959732,0.0016066426497389492,False
+adaptive_threshold,ewma_slow,mean,auc_pr,payoff_extra_due_to_drift,nab,0.011106680979582586,-0.00032955159282940734,0.025696019273779167,False
+adaptive_threshold,ewma_slow,mean,auc_pr,payoff_extra_due_to_drift,smap,-0.062371742106639726,-0.17724143270105516,0.008424012609399543,False
+adaptive_threshold,ewma_slow,mean,auc_pr,payoff_extra_due_to_drift,smd,0.007861625705780823,-0.0031733875667626314,0.02417941303786459,False
+adaptive_threshold,ewma_slow,mean,auc_pr,payoff_extra_due_to_drift,POOLED(mean over datasets),-0.010829375862737745,-0.03937276343096518,0.00813975512028317,False
+adaptive_threshold,ewma_slow,mean,pa_f1_fixed,payoff_on_clean,msl,0.023405201953188515,-0.009189201292105076,0.06720054896350125,False
+adaptive_threshold,ewma_slow,mean,pa_f1_fixed,payoff_on_clean,nab,0.03932956150961821,-0.18718447607940492,0.33197150838010236,False
+adaptive_threshold,ewma_slow,mean,pa_f1_fixed,payoff_on_clean,smap,0.08362619406602018,-0.054676724677672366,0.30698221593622094,False
+adaptive_threshold,ewma_slow,mean,pa_f1_fixed,payoff_on_clean,smd,-0.05344549038163597,-0.16726301339712477,0.006120341231164184,False
+adaptive_threshold,ewma_slow,mean,pa_f1_fixed,payoff_on_clean,POOLED(mean over datasets),0.02322886678679773,-0.05411633873727518,0.11803264690503883,False
+adaptive_threshold,ewma_slow,mean,pa_f1_fixed,payoff_under_drift,msl,0.024229593945563375,-0.007361635550234539,0.0665054556184262,False
+adaptive_threshold,ewma_slow,mean,pa_f1_fixed,payoff_under_drift,nab,0.052691938597165755,-0.1714055446636654,0.3310838163890219,False
+adaptive_threshold,ewma_slow,mean,pa_f1_fixed,payoff_under_drift,smap,0.019279993473512617,-0.12490755894740004,0.2373592440280927,False
+adaptive_threshold,ewma_slow,mean,pa_f1_fixed,payoff_under_drift,smd,-0.05314437889380005,-0.16626843693371182,0.006297167344379244,False
+adaptive_threshold,ewma_slow,mean,pa_f1_fixed,payoff_under_drift,POOLED(mean over datasets),0.010764286780610423,-0.06656877151363144,0.1020496150729028,False
+adaptive_threshold,ewma_slow,mean,pa_f1_fixed,payoff_extra_due_to_drift,msl,0.0008243919923748621,-0.0006950933450750412,0.002420328843630804,False
+adaptive_threshold,ewma_slow,mean,pa_f1_fixed,payoff_extra_due_to_drift,nab,0.013362377087547533,-0.010744248709644246,0.04504490452270864,False
+adaptive_threshold,ewma_slow,mean,pa_f1_fixed,payoff_extra_due_to_drift,smap,-0.06434620059250758,-0.1360727813438982,-0.013066323832105686,True
+adaptive_threshold,ewma_slow,mean,pa_f1_fixed,payoff_extra_due_to_drift,smd,0.00030111148783592927,-0.0010848526207039761,0.0016870755963758345,False
+adaptive_threshold,ewma_slow,mean,pa_f1_fixed,payoff_extra_due_to_drift,POOLED(mean over datasets),-0.012464580006187312,-0.031814477307234766,0.004090453479347367,False
+adaptive_threshold,ewma_slow,mean,range_f1_fixed,payoff_on_clean,msl,-0.01300389358619724,-0.022283024219767418,-0.004387256664351993,True
+adaptive_threshold,ewma_slow,mean,range_f1_fixed,payoff_on_clean,nab,-0.0019540496676953524,-0.06215008137766992,0.0415483354781696,False
+adaptive_threshold,ewma_slow,mean,range_f1_fixed,payoff_on_clean,smap,0.06939915788992974,-0.003897983666306271,0.2091146467652344,False
+adaptive_threshold,ewma_slow,mean,range_f1_fixed,payoff_on_clean,smd,-0.04658106558381003,-0.06082336018900765,-0.033072069108716025,True
+adaptive_threshold,ewma_slow,mean,range_f1_fixed,payoff_on_clean,POOLED(mean over datasets),0.0019650372630567806,-0.025909183164134295,0.04332662217791772,False
+adaptive_threshold,ewma_slow,mean,range_f1_fixed,payoff_under_drift,msl,-0.011665858835683728,-0.020298062799522697,-0.0038286225597580627,True
+adaptive_threshold,ewma_slow,mean,range_f1_fixed,payoff_under_drift,nab,-0.00020972286643085704,-0.05962992857053103,0.04247851803730708,False
+adaptive_threshold,ewma_slow,mean,range_f1_fixed,payoff_under_drift,smap,0.06325330069443345,-0.005067162472776081,0.19225537170692242,False
+adaptive_threshold,ewma_slow,mean,range_f1_fixed,payoff_under_drift,smd,-0.04690594213825507,-0.059442437635962596,-0.03489385300810206,True
+adaptive_threshold,ewma_slow,mean,range_f1_fixed,payoff_under_drift,POOLED(mean over datasets),0.001117944213515949,-0.025303065368639233,0.03956704102025923,False
+adaptive_threshold,ewma_slow,mean,range_f1_fixed,payoff_extra_due_to_drift,msl,0.0013380347505135138,-0.00016181231255239976,0.003790318784548064,False
+adaptive_threshold,ewma_slow,mean,range_f1_fixed,payoff_extra_due_to_drift,nab,0.0017443268012644919,0.00014617378860932515,0.0034810495844643293,True
+adaptive_threshold,ewma_slow,mean,range_f1_fixed,payoff_extra_due_to_drift,smap,-0.006145857195496275,-0.016972901063183908,-0.00033883799743194605,True
+adaptive_threshold,ewma_slow,mean,range_f1_fixed,payoff_extra_due_to_drift,smd,-0.0003248765544450444,-0.0036302780883091896,0.0023453714219723726,False
+adaptive_threshold,ewma_slow,mean,range_f1_fixed,payoff_extra_due_to_drift,POOLED(mean over datasets),-0.0008470930495408284,-0.0039702425389681155,0.0012354484598148321,False
+adaptive_threshold,ewma_slow,variance,auc_pr,payoff_on_clean,msl,-0.026599266261457633,-0.07737671611951945,0.01482887406492166,False
+adaptive_threshold,ewma_slow,variance,auc_pr,payoff_on_clean,nab,-0.01760156128445728,-0.05446934575907551,0.007396688522195141,False
+adaptive_threshold,ewma_slow,variance,auc_pr,payoff_on_clean,smap,0.03965630161839669,-0.08037799725596066,0.1753915059903342,False
+adaptive_threshold,ewma_slow,variance,auc_pr,payoff_on_clean,smd,-0.09360299599222181,-0.176322366825833,-0.03192212228782998,True
+adaptive_threshold,ewma_slow,variance,auc_pr,payoff_on_clean,POOLED(mean over datasets),-0.024536880479935005,-0.062474924978339334,0.016654120331750472,False
+adaptive_threshold,ewma_slow,variance,auc_pr,payoff_under_drift,msl,-0.02322292371546228,-0.08165149828330702,0.03004624218449054,False
+adaptive_threshold,ewma_slow,variance,auc_pr,payoff_under_drift,nab,-0.005805257831156305,-0.04697969025964763,0.025214078283103854,False
+adaptive_threshold,ewma_slow,variance,auc_pr,payoff_under_drift,smap,-0.012889617181283345,-0.14283240117908838,0.10409206565150256,False
+adaptive_threshold,ewma_slow,variance,auc_pr,payoff_under_drift,smd,-0.08891223942243551,-0.1578017791959248,-0.036239771755888675,True
+adaptive_threshold,ewma_slow,variance,auc_pr,payoff_under_drift,POOLED(mean over datasets),-0.03270750953758436,-0.07251828232930038,0.0064206525895233795,False
+adaptive_threshold,ewma_slow,variance,auc_pr,payoff_extra_due_to_drift,msl,0.003376342545995352,-0.011016160257587134,0.018472922963693714,False
+adaptive_threshold,ewma_slow,variance,auc_pr,payoff_extra_due_to_drift,nab,0.011796303453300976,-0.0014920582825674324,0.028160724102098505,False
+adaptive_threshold,ewma_slow,variance,auc_pr,payoff_extra_due_to_drift,smap,-0.05254591879968003,-0.10083409616046847,-0.014598556623996315,True
+adaptive_threshold,ewma_slow,variance,auc_pr,payoff_extra_due_to_drift,smd,0.004690756569786304,-0.01043006308737475,0.01980686669957562,False
+adaptive_threshold,ewma_slow,variance,auc_pr,payoff_extra_due_to_drift,POOLED(mean over datasets),-0.00817062905764935,-0.021699814982170676,0.003714802979888108,False
+adaptive_threshold,ewma_slow,variance,pa_f1_fixed,payoff_on_clean,msl,0.023405201953188515,-0.009189201292105076,0.06720054896350125,False
+adaptive_threshold,ewma_slow,variance,pa_f1_fixed,payoff_on_clean,nab,0.03932956150961821,-0.18718447607940492,0.33197150838010236,False
+adaptive_threshold,ewma_slow,variance,pa_f1_fixed,payoff_on_clean,smap,0.08362619406602018,-0.054676724677672366,0.30698221593622094,False
+adaptive_threshold,ewma_slow,variance,pa_f1_fixed,payoff_on_clean,smd,-0.05344549038163597,-0.16726301339712477,0.006120341231164184,False
+adaptive_threshold,ewma_slow,variance,pa_f1_fixed,payoff_on_clean,POOLED(mean over datasets),0.02322886678679773,-0.05411633873727518,0.11803264690503883,False
+adaptive_threshold,ewma_slow,variance,pa_f1_fixed,payoff_under_drift,msl,0.04037691393738765,0.0066135023026069,0.08098025730718814,True
+adaptive_threshold,ewma_slow,variance,pa_f1_fixed,payoff_under_drift,nab,0.061805310801910186,-0.16081931885168138,0.34193285083036545,False
+adaptive_threshold,ewma_slow,variance,pa_f1_fixed,payoff_under_drift,smap,-0.014443396631927143,-0.1796285953772771,0.22559160735070796,False
+adaptive_threshold,ewma_slow,variance,pa_f1_fixed,payoff_under_drift,smd,-0.05019020574205132,-0.16342960567687692,0.009254901235734832,False
+adaptive_threshold,ewma_slow,variance,pa_f1_fixed,payoff_under_drift,POOLED(mean over datasets),0.009387155591329842,-0.07096708176977476,0.10607011153477282,False
+adaptive_threshold,ewma_slow,variance,pa_f1_fixed,payoff_extra_due_to_drift,msl,0.016971711984199132,0.008368249545542166,0.02569504183489473,True
+adaptive_threshold,ewma_slow,variance,pa_f1_fixed,payoff_extra_due_to_drift,nab,0.022475749292291982,0.0028980149044697404,0.04574779765958269,True
+adaptive_threshold,ewma_slow,variance,pa_f1_fixed,payoff_extra_due_to_drift,smap,-0.09806959069794732,-0.1882440494807291,-0.02184795933727681,True
+adaptive_threshold,ewma_slow,variance,pa_f1_fixed,payoff_extra_due_to_drift,smd,0.0032552846395846476,0.0021268907676546176,0.0041573310734130215,True
+adaptive_threshold,ewma_slow,variance,pa_f1_fixed,payoff_extra_due_to_drift,POOLED(mean over datasets),-0.013841711195467891,-0.03688376716529159,0.006185870916867268,False
+adaptive_threshold,ewma_slow,variance,range_f1_fixed,payoff_on_clean,msl,-0.01300389358619724,-0.022283024219767418,-0.004387256664351993,True
+adaptive_threshold,ewma_slow,variance,range_f1_fixed,payoff_on_clean,nab,-0.0019540496676953524,-0.06215008137766992,0.0415483354781696,False
+adaptive_threshold,ewma_slow,variance,range_f1_fixed,payoff_on_clean,smap,0.06939915788992974,-0.003897983666306271,0.2091146467652344,False
+adaptive_threshold,ewma_slow,variance,range_f1_fixed,payoff_on_clean,smd,-0.04658106558381003,-0.06082336018900765,-0.033072069108716025,True
+adaptive_threshold,ewma_slow,variance,range_f1_fixed,payoff_on_clean,POOLED(mean over datasets),0.0019650372630567806,-0.025909183164134295,0.04332662217791772,False
+adaptive_threshold,ewma_slow,variance,range_f1_fixed,payoff_under_drift,msl,-0.02261006451558852,-0.04314213658324501,-0.007020094180945671,True
+adaptive_threshold,ewma_slow,variance,range_f1_fixed,payoff_under_drift,nab,-0.00229138642098127,-0.05865064278230357,0.04086607721978844,False
+adaptive_threshold,ewma_slow,variance,range_f1_fixed,payoff_under_drift,smap,0.062215719166093475,-0.010388688394985275,0.19841498189728096,False
+adaptive_threshold,ewma_slow,variance,range_f1_fixed,payoff_under_drift,smd,-0.04683584888318917,-0.05546093187180645,-0.036211508106923466,True
+adaptive_threshold,ewma_slow,variance,range_f1_fixed,payoff_under_drift,POOLED(mean over datasets),-0.0023803951634163694,-0.029420602987643554,0.03692865819188438,False
+adaptive_threshold,ewma_slow,variance,range_f1_fixed,payoff_extra_due_to_drift,msl,-0.00960617092939128,-0.022822221291184462,-0.0014225822640327687,True
+adaptive_threshold,ewma_slow,variance,range_f1_fixed,payoff_extra_due_to_drift,nab,-0.00033733675328591843,-0.00701267957026769,0.005441737173636166,False
+adaptive_threshold,ewma_slow,variance,range_f1_fixed,payoff_extra_due_to_drift,smap,-0.007183438723836283,-0.012575277464675325,-0.0027829677421757786,True
+adaptive_threshold,ewma_slow,variance,range_f1_fixed,payoff_extra_due_to_drift,smd,-0.00025478329937913896,-0.008411422385346524,0.007130439705760526,False
+adaptive_threshold,ewma_slow,variance,range_f1_fixed,payoff_extra_due_to_drift,POOLED(mean over datasets),-0.004345432426473154,-0.008803943035833945,-0.0009032774860085699,True
+adaptive_threshold,hst,mean,auc_pr,payoff_on_clean,msl,-0.03425205279629363,-0.09659850665130484,-0.0001938776330425532,True
+adaptive_threshold,hst,mean,auc_pr,payoff_on_clean,nab,-0.012850387803026504,-0.038047452522384693,0.004051314828920135,False
+adaptive_threshold,hst,mean,auc_pr,payoff_on_clean,smap,0.10615899680101931,-0.01040773641190529,0.28564414285066053,False
+adaptive_threshold,hst,mean,auc_pr,payoff_on_clean,smd,-0.09601946311984902,-0.1990409117782362,-0.0027371604708265004,True
+adaptive_threshold,hst,mean,auc_pr,payoff_on_clean,POOLED(mean over datasets),-0.009240726729537461,-0.053261690048655545,0.04418435903289325,False
+adaptive_threshold,hst,mean,auc_pr,payoff_under_drift,msl,0.021941620004013902,-0.062212451732090404,0.11620601337541754,False
+adaptive_threshold,hst,mean,auc_pr,payoff_under_drift,nab,0.0011607901626190205,-0.03555267281109577,0.033183756555958364,False
+adaptive_threshold,hst,mean,auc_pr,payoff_under_drift,smap,0.07341780268718813,-0.018849079452620248,0.24986080238995884,False
+adaptive_threshold,hst,mean,auc_pr,payoff_under_drift,smd,-0.07427195357992769,-0.14242773830726715,-0.006369341137445338,True
+adaptive_threshold,hst,mean,auc_pr,payoff_under_drift,POOLED(mean over datasets),0.00556206481847334,-0.03806735157427174,0.06423802275619887,False
+adaptive_threshold,hst,mean,auc_pr,payoff_extra_due_to_drift,msl,0.056193672800307536,0.015185845896501576,0.12102108377156415,True
+adaptive_threshold,hst,mean,auc_pr,payoff_extra_due_to_drift,nab,0.014011177965645522,-0.0024826072359208622,0.03556700153675991,False
+adaptive_threshold,hst,mean,auc_pr,payoff_extra_due_to_drift,smap,-0.03274119411383116,-0.11104412807451541,0.025435950531071373,False
+adaptive_threshold,hst,mean,auc_pr,payoff_extra_due_to_drift,smd,0.021747509539921307,-0.00585707092160931,0.06645864870455105,False
+adaptive_threshold,hst,mean,auc_pr,payoff_extra_due_to_drift,POOLED(mean over datasets),0.014802791548010803,-0.009191618776751903,0.03997959228761947,False
+adaptive_threshold,hst,mean,pa_f1_fixed,payoff_on_clean,msl,-0.21354532093222,-0.5340687023080359,0.07369256136610451,False
+adaptive_threshold,hst,mean,pa_f1_fixed,payoff_on_clean,nab,-0.5678301456500451,-0.8151303869609463,-0.2975571918174387,True
+adaptive_threshold,hst,mean,pa_f1_fixed,payoff_on_clean,smap,0.05948453071906464,-0.14495814194093457,0.3581071943673094,False
+adaptive_threshold,hst,mean,pa_f1_fixed,payoff_on_clean,smd,-0.23834990130010586,-0.5514372024396469,-0.023624912828074152,True
+adaptive_threshold,hst,mean,pa_f1_fixed,payoff_on_clean,POOLED(mean over datasets),-0.24006020929082655,-0.3813963460398744,-0.1010452578634723,True
+adaptive_threshold,hst,mean,pa_f1_fixed,payoff_under_drift,msl,-0.09101701566643551,-0.29950001047098096,0.10565621946456738,False
+adaptive_threshold,hst,mean,pa_f1_fixed,payoff_under_drift,nab,-0.5208896041052076,-0.7357702133610392,-0.2761655905714481,True
+adaptive_threshold,hst,mean,pa_f1_fixed,payoff_under_drift,smap,-0.0317256420502421,-0.2579262324644925,0.2948079965531011,False
+adaptive_threshold,hst,mean,pa_f1_fixed,payoff_under_drift,smd,-0.2579448686494281,-0.54961319504519,-0.019284057259161387,True
+adaptive_threshold,hst,mean,pa_f1_fixed,payoff_under_drift,POOLED(mean over datasets),-0.22539428261782832,-0.348733425397589,-0.09791063454820165,True
+adaptive_threshold,hst,mean,pa_f1_fixed,payoff_extra_due_to_drift,msl,0.12252830526578448,-0.0055123812337965535,0.25056899176536557,False
+adaptive_threshold,hst,mean,pa_f1_fixed,payoff_extra_due_to_drift,nab,0.04694054154483743,-0.0033375518898890832,0.10784474896117746,False
+adaptive_threshold,hst,mean,pa_f1_fixed,payoff_extra_due_to_drift,smap,-0.09121017276930674,-0.15687329057004937,-0.024592457027624425,True
+adaptive_threshold,hst,mean,pa_f1_fixed,payoff_extra_due_to_drift,smd,-0.019594967349322277,-0.09773766942530412,0.029223812148149248,False
+adaptive_threshold,hst,mean,pa_f1_fixed,payoff_extra_due_to_drift,POOLED(mean over datasets),0.014665926672998224,-0.028106541961386452,0.05703443318650306,False
+adaptive_threshold,hst,mean,range_f1_fixed,payoff_on_clean,msl,-0.005734015498348978,-0.05543067889932775,0.051042485701779966,False
+adaptive_threshold,hst,mean,range_f1_fixed,payoff_on_clean,nab,-0.09671472124489648,-0.13544047823030805,-0.05813534367776907,True
+adaptive_threshold,hst,mean,range_f1_fixed,payoff_on_clean,smap,0.0894043815380348,-0.014542198188523163,0.2877139711780262,False
+adaptive_threshold,hst,mean,range_f1_fixed,payoff_on_clean,smd,-0.04186884866703679,-0.11147940513230206,0.023081238654141096,False
+adaptive_threshold,hst,mean,range_f1_fixed,payoff_on_clean,POOLED(mean over datasets),-0.013728300968061862,-0.05584293650104182,0.04792521291213496,False
+adaptive_threshold,hst,mean,range_f1_fixed,payoff_under_drift,msl,-0.013109048647095995,-0.06316639276176661,0.04624129537351267,False
+adaptive_threshold,hst,mean,range_f1_fixed,payoff_under_drift,nab,-0.09812463085641554,-0.13859378532404829,-0.05818293178239095,True
+adaptive_threshold,hst,mean,range_f1_fixed,payoff_under_drift,smap,0.083990144167222,-0.020516897289208254,0.28432082470141734,False
+adaptive_threshold,hst,mean,range_f1_fixed,payoff_under_drift,smd,-0.05380826777731997,-0.13694206957303762,0.022138199218803695,False
+adaptive_threshold,hst,mean,range_f1_fixed,payoff_under_drift,POOLED(mean over datasets),-0.02026295077840238,-0.06497124998067022,0.04281848868018953,False
+adaptive_threshold,hst,mean,range_f1_fixed,payoff_extra_due_to_drift,msl,-0.0073750331487470126,-0.026909175456654565,0.012335759174541038,False
+adaptive_threshold,hst,mean,range_f1_fixed,payoff_extra_due_to_drift,nab,-0.0014099096115190778,-0.01062650073206784,0.006318569416097512,False
+adaptive_threshold,hst,mean,range_f1_fixed,payoff_extra_due_to_drift,smap,-0.005414237370812793,-0.012482087052303439,0.001790783051827665,False
+adaptive_threshold,hst,mean,range_f1_fixed,payoff_extra_due_to_drift,smd,-0.011939419110283192,-0.04104602786040444,0.017167189639838057,False
+adaptive_threshold,hst,mean,range_f1_fixed,payoff_extra_due_to_drift,POOLED(mean over datasets),-0.006534649810340519,-0.015438544870749554,0.0027635733264748876,False
+adaptive_threshold,hst,variance,auc_pr,payoff_on_clean,msl,-0.03425205279629363,-0.09659850665130484,-0.0001938776330425532,True
+adaptive_threshold,hst,variance,auc_pr,payoff_on_clean,nab,-0.012850387803026504,-0.038047452522384693,0.004051314828920135,False
+adaptive_threshold,hst,variance,auc_pr,payoff_on_clean,smap,0.10615899680101931,-0.01040773641190529,0.28564414285066053,False
+adaptive_threshold,hst,variance,auc_pr,payoff_on_clean,smd,-0.09601946311984902,-0.1990409117782362,-0.0027371604708265004,True
+adaptive_threshold,hst,variance,auc_pr,payoff_on_clean,POOLED(mean over datasets),-0.009240726729537461,-0.053261690048655545,0.04418435903289325,False
+adaptive_threshold,hst,variance,auc_pr,payoff_under_drift,msl,-0.03027695934266415,-0.09748036421798414,0.015349566311712118,False
+adaptive_threshold,hst,variance,auc_pr,payoff_under_drift,nab,-0.00022326119265235695,-0.020342554946150157,0.016237547713911126,False
+adaptive_threshold,hst,variance,auc_pr,payoff_under_drift,smap,0.1064421942283999,-0.00996315287774496,0.2867363949450152,False
+adaptive_threshold,hst,variance,auc_pr,payoff_under_drift,smd,-0.08482411900995049,-0.18099462239460343,0.005210433837893604,False
+adaptive_threshold,hst,variance,auc_pr,payoff_under_drift,POOLED(mean over datasets),-0.002220536329216774,-0.04509150933398836,0.050262096362841305,False
+adaptive_threshold,hst,variance,auc_pr,payoff_extra_due_to_drift,msl,0.003975093453629485,-0.00544322645779626,0.017368506818684716,False
+adaptive_threshold,hst,variance,auc_pr,payoff_extra_due_to_drift,nab,0.01262712661037415,0.0016272469174686982,0.022663248925700787,True
+adaptive_threshold,hst,variance,auc_pr,payoff_extra_due_to_drift,smap,0.00028319742738061403,-0.0013810394224988928,0.0021286221495111514,False
+adaptive_threshold,hst,variance,auc_pr,payoff_extra_due_to_drift,smd,0.011195344109898536,0.00528828173396034,0.01855770221599884,True
+adaptive_threshold,hst,variance,auc_pr,payoff_extra_due_to_drift,POOLED(mean over datasets),0.007020190400320696,0.0029971427068602205,0.011601783790496827,True
+adaptive_threshold,hst,variance,pa_f1_fixed,payoff_on_clean,msl,-0.21354532093222,-0.5340687023080359,0.07369256136610451,False
+adaptive_threshold,hst,variance,pa_f1_fixed,payoff_on_clean,nab,-0.5678301456500451,-0.8151303869609463,-0.2975571918174387,True
+adaptive_threshold,hst,variance,pa_f1_fixed,payoff_on_clean,smap,0.05948453071906464,-0.14495814194093457,0.3581071943673094,False
+adaptive_threshold,hst,variance,pa_f1_fixed,payoff_on_clean,smd,-0.23834990130010586,-0.5514372024396469,-0.023624912828074152,True
+adaptive_threshold,hst,variance,pa_f1_fixed,payoff_on_clean,POOLED(mean over datasets),-0.24006020929082655,-0.3813963460398744,-0.1010452578634723,True
+adaptive_threshold,hst,variance,pa_f1_fixed,payoff_under_drift,msl,-0.24145176032747023,-0.5398274280665513,0.023638408334119447,False
+adaptive_threshold,hst,variance,pa_f1_fixed,payoff_under_drift,nab,-0.5025184963622336,-0.735883683598971,-0.23903971236146176,True
+adaptive_threshold,hst,variance,pa_f1_fixed,payoff_under_drift,smap,0.045519412603134385,-0.17407493440137684,0.3464561696578257,False
+adaptive_threshold,hst,variance,pa_f1_fixed,payoff_under_drift,smd,-0.244763233818336,-0.5216278376679734,-0.00781047689273485,True
+adaptive_threshold,hst,variance,pa_f1_fixed,payoff_under_drift,POOLED(mean over datasets),-0.23580351947622633,-0.36633793082060756,-0.0978354131202304,True
+adaptive_threshold,hst,variance,pa_f1_fixed,payoff_extra_due_to_drift,msl,-0.02790643939525021,-0.08216004704965198,0.0,False
+adaptive_threshold,hst,variance,pa_f1_fixed,payoff_extra_due_to_drift,nab,0.0653116492878114,0.01559777522866776,0.1439193707740141,True
+adaptive_threshold,hst,variance,pa_f1_fixed,payoff_extra_due_to_drift,smap,-0.013965118115930276,-0.041598855942463035,0.002985584192293078,False
+adaptive_threshold,hst,variance,pa_f1_fixed,payoff_extra_due_to_drift,smd,-0.00641333251823018,-0.08799783864058272,0.07517117360412237,False
+adaptive_threshold,hst,variance,pa_f1_fixed,payoff_extra_due_to_drift,POOLED(mean over datasets),0.004256689814600182,-0.025446411507908072,0.03401366586100267,False
+adaptive_threshold,hst,variance,range_f1_fixed,payoff_on_clean,msl,-0.005734015498348978,-0.05543067889932775,0.051042485701779966,False
+adaptive_threshold,hst,variance,range_f1_fixed,payoff_on_clean,nab,-0.09671472124489648,-0.13544047823030805,-0.05813534367776907,True
+adaptive_threshold,hst,variance,range_f1_fixed,payoff_on_clean,smap,0.0894043815380348,-0.014542198188523163,0.2877139711780262,False
+adaptive_threshold,hst,variance,range_f1_fixed,payoff_on_clean,smd,-0.04186884866703679,-0.11147940513230206,0.023081238654141096,False
+adaptive_threshold,hst,variance,range_f1_fixed,payoff_on_clean,POOLED(mean over datasets),-0.013728300968061862,-0.05584293650104182,0.04792521291213496,False
+adaptive_threshold,hst,variance,range_f1_fixed,payoff_under_drift,msl,-0.008768617735067057,-0.05672238429822185,0.047971097263753475,False
+adaptive_threshold,hst,variance,range_f1_fixed,payoff_under_drift,nab,-0.09304909337216566,-0.1296316290738284,-0.05612014247392487,True
+adaptive_threshold,hst,variance,range_f1_fixed,payoff_under_drift,smap,0.08822681347679139,-0.015539162237507825,0.28677098201077517,False
+adaptive_threshold,hst,variance,range_f1_fixed,payoff_under_drift,smd,-0.10293320652595894,-0.22498065608679416,0.003058412973244399,False
+adaptive_threshold,hst,variance,range_f1_fixed,payoff_under_drift,POOLED(mean over datasets),-0.029131026039100068,-0.0809016038431184,0.036103476886716286,False
+adaptive_threshold,hst,variance,range_f1_fixed,payoff_extra_due_to_drift,msl,-0.003034602236718077,-0.008992546209190317,0.0,False
+adaptive_threshold,hst,variance,range_f1_fixed,payoff_extra_due_to_drift,nab,0.003665627872730802,-0.011754780368253538,0.015221036127880595,False
+adaptive_threshold,hst,variance,range_f1_fixed,payoff_extra_due_to_drift,smap,-0.0011775680612434191,-0.002261194394363991,-0.00027064366513722345,True
+adaptive_threshold,hst,variance,range_f1_fixed,payoff_extra_due_to_drift,smd,-0.06106435785892215,-0.11802561876953432,-0.012308302664241547,True
+adaptive_threshold,hst,variance,range_f1_fixed,payoff_extra_due_to_drift,POOLED(mean over datasets),-0.01540272507103821,-0.029458205678667373,-0.002836575278265899,True
+adaptive_threshold,quant_ae/tiny,mean,auc_pr,payoff_on_clean,msl,-0.21770540469022212,-0.4760207847007569,0.040609975320312644,False
+adaptive_threshold,quant_ae/tiny,mean,auc_pr,payoff_on_clean,nab,0.014437015326490783,-0.017651773008228136,0.06296786447736218,False
+adaptive_threshold,quant_ae/tiny,mean,auc_pr,payoff_on_clean,smap,0.03020316389081665,-0.017213686639161573,0.11284465911872464,False
+adaptive_threshold,quant_ae/tiny,mean,auc_pr,payoff_on_clean,smd,-0.27813065637542483,-0.376438619911179,-0.17982269283967067,True
+adaptive_threshold,quant_ae/tiny,mean,auc_pr,payoff_on_clean,POOLED(mean over datasets),-0.11279897046208488,-0.1892034097773202,-0.0438043707125476,True
+adaptive_threshold,quant_ae/tiny,mean,auc_pr,payoff_under_drift,msl,-0.20651638468422706,-0.48025313918786117,0.06510477414206813,False
+adaptive_threshold,quant_ae/tiny,mean,auc_pr,payoff_under_drift,nab,-0.009748631554431113,-0.07018220070289655,0.053085318054647286,False
+adaptive_threshold,quant_ae/tiny,mean,auc_pr,payoff_under_drift,smap,0.010753153099142812,-0.14050733955682965,0.1662552617222814,False
+adaptive_threshold,quant_ae/tiny,mean,auc_pr,payoff_under_drift,smd,-0.256808705556005,-0.3472999343933336,-0.15654347299868848,True
+adaptive_threshold,quant_ae/tiny,mean,auc_pr,payoff_under_drift,POOLED(mean over datasets),-0.11558014217388009,-0.20133239626102473,-0.03291406081208249,True
+adaptive_threshold,quant_ae/tiny,mean,auc_pr,payoff_extra_due_to_drift,msl,0.011189020005995073,-0.006029531138162985,0.03953668939709177,False
+adaptive_threshold,quant_ae/tiny,mean,auc_pr,payoff_extra_due_to_drift,nab,-0.024185646880921896,-0.059291018232585806,-0.0010031430085780883,True
+adaptive_threshold,quant_ae/tiny,mean,auc_pr,payoff_extra_due_to_drift,smap,-0.019450010791673838,-0.1330047299427899,0.06688830216115495,False
+adaptive_threshold,quant_ae/tiny,mean,auc_pr,payoff_extra_due_to_drift,smd,0.021321950819419826,0.001976082323213238,0.04471613804813465,True
+adaptive_threshold,quant_ae/tiny,mean,auc_pr,payoff_extra_due_to_drift,POOLED(mean over datasets),-0.0027811717117952094,-0.03321800490078473,0.022284509599612225,False
+adaptive_threshold,quant_ae/tiny,mean,pa_f1_fixed,payoff_on_clean,msl,0.03539458035680009,-0.20549688793839085,0.22638582196778065,False
+adaptive_threshold,quant_ae/tiny,mean,pa_f1_fixed,payoff_on_clean,nab,0.03863960882076463,-0.05044656889780944,0.11816070522782934,False
+adaptive_threshold,quant_ae/tiny,mean,pa_f1_fixed,payoff_on_clean,smap,0.1551156025444464,-0.024913790469483055,0.4310813035873601,False
+adaptive_threshold,quant_ae/tiny,mean,pa_f1_fixed,payoff_on_clean,smd,0.1437790644409221,-0.09829396113118484,0.38623633683464553,False
+adaptive_threshold,quant_ae/tiny,mean,pa_f1_fixed,payoff_on_clean,POOLED(mean over datasets),0.0932322140407333,-0.00625447637502498,0.2007511704025575,False
+adaptive_threshold,quant_ae/tiny,mean,pa_f1_fixed,payoff_under_drift,msl,0.09229590656073666,-0.15166165704081874,0.2568075711011378,False
+adaptive_threshold,quant_ae/tiny,mean,pa_f1_fixed,payoff_under_drift,nab,0.0009458072231533117,-0.17698188142760263,0.16105447558953795,False
+adaptive_threshold,quant_ae/tiny,mean,pa_f1_fixed,payoff_under_drift,smap,0.11060756694205377,-0.02447101662143029,0.34054290526877873,False
+adaptive_threshold,quant_ae/tiny,mean,pa_f1_fixed,payoff_under_drift,smd,0.1881438848762495,-0.07695775844594245,0.4533150071753972,False
+adaptive_threshold,quant_ae/tiny,mean,pa_f1_fixed,payoff_under_drift,POOLED(mean over datasets),0.0979982914005483,-0.005769879191802719,0.2128774207988512,False
+adaptive_threshold,quant_ae/tiny,mean,pa_f1_fixed,payoff_extra_due_to_drift,msl,0.05690132620393658,0.0048631973597005156,0.10839915485703336,True
+adaptive_threshold,quant_ae/tiny,mean,pa_f1_fixed,payoff_extra_due_to_drift,nab,-0.03769380159761133,-0.18324796247941083,0.06876996978347177,False
+adaptive_threshold,quant_ae/tiny,mean,pa_f1_fixed,payoff_extra_due_to_drift,smap,-0.04450803560239261,-0.11694710588397544,0.003934176332899729,False
+adaptive_threshold,quant_ae/tiny,mean,pa_f1_fixed,payoff_extra_due_to_drift,smd,0.04436482043532744,-0.006821627620600778,0.09794194218751497,False
+adaptive_threshold,quant_ae/tiny,mean,pa_f1_fixed,payoff_extra_due_to_drift,POOLED(mean over datasets),0.00476607735981502,-0.039600605488679455,0.04085012431572235,False
+adaptive_threshold,quant_ae/tiny,mean,range_f1_fixed,payoff_on_clean,msl,0.00859578071966859,-0.10721085065797001,0.14107407887825857,False
+adaptive_threshold,quant_ae/tiny,mean,range_f1_fixed,payoff_on_clean,nab,-0.043341151286392016,-0.08055166454796658,-0.010552141162220889,True
+adaptive_threshold,quant_ae/tiny,mean,range_f1_fixed,payoff_on_clean,smap,0.06355018902268686,-0.011618257589108387,0.186430167688892,False
+adaptive_threshold,quant_ae/tiny,mean,range_f1_fixed,payoff_on_clean,smd,0.0920364723938416,-0.029037881448914487,0.217416775901345,False
+adaptive_threshold,quant_ae/tiny,mean,range_f1_fixed,payoff_on_clean,POOLED(mean over datasets),0.03021032271245126,-0.017506635435096347,0.0866615003739446,False
+adaptive_threshold,quant_ae/tiny,mean,range_f1_fixed,payoff_under_drift,msl,0.006882395307658487,-0.11085861077970796,0.13226872439028045,False
+adaptive_threshold,quant_ae/tiny,mean,range_f1_fixed,payoff_under_drift,nab,-0.044552120204340004,-0.0746332714436447,-0.01619242608201431,True
+adaptive_threshold,quant_ae/tiny,mean,range_f1_fixed,payoff_under_drift,smap,0.05111338827037525,-0.010482013374326027,0.15607089661082155,False
+adaptive_threshold,quant_ae/tiny,mean,range_f1_fixed,payoff_under_drift,smd,0.08811849643900652,-0.05362032192518309,0.25440477571612863,False
+adaptive_threshold,quant_ae/tiny,mean,range_f1_fixed,payoff_under_drift,POOLED(mean over datasets),0.025390539953175063,-0.02393292394419186,0.08456139515198531,False
+adaptive_threshold,quant_ae/tiny,mean,range_f1_fixed,payoff_extra_due_to_drift,msl,-0.001713385412010119,-0.015939447941953736,0.015425206024709575,False
+adaptive_threshold,quant_ae/tiny,mean,range_f1_fixed,payoff_extra_due_to_drift,nab,-0.0012109689179479917,-0.034692391660564446,0.03694554664105428,False
+adaptive_threshold,quant_ae/tiny,mean,range_f1_fixed,payoff_extra_due_to_drift,smap,-0.012436800752311607,-0.03259824908683624,0.0019315095148453058,False
+adaptive_threshold,quant_ae/tiny,mean,range_f1_fixed,payoff_extra_due_to_drift,smd,-0.0039179759548350875,-0.03934887878187922,0.03698799981478366,False
+adaptive_threshold,quant_ae/tiny,mean,range_f1_fixed,payoff_extra_due_to_drift,POOLED(mean over datasets),-0.004819782759276201,-0.018944660979777234,0.009628738363038451,False
+adaptive_threshold,quant_ae/tiny,variance,auc_pr,payoff_on_clean,msl,-0.21770540469022212,-0.4760207847007569,0.040609975320312644,False
+adaptive_threshold,quant_ae/tiny,variance,auc_pr,payoff_on_clean,nab,0.014437015326490783,-0.017651773008228136,0.06296786447736218,False
+adaptive_threshold,quant_ae/tiny,variance,auc_pr,payoff_on_clean,smap,0.03020316389081665,-0.017213686639161573,0.11284465911872464,False
+adaptive_threshold,quant_ae/tiny,variance,auc_pr,payoff_on_clean,smd,-0.27813065637542483,-0.376438619911179,-0.17982269283967067,True
+adaptive_threshold,quant_ae/tiny,variance,auc_pr,payoff_on_clean,POOLED(mean over datasets),-0.11279897046208488,-0.1892034097773202,-0.0438043707125476,True
+adaptive_threshold,quant_ae/tiny,variance,auc_pr,payoff_under_drift,msl,-0.2078906311518073,-0.48340654257865595,0.06335283224996528,False
+adaptive_threshold,quant_ae/tiny,variance,auc_pr,payoff_under_drift,nab,0.018179551304920282,-0.04760910975400282,0.08054390464651263,False
+adaptive_threshold,quant_ae/tiny,variance,auc_pr,payoff_under_drift,smap,0.018152268625531136,-0.1040150254239946,0.1632984865263492,False
+adaptive_threshold,quant_ae/tiny,variance,auc_pr,payoff_under_drift,smd,-0.22440839977979543,-0.31571430749974266,-0.13647080245613583,True
+adaptive_threshold,quant_ae/tiny,variance,auc_pr,payoff_under_drift,POOLED(mean over datasets),-0.09899180275028784,-0.18631432587087374,-0.021339831436809925,True
+adaptive_threshold,quant_ae/tiny,variance,auc_pr,payoff_extra_due_to_drift,msl,0.009814773538414827,-0.009725576231298997,0.02935512330812865,False
+adaptive_threshold,quant_ae/tiny,variance,auc_pr,payoff_extra_due_to_drift,nab,0.003742535978429504,-0.03822551453443371,0.039711096865512184,False
+adaptive_threshold,quant_ae/tiny,variance,auc_pr,payoff_extra_due_to_drift,smap,-0.012050895265285525,-0.0940231595365028,0.05475694552469009,False
+adaptive_threshold,quant_ae/tiny,variance,auc_pr,payoff_extra_due_to_drift,smd,0.053722256595629424,0.024376827775462243,0.09116613774385776,True
+adaptive_threshold,quant_ae/tiny,variance,auc_pr,payoff_extra_due_to_drift,POOLED(mean over datasets),0.013807167711797057,-0.010959314917018348,0.035217363650311015,False
+adaptive_threshold,quant_ae/tiny,variance,pa_f1_fixed,payoff_on_clean,msl,0.03539458035680009,-0.20549688793839085,0.22638582196778065,False
+adaptive_threshold,quant_ae/tiny,variance,pa_f1_fixed,payoff_on_clean,nab,0.03863960882076463,-0.05044656889780944,0.11816070522782934,False
+adaptive_threshold,quant_ae/tiny,variance,pa_f1_fixed,payoff_on_clean,smap,0.1551156025444464,-0.024913790469483055,0.4310813035873601,False
+adaptive_threshold,quant_ae/tiny,variance,pa_f1_fixed,payoff_on_clean,smd,0.1437790644409221,-0.09829396113118484,0.38623633683464553,False
+adaptive_threshold,quant_ae/tiny,variance,pa_f1_fixed,payoff_on_clean,POOLED(mean over datasets),0.0932322140407333,-0.00625447637502498,0.2007511704025575,False
+adaptive_threshold,quant_ae/tiny,variance,pa_f1_fixed,payoff_under_drift,msl,0.03865797669743274,-0.16811249992331628,0.19334564925497885,False
+adaptive_threshold,quant_ae/tiny,variance,pa_f1_fixed,payoff_under_drift,nab,0.12377082069103859,-0.01419843966625224,0.24973929745269052,False
+adaptive_threshold,quant_ae/tiny,variance,pa_f1_fixed,payoff_under_drift,smap,0.14595938350590454,-0.007530459076321196,0.39588174803882875,False
+adaptive_threshold,quant_ae/tiny,variance,pa_f1_fixed,payoff_under_drift,smd,0.32222070803832714,0.1088979268984633,0.5355434891781911,True
+adaptive_threshold,quant_ae/tiny,variance,pa_f1_fixed,payoff_under_drift,POOLED(mean over datasets),0.15765222223317576,0.0634915057708571,0.25567542403169097,True
+adaptive_threshold,quant_ae/tiny,variance,pa_f1_fixed,payoff_extra_due_to_drift,msl,0.0032633963406326514,-0.057320318692954245,0.06495182426805651,False
+adaptive_threshold,quant_ae/tiny,variance,pa_f1_fixed,payoff_extra_due_to_drift,nab,0.08513121187027398,0.017231757576486827,0.15159160103057429,True
+adaptive_threshold,quant_ae/tiny,variance,pa_f1_fixed,payoff_extra_due_to_drift,smap,-0.009156219038541863,-0.06261431611292734,0.027982176470203058,False
+adaptive_threshold,quant_ae/tiny,variance,pa_f1_fixed,payoff_extra_due_to_drift,smd,0.17844164359740508,0.05762863885037186,0.3399827274562607,True
+adaptive_threshold,quant_ae/tiny,variance,pa_f1_fixed,payoff_extra_due_to_drift,POOLED(mean over datasets),0.06442000819244247,0.019854768793306218,0.1108038543224408,True
+adaptive_threshold,quant_ae/tiny,variance,range_f1_fixed,payoff_on_clean,msl,0.00859578071966859,-0.10721085065797001,0.14107407887825857,False
+adaptive_threshold,quant_ae/tiny,variance,range_f1_fixed,payoff_on_clean,nab,-0.043341151286392016,-0.08055166454796658,-0.010552141162220889,True
+adaptive_threshold,quant_ae/tiny,variance,range_f1_fixed,payoff_on_clean,smap,0.06355018902268686,-0.011618257589108387,0.186430167688892,False
+adaptive_threshold,quant_ae/tiny,variance,range_f1_fixed,payoff_on_clean,smd,0.0920364723938416,-0.029037881448914487,0.217416775901345,False
+adaptive_threshold,quant_ae/tiny,variance,range_f1_fixed,payoff_on_clean,POOLED(mean over datasets),0.03021032271245126,-0.017506635435096347,0.0866615003739446,False
+adaptive_threshold,quant_ae/tiny,variance,range_f1_fixed,payoff_under_drift,msl,0.007082203836510656,-0.11247429116998822,0.1299249045988173,False
+adaptive_threshold,quant_ae/tiny,variance,range_f1_fixed,payoff_under_drift,nab,-0.043714190967589175,-0.07918203341585701,-0.01487544265254562,True
+adaptive_threshold,quant_ae/tiny,variance,range_f1_fixed,payoff_under_drift,smap,0.048486383165337314,-0.029330173731682632,0.16094089762843913,False
+adaptive_threshold,quant_ae/tiny,variance,range_f1_fixed,payoff_under_drift,smd,0.15365620751766879,-0.018535986819822527,0.3368552066403466,False
+adaptive_threshold,quant_ae/tiny,variance,range_f1_fixed,payoff_under_drift,POOLED(mean over datasets),0.0413776508879819,-0.013452863862857933,0.10491337462842115,False
+adaptive_threshold,quant_ae/tiny,variance,range_f1_fixed,payoff_extra_due_to_drift,msl,-0.0015135768831579383,-0.02252318578830327,0.021166423464167024,False
+adaptive_threshold,quant_ae/tiny,variance,range_f1_fixed,payoff_extra_due_to_drift,nab,-0.00037303968119716067,-0.033034026610253855,0.04009706835927277,False
+adaptive_threshold,quant_ae/tiny,variance,range_f1_fixed,payoff_extra_due_to_drift,smap,-0.015063805857349545,-0.03400812574939291,0.0003099347036740353,False
+adaptive_threshold,quant_ae/tiny,variance,range_f1_fixed,payoff_extra_due_to_drift,smd,0.06161973512382718,-0.03365738802925147,0.12915485927821696,False
+adaptive_threshold,quant_ae/tiny,variance,range_f1_fixed,payoff_extra_due_to_drift,POOLED(mean over datasets),0.011167328175530634,-0.016438593083036936,0.03224848482991133,False
+adaptive_threshold,static_z,mean,auc_pr,payoff_on_clean,msl,-0.21462971495150737,-0.47122537599948666,0.03998817924436866,False
+adaptive_threshold,static_z,mean,auc_pr,payoff_on_clean,nab,0.0007726822372798592,-0.03824257420671914,0.056940698434291226,False
+adaptive_threshold,static_z,mean,auc_pr,payoff_on_clean,smap,0.027129250829749173,-0.022402399177839857,0.11128228711815326,False
+adaptive_threshold,static_z,mean,auc_pr,payoff_on_clean,smd,-0.2607135420665426,-0.3791485741171762,-0.14017915832951783,True
+adaptive_threshold,static_z,mean,auc_pr,payoff_on_clean,POOLED(mean over datasets),-0.11186033098775525,-0.19103869118608133,-0.038562219446278384,True
+adaptive_threshold,static_z,mean,auc_pr,payoff_under_drift,msl,-0.20317698556299693,-0.47549570294617405,0.06734596161898296,False
+adaptive_threshold,static_z,mean,auc_pr,payoff_under_drift,nab,-0.009282878557793466,-0.07363000083586001,0.05767127834788589,False
+adaptive_threshold,static_z,mean,auc_pr,payoff_under_drift,smap,0.008747744877530557,-0.14075748725554516,0.165222024532233,False
+adaptive_threshold,static_z,mean,auc_pr,payoff_under_drift,smd,-0.22791394740661222,-0.3607934123739489,-0.10191080140847067,True
+adaptive_threshold,static_z,mean,auc_pr,payoff_under_drift,POOLED(mean over datasets),-0.10790651666246802,-0.20065002851793406,-0.022640389507323548,True
+adaptive_threshold,static_z,mean,auc_pr,payoff_extra_due_to_drift,msl,0.01145272938851045,-0.005744627627416251,0.04076398580751739,False
+adaptive_threshold,static_z,mean,auc_pr,payoff_extra_due_to_drift,nab,-0.010055560795073328,-0.055271350391985025,0.029273232591656286,False
+adaptive_threshold,static_z,mean,auc_pr,payoff_extra_due_to_drift,smap,-0.018381505952218633,-0.13230137977792764,0.06811077110988499,False
+adaptive_threshold,static_z,mean,auc_pr,payoff_extra_due_to_drift,smd,0.032799594659930334,-0.0021219229032548247,0.08311913489133034,False
+adaptive_threshold,static_z,mean,auc_pr,payoff_extra_due_to_drift,POOLED(mean over datasets),0.003953814325287205,-0.028736488289479167,0.03236241595249736,False
+adaptive_threshold,static_z,mean,pa_f1_fixed,payoff_on_clean,msl,0.047953060323465926,-0.2048196629034079,0.26383165949561815,False
+adaptive_threshold,static_z,mean,pa_f1_fixed,payoff_on_clean,nab,0.01599499828818017,-0.12496843556961786,0.16636560615447651,False
+adaptive_threshold,static_z,mean,pa_f1_fixed,payoff_on_clean,smap,0.15979311312274438,-0.021820123106125085,0.4354401305088693,False
+adaptive_threshold,static_z,mean,pa_f1_fixed,payoff_on_clean,smd,0.09533233310635596,-0.09877746722036444,0.28514356623500736,False
+adaptive_threshold,static_z,mean,pa_f1_fixed,payoff_on_clean,POOLED(mean over datasets),0.0797683762101866,-0.017498011231507075,0.18813957385366312,False
+adaptive_threshold,static_z,mean,pa_f1_fixed,payoff_under_drift,msl,0.11066623444267165,-0.15096731113193096,0.3104912119651133,False
+adaptive_threshold,static_z,mean,pa_f1_fixed,payoff_under_drift,nab,-0.0007413644446108252,-0.22339467213743852,0.21188896442130545,False
+adaptive_threshold,static_z,mean,pa_f1_fixed,payoff_under_drift,smap,0.12083330811439631,-0.011942826885629941,0.350676108789653,False
+adaptive_threshold,static_z,mean,pa_f1_fixed,payoff_under_drift,smd,0.15838205569326674,-0.11390934434008695,0.4306734557266204,False
+adaptive_threshold,static_z,mean,pa_f1_fixed,payoff_under_drift,POOLED(mean over datasets),0.09728505845143097,-0.01602761567170473,0.2206861898275077,False
+adaptive_threshold,static_z,mean,pa_f1_fixed,payoff_extra_due_to_drift,msl,0.06271317411920571,0.016574673565772812,0.10885167467263863,True
+adaptive_threshold,static_z,mean,pa_f1_fixed,payoff_extra_due_to_drift,nab,-0.016736362732791,-0.20697333801590728,0.09703631095278084,False
+adaptive_threshold,static_z,mean,pa_f1_fixed,payoff_extra_due_to_drift,smap,-0.03895980500834807,-0.11634366611859888,0.010625684895090238,False
+adaptive_threshold,static_z,mean,pa_f1_fixed,payoff_extra_due_to_drift,smd,0.06304972258691083,-0.020681550808666717,0.15487796192601788,False
+adaptive_threshold,static_z,mean,pa_f1_fixed,payoff_extra_due_to_drift,POOLED(mean over datasets),0.017516682241244367,-0.0380159001735534,0.06354910620247335,False
+adaptive_threshold,static_z,mean,range_f1_fixed,payoff_on_clean,msl,-0.0011077154958198943,-0.1018780309473385,0.1132015124453943,False
+adaptive_threshold,static_z,mean,range_f1_fixed,payoff_on_clean,nab,-0.05064905788122513,-0.09399867239145535,-0.008219869254479971,True
+adaptive_threshold,static_z,mean,range_f1_fixed,payoff_on_clean,smap,0.060403395531258654,-0.015732640121997713,0.17739851206363264,False
+adaptive_threshold,static_z,mean,range_f1_fixed,payoff_on_clean,smd,-0.07463772321513532,-0.275155076703927,0.1151823533985941,False
+adaptive_threshold,static_z,mean,range_f1_fixed,payoff_on_clean,POOLED(mean over datasets),-0.01649777526523042,-0.07677815382401272,0.04443084998449671,False
+adaptive_threshold,static_z,mean,range_f1_fixed,payoff_under_drift,msl,-0.0014831097083470384,-0.10545431045985779,0.10677908001570642,False
+adaptive_threshold,static_z,mean,range_f1_fixed,payoff_under_drift,nab,-0.04909704190372993,-0.08447024985156282,-0.013426942536489824,True
+adaptive_threshold,static_z,mean,range_f1_fixed,payoff_under_drift,smap,0.0484706714355007,-0.015962826451403254,0.1506134386273333,False
+adaptive_threshold,static_z,mean,range_f1_fixed,payoff_under_drift,smd,-0.05718061725608625,-0.24543336914825123,0.16938634227222793,False
+adaptive_threshold,static_z,mean,range_f1_fixed,payoff_under_drift,POOLED(mean over datasets),-0.014822524358165631,-0.07105009145953398,0.05421564551853446,False
+adaptive_threshold,static_z,mean,range_f1_fixed,payoff_extra_due_to_drift,msl,-0.0003753942125271456,-0.010596538381828665,0.013025788788384129,False
+adaptive_threshold,static_z,mean,range_f1_fixed,payoff_extra_due_to_drift,nab,0.001552015977495192,-0.046415419524421006,0.04303463571750123,False
+adaptive_threshold,static_z,mean,range_f1_fixed,payoff_extra_due_to_drift,smap,-0.01193272409575796,-0.03574613521521563,0.002255927083124075,False
+adaptive_threshold,static_z,mean,range_f1_fixed,payoff_extra_due_to_drift,smd,0.017457105959049028,-0.06578855047090937,0.10070276238900741,False
+adaptive_threshold,static_z,mean,range_f1_fixed,payoff_extra_due_to_drift,POOLED(mean over datasets),0.0016752509070647788,-0.02414832240253001,0.025043369378112725,False
+adaptive_threshold,static_z,variance,auc_pr,payoff_on_clean,msl,-0.21462971495150737,-0.47122537599948666,0.03998817924436866,False
+adaptive_threshold,static_z,variance,auc_pr,payoff_on_clean,nab,0.0007726822372798592,-0.03824257420671914,0.056940698434291226,False
+adaptive_threshold,static_z,variance,auc_pr,payoff_on_clean,smap,0.027129250829749173,-0.022402399177839857,0.11128228711815326,False
+adaptive_threshold,static_z,variance,auc_pr,payoff_on_clean,smd,-0.2607135420665426,-0.3791485741171762,-0.14017915832951783,True
+adaptive_threshold,static_z,variance,auc_pr,payoff_on_clean,POOLED(mean over datasets),-0.11186033098775525,-0.19103869118608133,-0.038562219446278384,True
+adaptive_threshold,static_z,variance,auc_pr,payoff_under_drift,msl,-0.20636208457014388,-0.4813166389683273,0.06305334058088195,False
+adaptive_threshold,static_z,variance,auc_pr,payoff_under_drift,nab,0.015389658213729182,-0.04749744829338044,0.07890695036028417,False
+adaptive_threshold,static_z,variance,auc_pr,payoff_under_drift,smap,0.015080272617859072,-0.10570305701565735,0.15641454132416233,False
+adaptive_threshold,static_z,variance,auc_pr,payoff_under_drift,smd,-0.22439177391853032,-0.3575066022799149,-0.09166521547914175,True
+adaptive_threshold,static_z,variance,auc_pr,payoff_under_drift,POOLED(mean over datasets),-0.1000709819142715,-0.19283325720905387,-0.017641773246821573,True
+adaptive_threshold,static_z,variance,auc_pr,payoff_extra_due_to_drift,msl,0.008267630381363486,-0.008688411090246543,0.025223671852973518,False
+adaptive_threshold,static_z,variance,auc_pr,payoff_extra_due_to_drift,nab,0.014616975976449323,-0.0333260711473729,0.060490690691452645,False
+adaptive_threshold,static_z,variance,auc_pr,payoff_extra_due_to_drift,smap,-0.012048978211890092,-0.09393158943256233,0.052522899320584945,False
+adaptive_threshold,static_z,variance,auc_pr,payoff_extra_due_to_drift,smd,0.03632176814801222,-0.015229586645554688,0.11903308097714257,False
+adaptive_threshold,static_z,variance,auc_pr,payoff_extra_due_to_drift,POOLED(mean over datasets),0.011789349073483734,-0.016785709685569347,0.040376090479268975,False
+adaptive_threshold,static_z,variance,pa_f1_fixed,payoff_on_clean,msl,0.047953060323465926,-0.2048196629034079,0.26383165949561815,False
+adaptive_threshold,static_z,variance,pa_f1_fixed,payoff_on_clean,nab,0.01599499828818017,-0.12496843556961786,0.16636560615447651,False
+adaptive_threshold,static_z,variance,pa_f1_fixed,payoff_on_clean,smap,0.15979311312274438,-0.021820123106125085,0.4354401305088693,False
+adaptive_threshold,static_z,variance,pa_f1_fixed,payoff_on_clean,smd,0.09533233310635596,-0.09877746722036444,0.28514356623500736,False
+adaptive_threshold,static_z,variance,pa_f1_fixed,payoff_on_clean,POOLED(mean over datasets),0.0797683762101866,-0.017498011231507075,0.18813957385366312,False
+adaptive_threshold,static_z,variance,pa_f1_fixed,payoff_under_drift,msl,0.05717121202848274,-0.16594857206821173,0.24305556073568418,False
+adaptive_threshold,static_z,variance,pa_f1_fixed,payoff_under_drift,nab,0.1287966064244895,0.014699392680454745,0.2656035605437316,True
+adaptive_threshold,static_z,variance,pa_f1_fixed,payoff_under_drift,smap,0.16614197952190624,0.0020793226703927545,0.422131545697168,True
+adaptive_threshold,static_z,variance,pa_f1_fixed,payoff_under_drift,smd,0.3409390737640618,0.1578615961135865,0.5240165514145371,True
+adaptive_threshold,static_z,variance,pa_f1_fixed,payoff_under_drift,POOLED(mean over datasets),0.17326221793473506,0.08286971320383837,0.2712610545209919,True
+adaptive_threshold,static_z,variance,pa_f1_fixed,payoff_extra_due_to_drift,msl,0.00921815170501682,-0.04394175646401794,0.06801262978382165,False
+adaptive_threshold,static_z,variance,pa_f1_fixed,payoff_extra_due_to_drift,nab,0.11280160813630934,0.03556109188399227,0.18613837164125518,True
+adaptive_threshold,static_z,variance,pa_f1_fixed,payoff_extra_due_to_drift,smap,0.006348866399161852,-0.033177903595123015,0.03971633169016656,False
+adaptive_threshold,static_z,variance,pa_f1_fixed,payoff_extra_due_to_drift,smd,0.24560674065770577,0.10264287349009457,0.3953043633034931,True
+adaptive_threshold,static_z,variance,pa_f1_fixed,payoff_extra_due_to_drift,POOLED(mean over datasets),0.09349384172454844,0.051415345596174354,0.13514479295270682,True
+adaptive_threshold,static_z,variance,range_f1_fixed,payoff_on_clean,msl,-0.0011077154958198943,-0.1018780309473385,0.1132015124453943,False
+adaptive_threshold,static_z,variance,range_f1_fixed,payoff_on_clean,nab,-0.05064905788122513,-0.09399867239145535,-0.008219869254479971,True
+adaptive_threshold,static_z,variance,range_f1_fixed,payoff_on_clean,smap,0.060403395531258654,-0.015732640121997713,0.17739851206363264,False
+adaptive_threshold,static_z,variance,range_f1_fixed,payoff_on_clean,smd,-0.07463772321513532,-0.275155076703927,0.1151823533985941,False
+adaptive_threshold,static_z,variance,range_f1_fixed,payoff_on_clean,POOLED(mean over datasets),-0.01649777526523042,-0.07677815382401272,0.04443084998449671,False
+adaptive_threshold,static_z,variance,range_f1_fixed,payoff_under_drift,msl,-0.0008760565385346405,-0.10706147551194692,0.10788279875716793,False
+adaptive_threshold,static_z,variance,range_f1_fixed,payoff_under_drift,nab,-0.027285821924169958,-0.048093740727256015,-0.0035999972394463254,True
+adaptive_threshold,static_z,variance,range_f1_fixed,payoff_under_drift,smap,0.051453125277275885,-0.02858127162439211,0.1644654008618436,False
+adaptive_threshold,static_z,variance,range_f1_fixed,payoff_under_drift,smd,0.04843951821561118,-0.11415290196174357,0.24942848308403145,False
+adaptive_threshold,static_z,variance,range_f1_fixed,payoff_under_drift,POOLED(mean over datasets),0.017932691257545617,-0.03564570299783318,0.08333071429309331,False
+adaptive_threshold,static_z,variance,range_f1_fixed,payoff_extra_due_to_drift,msl,0.0002316589572852537,-0.01901807395123561,0.023634182232582845,False
+adaptive_threshold,static_z,variance,range_f1_fixed,payoff_extra_due_to_drift,nab,0.02336323595705517,-0.012140343336090091,0.05489881389190552,False
+adaptive_threshold,static_z,variance,range_f1_fixed,payoff_extra_due_to_drift,smap,-0.008950270253982774,-0.021315714875807034,0.0021925388877025113,False
+adaptive_threshold,static_z,variance,range_f1_fixed,payoff_extra_due_to_drift,smd,0.1230772414307465,0.01944126007935452,0.21771542126294002,True
+adaptive_threshold,static_z,variance,range_f1_fixed,payoff_extra_due_to_drift,POOLED(mean over datasets),0.03443046652277604,0.00517197349091654,0.060773135690924435,True
+adaptive_threshold,tiny_seq/tiny,mean,auc_pr,payoff_on_clean,msl,-0.24621638521137434,-0.5167659644638581,0.02433319404110948,False
+adaptive_threshold,tiny_seq/tiny,mean,auc_pr,payoff_on_clean,nab,0.014781670998612178,-0.008869596386265879,0.053189015587752866,False
+adaptive_threshold,tiny_seq/tiny,mean,auc_pr,payoff_on_clean,smap,0.02049728433045106,-0.030843489249009433,0.10219128915894335,False
+adaptive_threshold,tiny_seq/tiny,mean,auc_pr,payoff_on_clean,smd,-0.23384933741222574,-0.3114511278942227,-0.15273283741315796,True
+adaptive_threshold,tiny_seq/tiny,mean,auc_pr,payoff_on_clean,POOLED(mean over datasets),-0.1111966918236342,-0.19044476576466152,-0.03934745290622279,True
+adaptive_threshold,tiny_seq/tiny,mean,auc_pr,payoff_under_drift,msl,-0.24364321198226685,-0.5224041752879215,0.03381068464632412,False
+adaptive_threshold,tiny_seq/tiny,mean,auc_pr,payoff_under_drift,nab,0.009380606147631781,-0.032149031835996246,0.05546008177678286,False
+adaptive_threshold,tiny_seq/tiny,mean,auc_pr,payoff_under_drift,smap,0.006595324676939623,-0.1454319637225042,0.16642300759740736,False
+adaptive_threshold,tiny_seq/tiny,mean,auc_pr,payoff_under_drift,smd,-0.23222063272091858,-0.31905462567071524,-0.14312676033668656,True
+adaptive_threshold,tiny_seq/tiny,mean,auc_pr,payoff_under_drift,POOLED(mean over datasets),-0.11497197846965351,-0.20128160786911414,-0.031585289196551326,True
+adaptive_threshold,tiny_seq/tiny,mean,auc_pr,payoff_extra_due_to_drift,msl,0.002573173229107443,-0.009426702807609712,0.01766843833710776,False
+adaptive_threshold,tiny_seq/tiny,mean,auc_pr,payoff_extra_due_to_drift,nab,-0.005401064850980394,-0.036220814550186914,0.016200625530029242,False
+adaptive_threshold,tiny_seq/tiny,mean,auc_pr,payoff_extra_due_to_drift,smap,-0.013901959653511431,-0.13018957799132805,0.07893267453721718,False
+adaptive_threshold,tiny_seq/tiny,mean,auc_pr,payoff_extra_due_to_drift,smd,0.0016287046913071302,-0.01637241097826823,0.02056632047051576,False
+adaptive_threshold,tiny_seq/tiny,mean,auc_pr,payoff_extra_due_to_drift,POOLED(mean over datasets),-0.0037752866460193132,-0.03464285321207973,0.021426161655446422,False
+adaptive_threshold,tiny_seq/tiny,mean,pa_f1_fixed,payoff_on_clean,msl,0.19545735953537988,0.04934248808221281,0.34157223098854694,True
+adaptive_threshold,tiny_seq/tiny,mean,pa_f1_fixed,payoff_on_clean,nab,0.02009061816690644,-0.025630734795912644,0.06955065074652968,False
+adaptive_threshold,tiny_seq/tiny,mean,pa_f1_fixed,payoff_on_clean,smap,0.08258067371682444,-0.0786050813177501,0.3312554685857783,False
+adaptive_threshold,tiny_seq/tiny,mean,pa_f1_fixed,payoff_on_clean,smd,0.1922394089680748,0.025310417846189825,0.37289125201363876,True
+adaptive_threshold,tiny_seq/tiny,mean,pa_f1_fixed,payoff_on_clean,POOLED(mean over datasets),0.12259201509679639,0.051784602363773025,0.2117390657018873,True
+adaptive_threshold,tiny_seq/tiny,mean,pa_f1_fixed,payoff_under_drift,msl,0.23930862463559494,0.1350552816047153,0.355459359498996,True
+adaptive_threshold,tiny_seq/tiny,mean,pa_f1_fixed,payoff_under_drift,nab,0.0672190861134449,-0.013033001930770324,0.1519176794038637,False
+adaptive_threshold,tiny_seq/tiny,mean,pa_f1_fixed,payoff_under_drift,smap,-0.010267149370848523,-0.2210023829958806,0.2684895139280079,False
+adaptive_threshold,tiny_seq/tiny,mean,pa_f1_fixed,payoff_under_drift,smd,0.3805734015057749,0.1786697579749043,0.5297058483920934,True
+adaptive_threshold,tiny_seq/tiny,mean,pa_f1_fixed,payoff_under_drift,POOLED(mean over datasets),0.16920849072099153,0.09259952113152047,0.25969526991913877,True
+adaptive_threshold,tiny_seq/tiny,mean,pa_f1_fixed,payoff_extra_due_to_drift,msl,0.043851265100215066,0.001163025437266464,0.09551884513785576,True
+adaptive_threshold,tiny_seq/tiny,mean,pa_f1_fixed,payoff_extra_due_to_drift,nab,0.047128467946538466,0.0048492854636292115,0.10955165193521134,True
+adaptive_threshold,tiny_seq/tiny,mean,pa_f1_fixed,payoff_extra_due_to_drift,smap,-0.09284782308767298,-0.22972538727337716,0.010423126278165237,False
+adaptive_threshold,tiny_seq/tiny,mean,pa_f1_fixed,payoff_extra_due_to_drift,smd,0.1883339925377001,0.06484982682963705,0.3118181582457631,True
+adaptive_threshold,tiny_seq/tiny,mean,pa_f1_fixed,payoff_extra_due_to_drift,POOLED(mean over datasets),0.046616475624195165,-0.000572066856458554,0.09234475955092411,False
+adaptive_threshold,tiny_seq/tiny,mean,range_f1_fixed,payoff_on_clean,msl,0.038204596307821095,-0.07621969419441246,0.14999669929401807,False
+adaptive_threshold,tiny_seq/tiny,mean,range_f1_fixed,payoff_on_clean,nab,-0.028921334584401298,-0.07871684986162197,0.007210799127417744,False
+adaptive_threshold,tiny_seq/tiny,mean,range_f1_fixed,payoff_on_clean,smap,0.003943531932996692,-0.016194127708499303,0.033010329528912606,False
+adaptive_threshold,tiny_seq/tiny,mean,range_f1_fixed,payoff_on_clean,smd,0.044079696063572024,-0.02523913894938944,0.1133985310765335,False
+adaptive_threshold,tiny_seq/tiny,mean,range_f1_fixed,payoff_on_clean,POOLED(mean over datasets),0.014326622429997129,-0.021036006749313357,0.05037417625577999,False
+adaptive_threshold,tiny_seq/tiny,mean,range_f1_fixed,payoff_under_drift,msl,0.032792277288609284,-0.08204940126330942,0.15261038350738232,False
+adaptive_threshold,tiny_seq/tiny,mean,range_f1_fixed,payoff_under_drift,nab,-0.04995280886844249,-0.10076368870810623,-0.007264254800621283,True
+adaptive_threshold,tiny_seq/tiny,mean,range_f1_fixed,payoff_under_drift,smap,0.0009273761790508551,-0.021933572724972112,0.03257999204452322,False
+adaptive_threshold,tiny_seq/tiny,mean,range_f1_fixed,payoff_under_drift,smd,0.0975159539735541,-0.005020298864877838,0.209064570882256,False
+adaptive_threshold,tiny_seq/tiny,mean,range_f1_fixed,payoff_under_drift,POOLED(mean over datasets),0.020320699643192938,-0.01973470459199806,0.06251008555852998,False
+adaptive_threshold,tiny_seq/tiny,mean,range_f1_fixed,payoff_extra_due_to_drift,msl,-0.0054123190192118045,-0.029917464863542974,0.013601529755638938,False
+adaptive_threshold,tiny_seq/tiny,mean,range_f1_fixed,payoff_extra_due_to_drift,nab,-0.02103147428404119,-0.045227123546476865,-0.0031671326414427236,True
+adaptive_threshold,tiny_seq/tiny,mean,range_f1_fixed,payoff_extra_due_to_drift,smap,-0.003016155753945837,-0.00887030439502072,0.004152953208722739,False
+adaptive_threshold,tiny_seq/tiny,mean,range_f1_fixed,payoff_extra_due_to_drift,smd,0.05343625790998206,-0.005874275261185602,0.11274679108114975,False
+adaptive_threshold,tiny_seq/tiny,mean,range_f1_fixed,payoff_extra_due_to_drift,POOLED(mean over datasets),0.005994077213195808,-0.010549556533044247,0.022049637029920462,False
+adaptive_threshold,tiny_seq/tiny,variance,auc_pr,payoff_on_clean,msl,-0.24621638521137434,-0.5167659644638581,0.02433319404110948,False
+adaptive_threshold,tiny_seq/tiny,variance,auc_pr,payoff_on_clean,nab,0.014781670998612178,-0.008869596386265879,0.053189015587752866,False
+adaptive_threshold,tiny_seq/tiny,variance,auc_pr,payoff_on_clean,smap,0.02049728433045106,-0.030843489249009433,0.10219128915894335,False
+adaptive_threshold,tiny_seq/tiny,variance,auc_pr,payoff_on_clean,smd,-0.23384933741222574,-0.3114511278942227,-0.15273283741315796,True
+adaptive_threshold,tiny_seq/tiny,variance,auc_pr,payoff_on_clean,POOLED(mean over datasets),-0.1111966918236342,-0.19044476576466152,-0.03934745290622279,True
+adaptive_threshold,tiny_seq/tiny,variance,auc_pr,payoff_under_drift,msl,-0.23496914363064647,-0.5206133802391846,0.05067509297789162,False
+adaptive_threshold,tiny_seq/tiny,variance,auc_pr,payoff_under_drift,nab,0.017647188619914943,-0.020861200358873396,0.06005221425019602,False
+adaptive_threshold,tiny_seq/tiny,variance,auc_pr,payoff_under_drift,smap,0.008846549858731607,-0.11979048618091775,0.1635505471829871,False
+adaptive_threshold,tiny_seq/tiny,variance,auc_pr,payoff_under_drift,smd,-0.20883021160136264,-0.2811378813443658,-0.1335387928261132,True
+adaptive_threshold,tiny_seq/tiny,variance,auc_pr,payoff_under_drift,POOLED(mean over datasets),-0.10432640418834065,-0.19364304084154677,-0.022278435625815312,True
+adaptive_threshold,tiny_seq/tiny,variance,auc_pr,payoff_extra_due_to_drift,msl,0.011247241580727853,-0.0038474157753264444,0.026058147720085835,False
+adaptive_threshold,tiny_seq/tiny,variance,auc_pr,payoff_extra_due_to_drift,nab,0.002865517621302764,-0.024021764355489177,0.026783889627654343,False
+adaptive_threshold,tiny_seq/tiny,variance,auc_pr,payoff_extra_due_to_drift,smap,-0.011650734471719453,-0.09820309632627924,0.06536415570981377,False
+adaptive_threshold,tiny_seq/tiny,variance,auc_pr,payoff_extra_due_to_drift,smd,0.025019125810863112,0.0036929074671649604,0.04828774088292452,True
+adaptive_threshold,tiny_seq/tiny,variance,auc_pr,payoff_extra_due_to_drift,POOLED(mean over datasets),0.006870287635293569,-0.017232228985749238,0.028831628830482497,False
+adaptive_threshold,tiny_seq/tiny,variance,pa_f1_fixed,payoff_on_clean,msl,0.19545735953537988,0.04934248808221281,0.34157223098854694,True
+adaptive_threshold,tiny_seq/tiny,variance,pa_f1_fixed,payoff_on_clean,nab,0.02009061816690644,-0.025630734795912644,0.06955065074652968,False
+adaptive_threshold,tiny_seq/tiny,variance,pa_f1_fixed,payoff_on_clean,smap,0.08258067371682444,-0.0786050813177501,0.3312554685857783,False
+adaptive_threshold,tiny_seq/tiny,variance,pa_f1_fixed,payoff_on_clean,smd,0.1922394089680748,0.025310417846189825,0.37289125201363876,True
+adaptive_threshold,tiny_seq/tiny,variance,pa_f1_fixed,payoff_on_clean,POOLED(mean over datasets),0.12259201509679639,0.051784602363773025,0.2117390657018873,True
+adaptive_threshold,tiny_seq/tiny,variance,pa_f1_fixed,payoff_under_drift,msl,0.233628403196189,0.10383519737779308,0.363421609014585,True
+adaptive_threshold,tiny_seq/tiny,variance,pa_f1_fixed,payoff_under_drift,nab,0.1079651818448668,0.03588631764233827,0.18433245019843572,True
+adaptive_threshold,tiny_seq/tiny,variance,pa_f1_fixed,payoff_under_drift,smap,0.025417077228162686,-0.18311332995549712,0.31298666479105813,False
+adaptive_threshold,tiny_seq/tiny,variance,pa_f1_fixed,payoff_under_drift,smd,0.4294986714594245,0.19568506240656064,0.6017670321619183,True
+adaptive_threshold,tiny_seq/tiny,variance,pa_f1_fixed,payoff_under_drift,POOLED(mean over datasets),0.19912733343216074,0.11296758686818151,0.29108536429844806,True
+adaptive_threshold,tiny_seq/tiny,variance,pa_f1_fixed,payoff_extra_due_to_drift,msl,0.03817104366080915,0.006403223356490457,0.08351807592575128,True
+adaptive_threshold,tiny_seq/tiny,variance,pa_f1_fixed,payoff_extra_due_to_drift,nab,0.08787456367796034,0.04693691033422841,0.12331312382942516,True
+adaptive_threshold,tiny_seq/tiny,variance,pa_f1_fixed,payoff_extra_due_to_drift,smap,-0.057163596488661775,-0.1853783819152407,0.02823677904393679,False
+adaptive_threshold,tiny_seq/tiny,variance,pa_f1_fixed,payoff_extra_due_to_drift,smd,0.2372592624913497,0.07556837233907762,0.4399748879000563,True
+adaptive_threshold,tiny_seq/tiny,variance,pa_f1_fixed,payoff_extra_due_to_drift,POOLED(mean over datasets),0.07653531833536435,0.022868132547609443,0.1338983701004094,True
+adaptive_threshold,tiny_seq/tiny,variance,range_f1_fixed,payoff_on_clean,msl,0.038204596307821095,-0.07621969419441246,0.14999669929401807,False
+adaptive_threshold,tiny_seq/tiny,variance,range_f1_fixed,payoff_on_clean,nab,-0.028921334584401298,-0.07871684986162197,0.007210799127417744,False
+adaptive_threshold,tiny_seq/tiny,variance,range_f1_fixed,payoff_on_clean,smap,0.003943531932996692,-0.016194127708499303,0.033010329528912606,False
+adaptive_threshold,tiny_seq/tiny,variance,range_f1_fixed,payoff_on_clean,smd,0.044079696063572024,-0.02523913894938944,0.1133985310765335,False
+adaptive_threshold,tiny_seq/tiny,variance,range_f1_fixed,payoff_on_clean,POOLED(mean over datasets),0.014326622429997129,-0.021036006749313357,0.05037417625577999,False
+adaptive_threshold,tiny_seq/tiny,variance,range_f1_fixed,payoff_under_drift,msl,0.04320836340653803,-0.07218131300784503,0.15813378630292124,False
+adaptive_threshold,tiny_seq/tiny,variance,range_f1_fixed,payoff_under_drift,nab,-0.057747617842655266,-0.10611207413211321,-0.010675395304175836,True
+adaptive_threshold,tiny_seq/tiny,variance,range_f1_fixed,payoff_under_drift,smap,-0.004762087286616108,-0.03175291873054488,0.029509268621287457,False
+adaptive_threshold,tiny_seq/tiny,variance,range_f1_fixed,payoff_under_drift,smd,0.19683808495672994,0.07629579113265134,0.28411338347125886,True
+adaptive_threshold,tiny_seq/tiny,variance,range_f1_fixed,payoff_under_drift,POOLED(mean over datasets),0.04438418580849915,0.0034051776954132085,0.08422589985263658,True
+adaptive_threshold,tiny_seq/tiny,variance,range_f1_fixed,payoff_extra_due_to_drift,msl,0.0050037670987169375,7.40292031664945e-05,0.010723811563830912,True
+adaptive_threshold,tiny_seq/tiny,variance,range_f1_fixed,payoff_extra_due_to_drift,nab,-0.02882628325825396,-0.07734511690129876,0.014007989077286105,False
+adaptive_threshold,tiny_seq/tiny,variance,range_f1_fixed,payoff_extra_due_to_drift,smap,-0.008705619219612801,-0.01840681489371993,-0.0009595789121389181,True
+adaptive_threshold,tiny_seq/tiny,variance,range_f1_fixed,payoff_extra_due_to_drift,smd,0.15275838889315793,0.07181871627705268,0.23213639219126594,True
+adaptive_threshold,tiny_seq/tiny,variance,range_f1_fixed,payoff_extra_due_to_drift,POOLED(mean over datasets),0.030057563378502027,0.006295070474034689,0.052555820433932546,True
+adaptive_threshold,window_iforest,mean,auc_pr,payoff_on_clean,msl,-0.001432902922566101,-0.018197004700714982,0.015335643550987857,False
+adaptive_threshold,window_iforest,mean,auc_pr,payoff_on_clean,nab,0.005732125721991441,-0.018839119162734414,0.03612625231264035,False
+adaptive_threshold,window_iforest,mean,auc_pr,payoff_on_clean,smap,-0.00693845711810375,-0.022124689787053946,0.007703071172679649,False
+adaptive_threshold,window_iforest,mean,auc_pr,payoff_on_clean,smd,-0.22663575863456162,-0.3212505225183412,-0.12221528531630674,True
+adaptive_threshold,window_iforest,mean,auc_pr,payoff_on_clean,POOLED(mean over datasets),-0.057318748238310006,-0.08312023206427367,-0.02980730148349313,True
+adaptive_threshold,window_iforest,mean,auc_pr,payoff_under_drift,msl,0.024368455222518737,-0.05331497001981424,0.10210861416775414,False
+adaptive_threshold,window_iforest,mean,auc_pr,payoff_under_drift,nab,-0.0007962687639809334,-0.08002003779847403,0.060461937542727245,False
+adaptive_threshold,window_iforest,mean,auc_pr,payoff_under_drift,smap,-0.012295746552556362,-0.06062037740685247,0.04047718874918341,False
+adaptive_threshold,window_iforest,mean,auc_pr,payoff_under_drift,smd,-0.16611118817722387,-0.344298621033563,-0.01353094429411239,True
+adaptive_threshold,window_iforest,mean,auc_pr,payoff_under_drift,POOLED(mean over datasets),-0.03870868706781061,-0.09394048632141526,0.011957417036447596,False
+adaptive_threshold,window_iforest,mean,auc_pr,payoff_extra_due_to_drift,msl,0.02580135814508484,-0.05060640683353386,0.09175957962096551,False
+adaptive_threshold,window_iforest,mean,auc_pr,payoff_extra_due_to_drift,nab,-0.006528394485972373,-0.07064227628552798,0.04996446180747066,False
+adaptive_threshold,window_iforest,mean,auc_pr,payoff_extra_due_to_drift,smap,-0.0053572894344526105,-0.0519812542794795,0.042200724425866976,False
+adaptive_threshold,window_iforest,mean,auc_pr,payoff_extra_due_to_drift,smd,0.06052457045733774,-0.058774454353916886,0.19366383845552665,False
+adaptive_threshold,window_iforest,mean,auc_pr,payoff_extra_due_to_drift,POOLED(mean over datasets),0.018610061170499397,-0.021476557765992402,0.05724876138026683,False
+adaptive_threshold,window_iforest,mean,pa_f1_fixed,payoff_on_clean,msl,0.20330275234391149,0.011655831216144425,0.4551723597439299,True
+adaptive_threshold,window_iforest,mean,pa_f1_fixed,payoff_on_clean,nab,0.07872615506875319,-0.1367618452067773,0.3763387530915166,False
+adaptive_threshold,window_iforest,mean,pa_f1_fixed,payoff_on_clean,smap,0.10513408865946205,-0.012301430889491491,0.3290108217048553,False
+adaptive_threshold,window_iforest,mean,pa_f1_fixed,payoff_on_clean,smd,-0.04150915186060961,-0.22865269523761672,0.15421002239174694,False
+adaptive_threshold,window_iforest,mean,pa_f1_fixed,payoff_on_clean,POOLED(mean over datasets),0.08641346105287928,-0.011868096104609187,0.19820362576953798,False
+adaptive_threshold,window_iforest,mean,pa_f1_fixed,payoff_under_drift,msl,0.07415788905038138,-0.13727266954612605,0.24940734183960217,False
+adaptive_threshold,window_iforest,mean,pa_f1_fixed,payoff_under_drift,nab,0.09369455723880168,-0.1467998608680211,0.3906935603085266,False
+adaptive_threshold,window_iforest,mean,pa_f1_fixed,payoff_under_drift,smap,0.019588929476048053,-0.13832961124177234,0.19122616425362596,False
+adaptive_threshold,window_iforest,mean,pa_f1_fixed,payoff_under_drift,smd,0.03916749321139893,-0.17862044238129218,0.25695542880409006,False
+adaptive_threshold,window_iforest,mean,pa_f1_fixed,payoff_under_drift,POOLED(mean over datasets),0.05665221724415751,-0.0511254259401878,0.16682324838703028,False
+adaptive_threshold,window_iforest,mean,pa_f1_fixed,payoff_extra_due_to_drift,msl,-0.12914486329353012,-0.3253351062294301,0.06720885325074061,False
+adaptive_threshold,window_iforest,mean,pa_f1_fixed,payoff_extra_due_to_drift,nab,0.014968402170048528,-0.06623183583189707,0.07676824545189512,False
+adaptive_threshold,window_iforest,mean,pa_f1_fixed,payoff_extra_due_to_drift,smap,-0.08554515918341399,-0.23971052715715951,0.07016622660311961,False
+adaptive_threshold,window_iforest,mean,pa_f1_fixed,payoff_extra_due_to_drift,smd,0.08067664507200852,-0.052035756324403215,0.312146712383659,False
+adaptive_threshold,window_iforest,mean,pa_f1_fixed,payoff_extra_due_to_drift,POOLED(mean over datasets),-0.029761243808721766,-0.11142422264981626,0.053058023431264326,False
+adaptive_threshold,window_iforest,mean,range_f1_fixed,payoff_on_clean,msl,0.01694451516407314,-0.004174287264817568,0.054384779797535435,False
+adaptive_threshold,window_iforest,mean,range_f1_fixed,payoff_on_clean,nab,-0.004032957840772056,-0.05938776579230829,0.06165107016589193,False
+adaptive_threshold,window_iforest,mean,range_f1_fixed,payoff_on_clean,smap,-0.0015913621936757966,-0.0049676134707548995,0.0007610353795118815,False
+adaptive_threshold,window_iforest,mean,range_f1_fixed,payoff_on_clean,smd,-0.03614656695036744,-0.0810240145679557,0.0072055511239248375,False
+adaptive_threshold,window_iforest,mean,range_f1_fixed,payoff_on_clean,POOLED(mean over datasets),-0.006206592955185539,-0.026471871565410712,0.015085188501823723,False
+adaptive_threshold,window_iforest,mean,range_f1_fixed,payoff_under_drift,msl,-0.04367714132141329,-0.12700272922164996,0.04200945257817225,False
+adaptive_threshold,window_iforest,mean,range_f1_fixed,payoff_under_drift,nab,-0.011507206039845265,-0.05691602564485159,0.04035907385407234,False
+adaptive_threshold,window_iforest,mean,range_f1_fixed,payoff_under_drift,smap,-0.027088660837168266,-0.05913739514291577,0.004717416355846244,False
+adaptive_threshold,window_iforest,mean,range_f1_fixed,payoff_under_drift,smd,-0.043879988318103205,-0.1034174882527632,0.016528296698972322,False
+adaptive_threshold,window_iforest,mean,range_f1_fixed,payoff_under_drift,POOLED(mean over datasets),-0.0315382491291325,-0.06015911013944988,-0.002235588585051154,True
+adaptive_threshold,window_iforest,mean,range_f1_fixed,payoff_extra_due_to_drift,msl,-0.06062165648548641,-0.12362484447052076,-0.0022339821604329874,True
+adaptive_threshold,window_iforest,mean,range_f1_fixed,payoff_extra_due_to_drift,nab,-0.007474248199073207,-0.047543152477506886,0.024386869947385054,False
+adaptive_threshold,window_iforest,mean,range_f1_fixed,payoff_extra_due_to_drift,smap,-0.02549729864349247,-0.05834376772494743,0.005850917265703027,False
+adaptive_threshold,window_iforest,mean,range_f1_fixed,payoff_extra_due_to_drift,smd,-0.007733421367735761,-0.053876183173818905,0.0492006435601236,False
+adaptive_threshold,window_iforest,mean,range_f1_fixed,payoff_extra_due_to_drift,POOLED(mean over datasets),-0.025331656173946962,-0.04823728270593958,-0.0022428543704329216,True
+adaptive_threshold,window_iforest,variance,auc_pr,payoff_on_clean,msl,-0.001432902922566101,-0.018197004700714982,0.015335643550987857,False
+adaptive_threshold,window_iforest,variance,auc_pr,payoff_on_clean,nab,0.005732125721991441,-0.018839119162734414,0.03612625231264035,False
+adaptive_threshold,window_iforest,variance,auc_pr,payoff_on_clean,smap,-0.00693845711810375,-0.022124689787053946,0.007703071172679649,False
+adaptive_threshold,window_iforest,variance,auc_pr,payoff_on_clean,smd,-0.22663575863456162,-0.3212505225183412,-0.12221528531630674,True
+adaptive_threshold,window_iforest,variance,auc_pr,payoff_on_clean,POOLED(mean over datasets),-0.057318748238310006,-0.08312023206427367,-0.02980730148349313,True
+adaptive_threshold,window_iforest,variance,auc_pr,payoff_under_drift,msl,0.0052537778188811975,-0.015242647559138312,0.033393614608207146,False
+adaptive_threshold,window_iforest,variance,auc_pr,payoff_under_drift,nab,0.00790377734423204,-0.05985707487959055,0.06984496858518081,False
+adaptive_threshold,window_iforest,variance,auc_pr,payoff_under_drift,smap,-0.002649072614577165,-0.024920634715020085,0.02099719976913735,False
+adaptive_threshold,window_iforest,variance,auc_pr,payoff_under_drift,smd,-0.16421622036193226,-0.31099807560040915,-0.02484007282174843,True
+adaptive_threshold,window_iforest,variance,auc_pr,payoff_under_drift,POOLED(mean over datasets),-0.03842693445334905,-0.07974701583034918,0.000635168869951157,False
+adaptive_threshold,window_iforest,variance,auc_pr,payoff_extra_due_to_drift,msl,0.006686680741447298,0.0,0.018794236217845144,False
+adaptive_threshold,window_iforest,variance,auc_pr,payoff_extra_due_to_drift,nab,0.002171651622240596,-0.05288086048915885,0.05615216125134009,False
+adaptive_threshold,window_iforest,variance,auc_pr,payoff_extra_due_to_drift,smap,0.004289384503526586,-0.004824638247839588,0.018419032732676328,False
+adaptive_threshold,window_iforest,variance,auc_pr,payoff_extra_due_to_drift,smd,0.06241953827262934,-0.014843213059273549,0.16518236192840377,False
+adaptive_threshold,window_iforest,variance,auc_pr,payoff_extra_due_to_drift,POOLED(mean over datasets),0.018891813784960954,-0.00539599273702174,0.047272857235504735,False
+adaptive_threshold,window_iforest,variance,pa_f1_fixed,payoff_on_clean,msl,0.20330275234391149,0.011655831216144425,0.4551723597439299,True
+adaptive_threshold,window_iforest,variance,pa_f1_fixed,payoff_on_clean,nab,0.07872615506875319,-0.1367618452067773,0.3763387530915166,False
+adaptive_threshold,window_iforest,variance,pa_f1_fixed,payoff_on_clean,smap,0.10513408865946205,-0.012301430889491491,0.3290108217048553,False
+adaptive_threshold,window_iforest,variance,pa_f1_fixed,payoff_on_clean,smd,-0.04150915186060961,-0.22865269523761672,0.15421002239174694,False
+adaptive_threshold,window_iforest,variance,pa_f1_fixed,payoff_on_clean,POOLED(mean over datasets),0.08641346105287928,-0.011868096104609187,0.19820362576953798,False
+adaptive_threshold,window_iforest,variance,pa_f1_fixed,payoff_under_drift,msl,0.19204230161120536,0.0013891473914363949,0.4521910590199355,True
+adaptive_threshold,window_iforest,variance,pa_f1_fixed,payoff_under_drift,nab,0.10821661519724574,-0.10772795969892537,0.40272649294464924,False
+adaptive_threshold,window_iforest,variance,pa_f1_fixed,payoff_under_drift,smap,0.10929767344274909,-0.011328015177445912,0.33478483859365604,False
+adaptive_threshold,window_iforest,variance,pa_f1_fixed,payoff_under_drift,smd,-0.007880506272466434,-0.279585674732671,0.21679575173380777,False
+adaptive_threshold,window_iforest,variance,pa_f1_fixed,payoff_under_drift,POOLED(mean over datasets),0.10041902099468343,-0.007062898091201393,0.22098332091362152,False
+adaptive_threshold,window_iforest,variance,pa_f1_fixed,payoff_extra_due_to_drift,msl,-0.01126045073270613,-0.03179381838212219,0.0,False
+adaptive_threshold,window_iforest,variance,pa_f1_fixed,payoff_extra_due_to_drift,nab,0.02949046012849255,-0.011474634826896252,0.07185896846754417,False
+adaptive_threshold,window_iforest,variance,pa_f1_fixed,payoff_extra_due_to_drift,smap,0.004163584783287034,-0.0004105336772388291,0.012896598006689677,False
+adaptive_threshold,window_iforest,variance,pa_f1_fixed,payoff_extra_due_to_drift,smd,0.033628645588143165,-0.10455573491894303,0.19070516268016785,False
+adaptive_threshold,window_iforest,variance,pa_f1_fixed,payoff_extra_due_to_drift,POOLED(mean over datasets),0.014005559941804155,-0.023526985685217227,0.05751862391430363,False
+adaptive_threshold,window_iforest,variance,range_f1_fixed,payoff_on_clean,msl,0.01694451516407314,-0.004174287264817568,0.054384779797535435,False
+adaptive_threshold,window_iforest,variance,range_f1_fixed,payoff_on_clean,nab,-0.004032957840772056,-0.05938776579230829,0.06165107016589193,False
+adaptive_threshold,window_iforest,variance,range_f1_fixed,payoff_on_clean,smap,-0.0015913621936757966,-0.0049676134707548995,0.0007610353795118815,False
+adaptive_threshold,window_iforest,variance,range_f1_fixed,payoff_on_clean,smd,-0.03614656695036744,-0.0810240145679557,0.0072055511239248375,False
+adaptive_threshold,window_iforest,variance,range_f1_fixed,payoff_on_clean,POOLED(mean over datasets),-0.006206592955185539,-0.026471871565410712,0.015085188501823723,False
+adaptive_threshold,window_iforest,variance,range_f1_fixed,payoff_under_drift,msl,0.016581971131552502,-0.00480080330074395,0.05392366373589991,False
+adaptive_threshold,window_iforest,variance,range_f1_fixed,payoff_under_drift,nab,-0.04387167652572488,-0.10957562052118665,0.021592853118764768,False
+adaptive_threshold,window_iforest,variance,range_f1_fixed,payoff_under_drift,smap,-0.0026735796712529553,-0.007303878879888107,0.0007610353795118815,False
+adaptive_threshold,window_iforest,variance,range_f1_fixed,payoff_under_drift,smd,-0.0017100627784130324,-0.13053849147865207,0.11156273675050166,False
+adaptive_threshold,window_iforest,variance,range_f1_fixed,payoff_under_drift,POOLED(mean over datasets),-0.007918336960959591,-0.04356517394355601,0.02563967985715368,False
+adaptive_threshold,window_iforest,variance,range_f1_fixed,payoff_extra_due_to_drift,msl,-0.000362544032520634,-0.0007802213898048889,0.0,False
+adaptive_threshold,window_iforest,variance,range_f1_fixed,payoff_extra_due_to_drift,nab,-0.039838718684952826,-0.08590725633608272,0.0012630238845023336,False
+adaptive_threshold,window_iforest,variance,range_f1_fixed,payoff_extra_due_to_drift,smap,-0.0010822174775771587,-0.0026529054161833505,0.0,False
+adaptive_threshold,window_iforest,variance,range_f1_fixed,payoff_extra_due_to_drift,smd,0.034436504171954416,-0.04668998298383092,0.1090835459511077,False
+adaptive_threshold,window_iforest,variance,range_f1_fixed,payoff_extra_due_to_drift,POOLED(mean over datasets),-0.0017117440057740508,-0.02436753515623689,0.020070710103478644,False

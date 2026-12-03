@@ -1,0 +1,21 @@
+dataset,metric,top1,rank_order
+msl,auc_pr,quant_ae/micro,quant_ae/micro > quant_ae/tiny > static_z > quant_ae/large > tiny_seq/tiny > tiny_seq/large > tiny_seq/micro > window_iforest > hst > ewma_slow > ewma
+msl,pa_f1_fixed,ewma,ewma > ewma_slow > hst > window_iforest > tiny_seq/large > tiny_seq/tiny > tiny_seq/micro > quant_ae/tiny > quant_ae/micro > static_z > quant_ae/large
+msl,range_f1_fixed,window_iforest,window_iforest > static_z > quant_ae/tiny > quant_ae/micro > quant_ae/large > hst > tiny_seq/micro > tiny_seq/tiny > tiny_seq/large > ewma_slow > ewma
+msl,pa_f1_oracle,ewma_slow,ewma_slow > ewma > hst > tiny_seq/large > tiny_seq/tiny > tiny_seq/micro > quant_ae/large > quant_ae/micro > quant_ae/tiny > static_z > window_iforest
+msl,range_f1_oracle,quant_ae/micro,quant_ae/micro > quant_ae/large > static_z > quant_ae/tiny > tiny_seq/tiny > tiny_seq/micro > tiny_seq/large > window_iforest > hst > ewma_slow > ewma
+nab,auc_pr,static_z,static_z > quant_ae/micro > quant_ae/large > quant_ae/tiny > window_iforest > ewma_slow > hst > tiny_seq/large > tiny_seq/tiny > tiny_seq/micro > ewma
+nab,pa_f1_fixed,ewma,ewma > tiny_seq/tiny > ewma_slow > tiny_seq/micro > tiny_seq/large > quant_ae/large > quant_ae/tiny > quant_ae/micro > static_z > window_iforest > hst
+nab,range_f1_fixed,static_z,static_z > quant_ae/micro > quant_ae/tiny > quant_ae/large > window_iforest > tiny_seq/large > hst > tiny_seq/tiny > tiny_seq/micro > ewma_slow > ewma
+nab,pa_f1_oracle,ewma_slow,ewma_slow > tiny_seq/tiny > tiny_seq/large > tiny_seq/micro > ewma > hst > quant_ae/large > quant_ae/tiny > quant_ae/micro > static_z > window_iforest
+nab,range_f1_oracle,static_z,static_z > quant_ae/micro > quant_ae/tiny > quant_ae/large > window_iforest > ewma_slow > tiny_seq/large > tiny_seq/micro > tiny_seq/tiny > hst > ewma
+smap,auc_pr,static_z,static_z > quant_ae/micro > quant_ae/tiny > quant_ae/large > tiny_seq/micro > tiny_seq/large > tiny_seq/tiny > ewma_slow > ewma > window_iforest > hst
+smap,pa_f1_fixed,ewma,ewma > ewma_slow > tiny_seq/large > tiny_seq/tiny > tiny_seq/micro > hst > quant_ae/tiny > quant_ae/micro > static_z > quant_ae/large > window_iforest
+smap,range_f1_fixed,quant_ae/large,quant_ae/large > quant_ae/tiny > static_z > quant_ae/micro > tiny_seq/tiny > tiny_seq/large > tiny_seq/micro > ewma_slow > ewma > window_iforest > hst
+smap,pa_f1_oracle,ewma,ewma > ewma_slow > tiny_seq/micro > tiny_seq/large > tiny_seq/tiny > quant_ae/tiny > quant_ae/micro > quant_ae/large > hst > static_z > window_iforest
+smap,range_f1_oracle,static_z,static_z > quant_ae/tiny > quant_ae/micro > quant_ae/large > tiny_seq/micro > tiny_seq/large > tiny_seq/tiny > ewma > ewma_slow > window_iforest > hst
+smd,auc_pr,quant_ae/micro,quant_ae/micro > quant_ae/tiny > static_z > quant_ae/large > tiny_seq/micro > tiny_seq/large > tiny_seq/tiny > window_iforest > ewma_slow > hst > ewma
+smd,pa_f1_fixed,ewma_slow,ewma_slow > ewma > tiny_seq/tiny > tiny_seq/micro > tiny_seq/large > hst > quant_ae/tiny > quant_ae/large > window_iforest > static_z > quant_ae/micro
+smd,range_f1_fixed,quant_ae/large,quant_ae/large > quant_ae/tiny > static_z > quant_ae/micro > ewma_slow > tiny_seq/tiny > tiny_seq/micro > tiny_seq/large > ewma > window_iforest > hst
+smd,pa_f1_oracle,ewma_slow,ewma_slow > tiny_seq/tiny > ewma > tiny_seq/large > tiny_seq/micro > quant_ae/large > static_z > quant_ae/micro > quant_ae/tiny > window_iforest > hst
+smd,range_f1_oracle,quant_ae/large,quant_ae/large > quant_ae/tiny > static_z > quant_ae/micro > tiny_seq/tiny > tiny_seq/large > tiny_seq/micro > window_iforest > ewma_slow > hst > ewma

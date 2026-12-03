@@ -1,0 +1,13 @@
+dataset,a,b,tau
+msl,vus_pr,auc_pr,0.905
+msl,vus_pr,pa_f1_fixed,-0.429
+msl,auc_pr,pa_f1_fixed,-0.524
+nab,vus_pr,auc_pr,1.0
+nab,vus_pr,pa_f1_fixed,-0.905
+nab,auc_pr,pa_f1_fixed,-0.905
+smap,vus_pr,auc_pr,0.81
+smap,vus_pr,pa_f1_fixed,0.143
+smap,auc_pr,pa_f1_fixed,0.143
+smd,vus_pr,auc_pr,0.714
+smd,vus_pr,pa_f1_fixed,-0.238
+smd,auc_pr,pa_f1_fixed,-0.524
