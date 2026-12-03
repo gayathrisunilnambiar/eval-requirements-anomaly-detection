@@ -1,0 +1,125 @@
+\documentclass[conference]{IEEEtran}
+\usepackage{cite}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{textcomp}
+\usepackage{xcolor}
+\input{numbers}
+
+\begin{document}
+
+\title{Do Anomaly Detector Rankings Survive the Edge? Accuracy, Footprint and Adaptation Under Drift}
+
+\author{\IEEEauthorblockN{Anonymous Authors}
+\IEEEauthorblockA{Submitted for double-blind review}}
+
+\maketitle
+
+\begin{abstract}
+Streaming anomaly detectors for edge deployments are usually compared on a single accuracy number, often point-adjusted F1, with no account of footprint or drift. We evaluate seven detectors on SMAP, MSL, SMD and NAB (\NEnt{} series; \NCleanRuns{} clean and \NDriftRuns{} synthetic-drift runs): two EWMA variants, a no-learning fixed-baseline score, Half-Space Trees, a windowed isolation forest, and an int8-quantized autoencoder and convolutional forecaster at three size caps. We add single-core per-sample latency and entity-level bootstrap confidence intervals. Rankings depend far more on the metric than on the budget. EWMA beats the fixed-baseline score by 0.30 PA-F1 yet loses by 0.20 AUC-PR, and the rank correlation between AUC-PR and PA-F1 is negative on all four datasets. Growing the learned models up to \SizeGrowMax{} times in bytes changes AUC-PR by under 0.02 and latency by at most \LatGrowSeq\%. The no-learning baseline is statistically indistinguishable from the autoencoder on three datasets and better on the fourth, at about a tenth of the latency. Synthetic drift leaves rankings largely intact but cuts fixed-threshold PA-F1 by up to 0.11 for detectors with a fixed training baseline, and adaptation adds little. We close with a short evaluation checklist.
+\end{abstract}
+
+\begin{IEEEkeywords}
+anomaly detection, edge computing, evaluation, concept drift, time series
+\end{IEEEkeywords}
+
+\section{Introduction}
+Anomaly detection on telemetry, logs and sensor streams is a core observability task for networked and edge systems, where a detector must run beside the data with a small memory and latency budget. Detector comparisons, however, are usually accuracy-only: one metric, often point-adjusted F1 (PA-F1)~\cite{kim2022rigorous}, one threshold, no footprint, and no drift. We ask whether detector rankings survive the conditions of the edge, and which conclusions flip when the metric, the resource budget or the data distribution changes.
+
+We study seven streaming detectors on four public benchmarks and make four findings, each with entity-level bootstrap confidence intervals.
+\begin{enumerate}
+\item \emph{The metric reorders detectors more than the budget does.} A cheap EWMA wins on PA-F1 and loses on AUC-PR and range-F1 on every dataset.
+\item \emph{A no-learning fixed-baseline score matches the learned detectors} while being about ten times faster and at least \SizeRatioMin{} times smaller.
+\item \emph{Model size is a weak lever here:} growing the models up to \SizeGrowMax{} times in bytes changes AUC-PR by under 0.02 and, in this implementation, latency by at most \LatGrowSeq\%.
+\item \emph{Drift breaks calibration, not ranking,} and adaptation adds little beyond moving the operating point.
+\end{enumerate}
+That simple or untrained baselines can match complex detectors is known~\cite{kim2022rigorous,alves2026revisiting}; our contribution is to examine it under footprint, latency, size caps and drift, across four datasets, with uncertainty over entities.
+
+\section{Related Work}
+Point adjustment can inflate F1 so that even a random score looks state of the art, and an untrained model performs about as well as published detectors~\cite{kim2022rigorous}. Common benchmarks have triviality and label problems~\cite{wu2021flawed}, and a PCA baseline is comparable to OmniAnomaly on SMD~\cite{alves2026revisiting}. Range-based precision and recall~\cite{tatbul2018precision} reward detecting whole events. We use SMAP and MSL~\cite{hundman2018detecting}, SMD~\cite{su2019robust} and NAB~\cite{lavin2015evaluating}, and the detectors Half-Space Trees~\cite{tan2011fast}, Isolation Forest~\cite{liu2008isolation} and the River library~\cite{montiel2021river}.
+
+\section{Study Design}
+\textbf{Data.} SMAP (\NEntSMAP{} channels), MSL (\NEntMSL{}), SMD (\NEntSMD{} machines) and NAB (\NEntNAB{} real-world series with at least one labeled window) use their own train/test splits; NAB, which has none, uses the first 15\% of each series up to its first labeled window. All detectors are fitted on the training part and then score the test stream one sample at a time.
+
+\textbf{Detectors.} \emph{EWMA} and \emph{Slow EWMA} (decay 0.01 and 0.001) keep a running mean and variance per feature and score by the largest $|z|$. \emph{Static-$z$} has no learning: its score is the mean squared $z$-score of the last 16 samples against the \emph{fixed} training mean and standard deviation. \emph{HS-Trees} (River, 25 trees) and a \emph{window iForest} (16-sample windows, 50 trees) are classical detectors. The \emph{autoencoder} (MLP on a 16-sample window) and \emph{conv forecaster} (1-D convolutions predicting the next sample) use post-training int8 weight quantization; their width is the largest that fits a size cap of 6~KB (micro), 16~KB (tiny) or 128~KB (large), so it varies with the number of features. Learned models use 20 epochs and 3 seeds.
+
+\textbf{Adaptation and drift.} Besides \emph{none}, \emph{periodic refit} refits on the last 500 samples every 500 samples, and \emph{adaptive threshold} divides each score by the 0.9 quantile of the previous 1000 scores. \emph{Synthetic} drift starts at the middle of the test stream: mean shifts of 0.5, 1 and 2 training standard deviations and variance factors of 1.5, 2 and 3, abrupt or gradual, with labels unchanged. It is run on a fixed, evenly spaced subset of \NDriftEnt{} entities with the tiny tier only.
+
+\textbf{Metrics and statistics.} We report AUC-PR, PA-F1 and range-F1~\cite{tatbul2018precision} (no existence reward, flat bias). F1 uses a \emph{fixed} threshold, the 0.99 quantile of training-split scores, set without test labels; thresholds chosen on test labels (``oracle'') are used only where marked. Per-entity metrics are averaged over seeds; we resample entities within each dataset (2000 paired draws) for 95\% percentile intervals, and ``pooled'' means the average over datasets.
+
+\textbf{Profiling.} Latency is measured on one core of a laptop CPU in a fresh process, with 300 warm-up and 3000 timed samples of a true one-in, one-out step, three repeats (median repeat-to-repeat variation \ProfCVMed\%, at most \ProfCVMax\%). Numbers describe this Python implementation, are relative, and are not microcontroller figures. Energy is not measured; bytes, parameters and latency are proxies.
+
+\begin{table}[t]
+\caption{Footprint and per-sample latency on SMD (38 features). Ranges cover the three size caps. Refit is the amortised cost of periodic refit.}
+\label{tab:foot}
+\centering\footnotesize
+\setlength{\tabcolsep}{3pt}
+\input{tables/footprint}
+\end{table}
+
+\begin{table*}[t]
+\caption{Clean-data accuracy, no adaptation, mean over entities and seeds (learned models: tiny tier). Bold marks the best detector per column. $^\dagger$Fixed training-quantile threshold. $^\ddagger$Oracle threshold (chosen on test labels; optimistic).}
+\label{tab:acc}
+\centering\scriptsize
+\setlength{\tabcolsep}{3.2pt}
+\input{tables/accuracy}
+\end{table*}
+
+\section{Results}
+\subsection{The metric reorders detectors}
+Table~\ref{tab:acc} shows that no detector is best on all three metrics on any dataset: EWMA or Slow EWMA tops fixed-threshold PA-F1, while the autoencoder or Static-$z$ tops AUC-PR. The paired comparison in Fig.~\ref{fig:flip} makes this precise. EWMA minus Static-$z$ is \FlipAuc{} on AUC-PR, \FlipRange{} on range-F1 and \FlipPA{} on PA-F1 (pooled; the sign pattern holds on every dataset and the intervals exclude zero).
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figs/fig_flip}
+\caption{EWMA minus Static-$z$ on three metrics, per dataset and pooled, with 95\% entity-bootstrap intervals. The sign flips with the metric.}
+\label{fig:flip}
+\end{figure}
+
+The rank correlation between AUC-PR and fixed-threshold PA-F1 across the 11 detector configurations is negative on all four datasets: MSL \TauPAMSL, NAB \TauPANAB, SMD \TauPASMD{} and SMAP \TauPASMAP{} (Kendall $\tau$ with 95\% interval; the SMAP interval just reaches zero, and 97\% of resamples are negative). AUC-PR and oracle range-F1 agree ($\tau$ \TauRangeOracleMin{} to \TauRangeOracleMax). PA-F1 at the oracle threshold compresses detectors: it spans only \PAOracleRangeMSL{} on MSL and \PAOracleRangeNAB{} on NAB, where AUC-PR spans \AucRangeMSL{} and \AucRangeNAB{}.
+
+\subsection{A no-learning baseline matches the learned detectors}
+Static-$z$ minus the tiny autoencoder in AUC-PR is \StaticAE{} pooled, so the two are indistinguishable: the per-dataset differences are \StaticAEMSL{} (MSL), \StaticAESMAP{} (SMAP) and \StaticAESMD{} (SMD), and \StaticAENab{} on NAB, where Static-$z$ is better. It beats the conv forecaster (\StaticSeq), EWMA (\StaticEwma), Slow EWMA (\StaticSlow), HS-Trees (\StaticHst) and the isolation forest (\StaticIf). A moving baseline explains part of EWMA's gap: Slow EWMA improves on EWMA by \SlowEwma, but remains far below Static-$z$. A training-loss check on one series per dataset shows that bigger autoencoders fit the training data much better (SMAP: loss \LossAEMicro{} at micro, \LossAELarge{} at large) without better detection (AUC-PR \AucAEMicroSmap{} and \AucAELargeSmap); on SMD machine 1-1 the micro autoencoder collapsed to a constant output (training loss \CollapseSame{} to that of predicting the training mean).
+
+\subsection{Footprint: size is a weak lever, a trivial baseline is cheapest}
+Table~\ref{tab:tiers} shows the size caps. Going from the micro to the large cap changes pooled AUC-PR by \SizeAE{} for the autoencoder and \SizeSeq{} for the forecaster, so effects larger than about 0.016 are excluded. Latency moves little (Tables~\ref{tab:foot} and~\ref{tab:tiers}): from the micro to the large cap it grows by at most \LatGrowAE\% (autoencoder, \LatAE{}~$\mu$s) and \LatGrowSeq\% (forecaster, \LatSeq{}~$\mu$s) on any dataset, because framework call overhead dominates, against \LatStatic{}~$\mu$s for Static-$z$, \LatEwma{}~$\mu$s for EWMA, \LatHst{}~$\mu$s for HS-Trees and \LatIf{}~$\mu$s for the isolation forest. Relative to Static-$z$, learned models are \LatRatioMin{}--\LatRatioMax{} times slower and \SizeRatioMin{} to \SizeRatioMax{} times larger. Fig.~\ref{fig:pareto} shows that Static-$z$ is the only Pareto-optimal detector on NAB and SMAP; on SMD the autoencoder is also non-dominated by a margin within the intervals above. Model sizes of the classical detectors are pickled and are not strictly comparable with int8 sizes.
+
+\begin{table}[t]
+\caption{Size caps for the learned detectors: model size and median latency on SMD, and AUC-PR on every dataset (clean data, no adaptation).}
+\label{tab:tiers}
+\centering\footnotesize
+\setlength{\tabcolsep}{3pt}
+\input{tables/tiers}
+\end{table}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figs/fig_pareto}
+\caption{AUC-PR against median per-sample latency (log scale) for each detector and size cap; the dashed line is the Pareto front. The no-learning Static-$z$ is the leftmost point at the top.}
+\label{fig:pareto}
+\end{figure*}
+
+\subsection{Drift and adaptation (synthetic drift)}
+Rankings survive drift: the Kendall correlation between the clean and the drifted ranking is \TauDriftMin{} to \TauDriftMax{} (interval lower bounds as low as \TauDriftLoMin), and the best detector per metric is unchanged in \TopSame{} kind-by-metric cases. AUC-PR moves little (change of \DrAucMin{} to \DrAucMax{}; for variance shifts all intervals exclude zero, for mean shifts none does). Calibration is what breaks (Fig.~\ref{fig:drift}): fixed-threshold PA-F1 falls by \DrHstPAMean{} for HS-Trees under mean shift, and by \DrStaticPAVar{} (Static-$z$), \DrAEPAVar{} (autoencoder) and \DrSeqPAVar{} (forecaster) under variance shift, whereas EWMA changes by at most \DrEwmaPAMax. A threshold fixed on training data starts firing on shifted data; a moving baseline absorbs the shift.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figs/fig_drift}
+\caption{Synthetic drift: change from clean data (pooled, 95\% intervals) for each detector under mean-shift and variance-shift drift.}
+\label{fig:drift}
+\end{figure}
+
+Adaptation adds little. The extra AUC-PR benefit of periodic refit under drift, beyond its benefit on clean data, is indistinguishable from zero except for the isolation forest under variance shifts (\PayIfAuc). On fixed-threshold PA-F1 the extra benefit is \PayAEPA{} (autoencoder, mean shift), \PaySeqPA{} (forecaster, mean shift) and \PayIfPA{} (isolation forest, variance shift), at amortised costs of \RefitAE, \RefitSeq{} and \RefitIf{}~$\mu$s per sample (HS-Trees: \RefitHst{}~$\mu$s). The adaptive threshold lowers AUC-PR by \ThrAucMin{} to \ThrAucMax{} for Static-$z$ and both learned models and raises fixed PA-F1 by \ThrPAMin{} to \ThrPAMax, but most of that gain also appears on clean data; only under variance shifts is there an extra gain of \ThrExtraMin{} to \ThrExtraMax. It is an operating-point change, not better detection, and it collapses HS-Trees (\ThrHstPA). Its rolling quantile also costs about \ThrOver{}~$\mu$s per sample in our implementation.
+
+\textbf{Reproducibility.} All seeds are fixed (0, 1, 2); per-run scores are saved so every metric can be recomputed without rerunning a model, and every table, figure and number in this paper is generated from those scores by scripts. Only 12 of the \NFits{} model fits were run on a second machine.
+
+\section{Discussion and Limitations}
+A plausible reason for the baseline result is that most labeled anomalies in these benchmarks are excursions from the training distribution~\cite{wu2021flawed}, which a fixed training baseline measures directly. We tested one part of this explanation (a slowly moving baseline recovers only part of the gap); the rest is a hypothesis. Limits: four datasets and a window of 16 samples; one quantization scheme and 20 epochs; latency is for a Python implementation on one laptop core and says little about microcontrollers, where compute rather than call overhead may dominate and size caps may matter more; energy is not measured; the drift is synthetic, starts mid-stream with unchanged labels, and covers a fixed subset of \NDriftEnt{} entities (only five from MSL and from SMD, so per-dataset intervals are wide); 12 of \NFits{} model fits were run on a different machine; ``equivalent'' is judged from interval width (we do not run a formal equivalence test); and benchmark labels are imperfect~\cite{wu2021flawed}.
+
+\section{Conclusion}
+Detector rankings survive size caps and synthetic drift, but not the choice of metric, and a no-learning baseline matches the learned detectors at a fraction of the cost. Model size, within the 3--120~KB range studied, is a weak lever. We suggest the following checklist for edge anomaly-detection studies: (i) report AUC-PR and range-F1 beside, not only, PA-F1; (ii) label oracle thresholds and report fixed ones; (iii) include a no-learning fixed-baseline score; (iv) report per-sample latency and size, not only accuracy; (v) test calibration under drift, not only ranking; and (vi) give intervals over entities. Code, per-run scores and all tables are available from the authors after the review.
+
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+
+\end{document}
