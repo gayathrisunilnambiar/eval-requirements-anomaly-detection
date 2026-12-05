@@ -101,3 +101,17 @@ bibliography URLs. Final: 6 pages, no overfull boxes.
 
 Remaining risks: the new finding that always-alarm beats every detector on range-F1 for MSL/SMAP/NAB at the fixed
 threshold (E2) is a stronger statement than before - double-check that you are comfortable with it; PATE buffers (10 steps) are our choice; SMAP/MSL licence still unconfirmed.
+
+
+# Fifth pass: self-review of the camera-ready (2026-12-05)
+
+| Point | Status | Where / how |
+|---|---|---|
+| TS 23.288 mapping has no worked example | **Done** | E2: hypothetical "Suspicion of DDoS attack" subscription, any UE, one day in 1-min slots, alarm 10:02-10:09 vs attack 10:05-10:20: point 0.990, point-adjusted 0.998, event 1.000, range-F1 0.36 (P 4/7, R 4/15). Values computed with src/metrics/metrics.py |
+| gamma=1/x claim pointed to E2, which has no gamma=1/x numbers | **Fixed** | E6 now gives always-alarm 0.17 (MSL) and 0.18 (SMAP) vs at most 0.07 and 0.11 for detectors (range_f1_sensitivity.csv + always-alarm check) |
+| Tatbul sensitivity only in prose | **Fixed** | Footnote in Sec. VI with per-dataset tau ranges and the CSV name |
+| PATE numbers not in Table II | **Fixed** | PATE-F1 column (detector / random) and always-alarm 0.348; all 76 Table II numbers checked against telecomts_metrics_summary.csv |
+| Density (R3) | **Partly** | E2 tau intervals condensed (Fig. 1 shows them); some secondary numbers dropped in E3-E5. The paper remains dense at 6 pages |
+| Layout defects | **Checked** | All 6 pages rendered and inspected: no overfull boxes, floats at column/page tops, footnote and references fit. Table II font raised from 6.65 pt to 7.2 pt (shorter row labels); still below the ~8 pt of other tables |
+
+Space: Fig. 2 regenerated at 2.0 in height with a one-row legend (same data); Sec. VI-IX and E3-E5 trimmed.

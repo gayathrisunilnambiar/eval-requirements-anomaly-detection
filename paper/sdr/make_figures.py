@@ -77,7 +77,7 @@ def fig_pareto():
             return ("autoencoder (int8)", ORANGE, "o")
         return ("conv forecaster (int8)", BLUE, "^")
     sets = [("smap", "SMAP"), ("smd", "SMD"), ("nab", "NAB")]  # MSL was not profiled
-    fig, axes = plt.subplots(1, 3, figsize=(7.2, 2.4), sharex=True)
+    fig, axes = plt.subplots(1, 3, figsize=(7.2, 2.0), sharex=True)
     seen = {}
     for ax, (ds, title) in zip(axes, sets):
         pts = [r for r in data if r["dataset"] == ds and r["med"] not in ("", None)]
@@ -93,8 +93,8 @@ def fig_pareto():
         ax.grid(alpha=0.25)
     axes[0].set_ylabel("AUC-PR")
     axes[1].set_xlabel("median latency per sample (µs, log scale)")
-    fig.legend(seen.values(), seen.keys(), loc="lower center", ncol=4,
-               frameon=False, bbox_to_anchor=(0.5, -0.16))
+    fig.legend(seen.values(), seen.keys(), loc="lower center", ncol=7, fontsize=6.5,
+               frameon=False, bbox_to_anchor=(0.5, -0.1), handletextpad=0.2, columnspacing=0.9)
     fig.tight_layout(w_pad=0.8)
     save(fig, "pareto")
 
